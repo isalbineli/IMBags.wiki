@@ -29,5 +29,5 @@ Para vendedores:
 Queremos tornar super fácil para os usuários e colaboradores do IMBags falar conosco e se conectar uns com os outros, para compartilhar ideias, resolver problemas e ajudar a tornar o IMBags incrível. Aqui estão os principais canais que estamos executando atualmente, adoraríamos ouvir de você sobre um deles:
 
 **Email: contato@IMBags.com.br**
-**Twitter e Instagram: @IMBags**
 
+**Twitter e Instagram: @IMBags**
