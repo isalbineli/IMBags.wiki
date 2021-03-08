@@ -1,4 +1,4 @@
-                                              ![](https://github.com/isalbineli/IMBags/blob/main/logo.PNG)
+### ![](https://github.com/isalbineli/IMBags/blob/main/logo.PNG)
 
 
 ### DESCRIÇÃO DO PROJETO
