@@ -1,7 +1,5 @@
 
-![Isa](C:\Users\mmodesti\Downloads\WhatsApp Image 2021-03-07 at 23.29.28.jpeg)
-
-
+![](https://github.com/isalbineli/IMBags/blob/main/WhatsApp%20Image%202021-03-07%20at%2023.29.28.jpeg)
 ### DESCRIÇÃO DO PROJETO
 
 ## Nome do Projeto: IMBags
