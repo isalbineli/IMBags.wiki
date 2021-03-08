@@ -1,1 +1,1 @@
-Welcome to the BMI-Rent wiki!
+Welcome to the IMBags wiki!
