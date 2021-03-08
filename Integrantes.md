@@ -1,4 +1,5 @@
-## Bárbara Teixeira Duarte, 23 anos, SP https://github.com/isalbineli/IMBags/blob/main/1.jpg
+## Bárbara Teixeira Duarte, 23 anos, SP > ![](https://github.com/isalbineli/IMBags/blob/main/1.jpg)
+
 
 Profissional cursando bacharelado em Ciência da Computação na Faculdade de Computação e Informática da Universidade Presbiteriana Mackenzie, com curso e também atuação na área de designer gráfico. Atualmente é estagiária na empresa Atos, atuando na área de Intelligence Business. Apaixonada por criação e desenvolvimento de conteúdo e profissional em Photoshop.
 
