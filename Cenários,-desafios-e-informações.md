@@ -7,6 +7,7 @@ Tem uma bolsa parada em casa e deseja alugá-la de maneira segura ou deseja faze
 ## 2) Definir as fronteiras do negócio a ser modelado.
 
 Definir quem e o quê pode ter interação com o negócio
+
 Atores:
 -Usuário (Cliente) - Ator principal
 -Usuários (Operadores de negócio secundários) - Funcionários
