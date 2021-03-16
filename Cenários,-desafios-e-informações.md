@@ -9,9 +9,10 @@ Tem uma bolsa parada em casa e deseja alugá-la de maneira segura ou deseja faze
 Definir quem e o quê pode ter interação com o negócio
 
 Atores:
--Usuário (Cliente) - Ator principal
--Usuários (Operadores de negócio secundários) - Funcionários
--Administrador - Funcionário de TI
+
+* -Usuário (Cliente) - Ator principal
+* -Usuários (Operadores de negócio secundários) - Funcionários
+* -Administrador - Funcionário de TI
 
 ## 3) Liste as atividades de negócio
 
