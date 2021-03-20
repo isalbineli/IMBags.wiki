@@ -16,5 +16,6 @@ Tema: Alguém faz cessão de uso de "algo" de outro alguém durante um período 
 
 1. [Equipe](https://github.com/isalbineli/IMBags/wiki/Equipe)
 2. [Descrição](https://github.com/isalbineli/IMBags/wiki/Descri%C3%A7%C3%A3o)  
+3. [Cenário de Negócio da Aplicação](https://github.com/isalbineli/IMBags/wiki/Cen%C3%A1rio-de-Neg%C3%B3cio-da-Aplica%C3%A7%C3%A3o)
 
 Em construção...
