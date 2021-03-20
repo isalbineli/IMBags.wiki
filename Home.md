@@ -1,1 +1,17 @@
-Welcome to the IMBags wiki!
+### 
+<p align="center">
+  <img src="https://github.com/isalbineli/IMBags/blob/main/logo.PNG" width="150">   
+</p>
+
+##
+<p align="center">
+  Projeto apresentado à disciplina de Projeto de Software ministrada pelo Prof. Calebe Bianchini com objetivo de estudar os conceitos fundamentais de projeto de software; estudar a notação essencial da Linguagem de Modelagem Unificada (UML); modelar diagramas de casos de uso, de classe e de sequência; e praticar software de modelagem comercial.
+</p>
+
+<p align="center">
+Tema: Alguém faz cessão de uso de "algo" de outro alguém durante um período de tempo mediante a pagamento e esse algo fica reservado para o alguém.
+</p>
+
+## Sumário
+
+Em construção...
