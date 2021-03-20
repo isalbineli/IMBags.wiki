@@ -10,5 +10,14 @@ Acessando nossa plataforma, o usuário tem acesso a uma vasta gama de bolsas dis
 
 Após o pagamento ser aprovado, um e-mail de confirmação é disparado ao usuário com todas as informações necessárias, incluindo a data em que o item chegará em sua residência e a data em que o usuário deve estar programado para devolver o item ao sistema de entrega e retirada que buscará no mesmo lugar que entregou.  
 
-No dia programado, sua bolsa chegará em sua residência. Use, aproveite e cuide dela. No dia da devolução, coloque na embalagem de retorno e nós retiramos em seu endereço.
+No dia programado, sua bolsa chegará em sua residência. Use, aproveite e cuide dela. No dia da devolução, coloque na embalagem de retorno e nós retiramos em seu endereço.  
+
+# Precisa de ajuda?
+
+Queremos tornar super fácil para os usuários e colaboradores do IMBags falar conosco e se conectar uns com os outros, para compartilhar ideias, resolver problemas e ajudar a tornar o IMBags incrível. Aqui estão os principais canais que estamos executando atualmente, adoraríamos ouvir de você sobre um deles:
+
+**Email: contato@IMBags.com.br**
+
+**Twitter e Instagram: @IMBags**
+
 
