@@ -22,6 +22,11 @@ Tema: Alguém faz cessão de uso de "algo" de outro alguém durante um período 
 3.3. [Atividades do Negócio](https://github.com/isalbineli/IMBags/wiki/Cen%C3%A1rio-de-Neg%C3%B3cio-da-Aplica%C3%A7%C3%A3o#atividades-do-neg%C3%B3cio)  
 3.4. [Entrada e Saída das Atividades](https://github.com/isalbineli/IMBags/wiki/Cen%C3%A1rio-de-Neg%C3%B3cio-da-Aplica%C3%A7%C3%A3o#entrada-e-sa%C3%ADda-das-atividades)  
 3.4.1. [Diagrama de Fluxo de Atividade](https://github.com/isalbineli/IMBags/wiki/Cen%C3%A1rio-de-Neg%C3%B3cio-da-Aplica%C3%A7%C3%A3o#diagrama-de-fluxo-de-atividade)  
+4. [Diagrama de Casos de Uso e Informações](https://github.com/isalbineli/IMBags/wiki/Diagrama-de-Casos-de-Uso-e-Informa%C3%A7%C3%B5es)
+4.1. [Atores](https://github.com/isalbineli/IMBags/wiki/Diagrama-de-Casos-de-Uso-e-Informa%C3%A7%C3%B5es#atores)
+4.2. [Processos](https://github.com/isalbineli/IMBags/wiki/Diagrama-de-Casos-de-Uso-e-Informa%C3%A7%C3%B5es#processos)
+4.3. [Dicionário](https://github.com/isalbineli/IMBags/wiki/Diagrama-de-Casos-de-Uso-e-Informa%C3%A7%C3%B5es#dicion%C3%A1rio)
+4.4. [Diagrama de Casos de Uso](https://github.com/isalbineli/IMBags/wiki/Diagrama-de-Casos-de-Uso-e-Informa%C3%A7%C3%B5es#diagrama-de-casos-de-uso)
 
 
 Em construção...
