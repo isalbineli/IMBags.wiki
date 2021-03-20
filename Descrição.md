@@ -12,7 +12,7 @@ Após o pagamento ser aprovado, um e-mail de confirmação é disparado ao usuá
 
 No dia programado, sua bolsa chegará em sua residência. Use, aproveite e cuide dela. No dia da devolução, coloque na embalagem de retorno e nós retiramos em seu endereço.  
 
-# Precisa de ajuda?
+## Precisa de ajuda?
 
 Queremos tornar super fácil para os usuários e colaboradores do IMBags falar conosco e se conectar uns com os outros, para compartilhar ideias, resolver problemas e ajudar a tornar o IMBags incrível. Aqui estão os principais canais que estamos executando atualmente, adoraríamos ouvir de você sobre um deles:
 
