@@ -1,16 +1,16 @@
-# Programar aluguel do item
+## Programar Aluguel do Item
 | Autora: Isabela da Costa Pinheiro Albineli | TIA: 4191118-0 |
 |-----|-----|
 
 
 
-# Aprovar e administrar o sistema
+## Aprovar e Administrar o Sistema
 | Autor: Matheus Morais Almeida de Modesti | TIA: 4199569-4 |
 |-----|-----|
 
 
 
-# Fornecer e entregar o item
+## Fornecer e Entregar o Item
 | Autora: Bárbara Teixeira Duarte | TIA: 4161519-0 |
 |-----|-----|
 
