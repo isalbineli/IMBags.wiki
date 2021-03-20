@@ -1,4 +1,3 @@
-# Cenário de Negócio da Aplicação  
 
 ## Análise do cenário de negócio  
 
