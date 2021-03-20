@@ -27,7 +27,7 @@ Tema: Alguém faz cessão de uso de "algo" de outro alguém durante um período 
 4.2. [Processos](https://github.com/isalbineli/IMBags/wiki/Diagrama-de-Casos-de-Uso-e-Informa%C3%A7%C3%B5es#processos)  
 4.3. [Dicionário](https://github.com/isalbineli/IMBags/wiki/Diagrama-de-Casos-de-Uso-e-Informa%C3%A7%C3%B5es#dicion%C3%A1rio)  
 4.4. [Diagrama de Casos de Uso](https://github.com/isalbineli/IMBags/wiki/Diagrama-de-Casos-de-Uso-e-Informa%C3%A7%C3%B5es#diagrama-de-casos-de-uso)  
-5. [Cenário de Caso de Uso](https://github.com/isalbineli/IMBags/wiki/Cen%C3%A1rio-de-Caso-de-Uso)  
+5. [Cenários de Caso de Uso](https://github.com/isalbineli/IMBags/wiki/Cen%C3%A1rios-de-Caso-de-Uso)  
 5.1. [Programar aluguel do item]()  
 5.2. [Aprovar e fornecer aluguel do item]()  
 5.3. [Entregar o item]()  
