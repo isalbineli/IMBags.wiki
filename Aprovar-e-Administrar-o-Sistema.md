@@ -2,36 +2,36 @@
 |-----|-----|
 
 
-## Visão do Cliente  
+## Cliente IMBAGS
 
-|  Identificador |  UC001 |  
+|  Identificador |  UC002 |  
 |-----|-----|  
-| Nome  | Solicitar afiliação  |  
-|  Atores |  Cliente (principal) |  
-| Sumário  |  Permite que o cliente agende o aluguel da bolsa que gostaria durante os dias em que exista disponibilidade dentro da plataforma |  
+| Nome  | Aprovar Solicitação  |  
+|  Atores |  Administrador do Sistema (principal) |  
+| Sumário  |  Permite que o cliente realize seu cadastro após análise prévia do e-mail, dados pessoais e compliance |  
 | Complexidade  | Alto  |  
-| Pré-Condições  |  O cliente deve estar cadastrado e logado na plataforma |  
-|  Pós-Condições | Receber a bolsa, usar a bolsa, informações de quando será a retirada do item em seu endereço  |  
+| Pré-Condições  |  Deve possuir e-mail, login e senha forte de 8 caracteres, com letras maiúsculas, minúsculas, símbolos e números e login ativo na plataforma |  
+|  Pós-Condições | Armazenamento da chave (senha) em cofre de senhas, uso de rotinas liberadas  |  
 |  Pontos e Inclusão  |  N/A |  
-|  Pontos de Extensão | N/A  |  
+|  Pontos de Extensão | *Necessário ajuste de permissões em um 2º momento do negócio. Muitos usuários como Administrador, não é uma boa prática |  
 
 ## Fluxo Principal  
 
 |  Ações do Ator | Ações do Sistema  |  
 |-----|-----|  
-| 1) Cliente tenta fazer o login na plataforma online utilizando seu e-mail e senha  |   |  
-|   | <p>2) O sistema busca o e-mail e a senha no banco de dados em busca do cadastro do cliente</p><p>3) O sistema exibe na tela um leque de opções de bolsas disponíveis para aluguel</p> |  
-| 4) Cliente seleciona a bolsa desejada  |   |  
-|   |   5) Sistema apresenta as datas disponíveis para o aluguel da bolsa |  
-| 6) Cliente seleciona a data que gostaria de fazer o aluguel |   |  
-|   |  <p>7) Sistema apresenta o valor do aluguel </p><p>8) Sistema solicita o CEP da entrega</p>|  
-| 9) Cliente insere o CEP  |   |  
-|   | 10) Sistema faz o cálculo do valor da bolsa + frete de entrega e retirada |  
-| 11) Cliente confirma o valor  |   |  
-|   | <p>12) Sistema armazena o pedido do aluguel no banco de dados</p><p>13) Sistema solicita o pagamento através de um formulário e dando opções de métodos de pagamento </p>|  
-| 14) Cliente preenche o formulário e faz tentativa de efetuar o  pagamento |   |  
-|   |  <p>15) Sistema valida os dados e aguarda aprovação de pagamento exibindo mensagem de “Aguardando confirmação de pagamento”</p><p>16) Sistema recebe confirmação de pagamento</p><p>17) Sistema informa ao cliente que o pagamento foi confirmado</p>|  
-| <p>18) Cliente recebe o produto</p><p>19) Cliente devolve o produto</p> |   |  
+| 1) Cliente envia Nome, email, data de aniversário, CPF e forma de pagamento ou recebimento na plataforma online para criar login. Sistema envia notificação  |   |  
+|   | <p>2) O admin entra na plataforma para analisar os dados informados e criação de usuário</p><p>3) Admin associa permissões básicas e de consulta para o novo usuário</p> |  
+| 4) A senha é enviada para o email do usuário cadastrado  |   |  
+|   |   5) Sistema confirma o envio do email e notifica o Administrador |  
+| 6) Administrador seleciona o tipo de cliente (Vendedor ou Comprador) e associa os produtos desejados |   |  
+|   |  <p>7) Será exibida uma tela apresentando para confirmação: tempo de uso da bolsa, nome e CPF do cliente que solicita o jogo e numero de identificação do contrato com o fornecedor/vendedor e método de pagamento solicitado. </p><p>8) Administrador confirma informações recebidas da base de dados </p>|  
+| 9) Sistema envia para o fornecedor escolhido uma solicitação contendo os dados submetidos pelo cliente |   |  
+|   | 10) Sistema envia notificação por email para o Administrador e Cliente |  
+| 11) Administrador armazena a confirmação para registro futuros |   |  
+|   | <p>12) Sistema armazena aguarda confirmação do fornecedor</p><p>13) Sistema notifica o Adminitrador da sua resposta e aprovação do envio da bolsa </p>|  
+| 14) Administrador acessa a resposta do fornecedor |   |  
+|   |  <p>15) Administrador vincula na base e plataforma a permissão entre cliente x fornecedor e a compra emitida”</p><p>16) Sistema exibe informações finais do processo, validade do login, perfil associado e histórico de transações</p><p>17) Sistema salva informações e envia notificações finais
+  
 
 
 ## Fluxo Alternativo  
