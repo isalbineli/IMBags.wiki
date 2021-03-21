@@ -7,19 +7,19 @@
 | Ator | Primario: Entregador, cliente |
        |Secundario: Fornecedor, transportadora |
 
-| Sumário  | Permite levar os itens comprados pelo usuario até o mesmo| 
+| Sumário  | Permite levar os itens comprados pelo usuario até o mesmo | 
 
 | Complexidade | Media  |
 
 | Pré-condição | Usuario estar logado/castrado |
                | Usuario agendar o día que deseja recebee o produto |
-               | Ter o responsavel por receber o objeto na residencia solicitada| 
+               | Ter o responsavel por receber o objeto na residencia solicitada | 
 
 | Pós-condição | Retirar a bolsa na residencia do usuário e devolve-la ao forncedor |
-               | Usuário cancela o pedido e a notificação chega até o administrador do negocio|
+               | Usuário cancela o pedido e a notificação chega até o administrador do negocio |
                | Pedido entregue, notificação da conclusão da entrega |
 
-| Ponto de inlcusão | N/A |
+| Ponto de incusão | N/A |
 
 | Ponto de extensão | N/A |
 
