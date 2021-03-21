@@ -11,8 +11,8 @@
 | Complexidade  | Alto  |  
 | Pré-Condições  |  O cliente deve estar cadastrado e logado na plataforma |  
 |  Pós-Condições | Receber a bolsa, usar a bolsa, informações de quando será a retirada do item em seu endereço  |  
-|  Pontos e Inclusão  |  - |  
-|  Pontos de Extensão | -  |  
+|  Pontos e Inclusão  |  N/A |  
+|  Pontos de Extensão | N/A  |  
 
 ## Fluxo Principal  
 
