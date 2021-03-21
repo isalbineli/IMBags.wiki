@@ -34,45 +34,27 @@
 | <p>15) Administrador vincula na base e plataforma a permissão entre cliente x fornecedor e a compra emitida”</p><p>
 |   | 16) Sistema exibe informações finais do processo, validade do login, perfil associado e histórico de transações</p><p>
 |   | 17) Sistema salva informações e envia notificações finais para cliente, fornecedor, entregador e administrador.
-  
 
+## Fluxo Alternativo 
 
-## Fluxo Alternativo  
-
-### _Passo 1: Dados da conta incorretos_  
-
-
-|  Ações do Ator | Ações do Sistema  |  
-|-----|-----|  
-|   | <p>1) Sistema informa que os dados informados estão incorretos</p><p>2) Sistema volta a operar no passo</p>|  
-
-
-### _Passo 2: Cliente não é cadastrado_  
+### _Passo 2: Dados e informações da conta cliente ou fornecedor duplicadas e inválidos_  
 
 
 |  Ações do Ator | Ações do Sistema  |  
 |-----|-----|  
-|   |  3) Sistema solicita cadastro para usuário novo |  
-| 4) Cliente preenche dados e tenta fazer o cadastro  |   |  
-|   | <p> 5) Sistema valida dados e armazena o cadastro em seu banco de dados</p><p>6) Sistema volta a operar no passo 1</p>|  
+|   | <p>1) Sistema informa que os dados informados estão duplicados</p>2) Sistema volta a operar no passo 8 para alterações do Administrador manuais </p>|  
 
 
-### _Passo 5: Nenhuma data de aluguel disponível_  
+### _Passo 4: Reset de senha_
 
 
 |  Ações do Ator | Ações do Sistema  |  
 |-----|-----|  
-|   | <p> 5) Sistema informa que não há datas disponíveis para alugar aquele item</p><p> 6) Sistema da opção de voltar para tela inicial</p> |  
-|  7) Cliente clica para voltar a tela de início |   |  
-|   |  8) Sistema volta a operar no passo 3 |  
+|   |  3) Sistema recebe a solicitação, envia uma confirmação de reset para o email cadastrado|  
+| 4) Cliente preenche uma nova senha e confirma  | 
+|   | <p> 5) Sistema valida recebe a credencial e armazena em seu banco de dados </p>|
+| 6) Cliente pode realizar o login novamente </p>|  
 
-
-
-### _Passo 16: Pagamento não é aprovado_  
-
-|  Ações do Ator | Ações do Sistema  |  
-|-----|-----|  
-|   | <p> 16) Sistema recebe a informação de que o pagamento não foi aprovado</p><p>17) Sistema informa ao cliente a pendência de pagamento devido a recusa do método de pagamento escolhido</p><p>18) Sistema volta a operar no passo 13</p>|  
 
 ## Diagrama  
 
