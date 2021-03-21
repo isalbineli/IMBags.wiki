@@ -19,18 +19,21 @@
 
 |  Ações do Ator | Ações do Sistema  |  
 |-----|-----|  
-| 1) Cliente envia Nome, email, data de aniversário, CPF e forma de pagamento ou recebimento na plataforma online para criar login. Sistema envia notificação  |   |  
-|   | <p>2) O admin entra na plataforma para analisar os dados informados e criação de usuário</p><p>3) Admin associa permissões básicas e de consulta para o novo usuário</p> |  
-| 4) A senha é enviada para o email do usuário cadastrado  |   |  
-|   |   5) Sistema confirma o envio do email e notifica o Administrador |  
+|   |1) Sistema envia notificação com nome, email, data de aniversário, CPF e forma de pagamento ou recebimento na plataforma online para criar login.  |   |  
+| <p>2) Administrador entra na plataforma para analisar os dados informados e criação de usuário</p><p>3) Admin associa permissões básicas e de consulta para o novo usuário</p> |  
+|   | 4) Sistema envia a senha aleatória gerada para o email do usuário cadastrado  |   |  
+|   | 5) Sistema confirma o envio do email e notifica o Administrador |  
 | 6) Administrador seleciona o tipo de cliente (Vendedor ou Comprador) e associa os produtos desejados |   |  
-|   |  <p>7) Será exibida uma tela apresentando para confirmação: tempo de uso da bolsa, nome e CPF do cliente que solicita o jogo e numero de identificação do contrato com o fornecedor/vendedor e método de pagamento solicitado. </p><p>8) Administrador confirma informações recebidas da base de dados </p>|  
-| 9) Sistema envia para o fornecedor escolhido uma solicitação contendo os dados submetidos pelo cliente |   |  
+|   |  <p>7) Sistema exibe uma tela apresentando para confirmação: tempo de uso da bolsa, nome e CPF do cliente que solicita o jogo e numero de identificação do contrato com o fornecedor/vendedor e método de pagamento solicitado. </p><p>
+| 8) Administrador confirma informações recebidas da base de dados </p>|  
+|   | 9) Sistema envia para o fornecedor escolhido uma solicitação contendo os dados submetidos pelo cliente |   |  
 |   | 10) Sistema envia notificação por email para o Administrador e Cliente |  
 | 11) Administrador armazena a confirmação para registro futuros |   |  
 |   | <p>12) Sistema armazena aguarda confirmação do fornecedor</p><p>13) Sistema notifica o Adminitrador da sua resposta e aprovação do envio da bolsa </p>|  
 | 14) Administrador acessa a resposta do fornecedor |   |  
-|   |  <p>15) Administrador vincula na base e plataforma a permissão entre cliente x fornecedor e a compra emitida”</p><p>16) Sistema exibe informações finais do processo, validade do login, perfil associado e histórico de transações</p><p>17) Sistema salva informações e envia notificações finais
+| <p>15) Administrador vincula na base e plataforma a permissão entre cliente x fornecedor e a compra emitida”</p><p>
+|   | 16) Sistema exibe informações finais do processo, validade do login, perfil associado e histórico de transações</p><p>
+|   | 17) Sistema salva informações e envia notificações finais para cliente, fornecedor, entregador e administrador.
   
 
 
