@@ -36,9 +36,9 @@
 | Entregar o produto e retirá-lo para devolução    | Recebe o produto e entrega ao cliente e depois retira o produto com o cliente e devolve ao fornecedor       |
 
 
-## Diagrama de Casos de Uso
+## Diagrama de Caso de Uso
 
-DIAGRAMA AQUI (EM CONSTRUÇÃO)
+![](https://github.com/isalbineli/IMBags/blob/main/Diagrama%20de%20caso%20de%20uso%20(1).png)
 
 
 
