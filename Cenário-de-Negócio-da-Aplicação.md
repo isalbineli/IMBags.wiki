@@ -57,4 +57,4 @@ A IMBags atende em todo o estado de São Paulo de maneira remota.
 
 ### Diagrama de Fluxo de Atividade
 
-Link (Ferramenta Draw.io - Em construção): https://lucid.app/lucidchart/935f7cab-e1a4-4cd5-a3ab-711626d8ddec/view?page=0_0#
+![](https://github.com/isalbineli/IMBags/blob/main/Diagrama%20de%20atividade%20(2).png)
