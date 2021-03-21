@@ -35,7 +35,7 @@
 
 ## Fluxo Alternativo  
 
-### _Passo 1: Dados da conta incorretos  _
+### _Passo 1: Dados da conta incorretos_  
 
 
 |  Ações do Ator | Ações do Sistema  |  
@@ -43,7 +43,7 @@
 |   | <p>1) Sistema informa que os dados informados estão incorretos</p><p>2) Sistema volta a operar no passo</p>|  
 
 
-### _Passo 2: Cliente não é cadastrado  _
+### _Passo 2: Cliente não é cadastrado_  
 
 
 |  Ações do Ator | Ações do Sistema  |  
@@ -53,7 +53,7 @@
 |   | <p> 5) Sistema valida dados e armazena o cadastro em seu banco de dados</p><p>6) Sistema volta a operar no passo 1</p>|  
 
 
-### _Passo 5: Nenhuma data de aluguel disponível  _
+### _Passo 5: Nenhuma data de aluguel disponível_  
 
 
 |  Ações do Ator | Ações do Sistema  |  
@@ -64,7 +64,7 @@
 
 
 
-### _Passo 16: Pagamento não é aprovado  _
+### _Passo 16: Pagamento não é aprovado_  
 
 |  Ações do Ator | Ações do Sistema  |  
 |-----|-----|  
