@@ -58,26 +58,16 @@
 
 |  Ações do Ator | Ações do Sistema  |  
 |-----|-----|  
-|   |   |  
-|   |   |  
-|   |   |  
-|   |   |  
-|   |   |  
-|   |   |  
-|   |   |  
-|   |   |  
+|   | <p> 5) Sistema informa que não há datas disponíveis para alugar aquele item</p><p> 6) Sistema da opção de voltar para tela inicial</p> |  
+|  7) Cliente clica para voltar a tela de início |   |  
+|   |  8) Sistema volta a operar no passo 3 |  
+
+
 
 ### Passo 16: Pagamento não é aprovado  
 
 |  Ações do Ator | Ações do Sistema  |  
 |-----|-----|  
-|   |   |  
-|   |   |  
-|   |   |  
-|   |   |  
-|   |   |  
-|   |   |  
-|   |   |  
-|   |   |  
+|   | <p> 16) Sistema recebe a informação de que o pagamento não foi aprovado</p><p>17) Sistema informa ao cliente a pendência de pagamento devido a recusa do método de pagamento escolhido</p><p>18) Sistema volta a operar no passo 13</p>|  
 
 
