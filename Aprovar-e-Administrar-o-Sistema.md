@@ -59,7 +59,7 @@
 ## Diagrama  
 
 <p align="center">
-  <img src="MEU FLUXO" >  
+  <img src="https://github.com/isalbineli/IMBags/blob/main/Diagrama%20Administrador%20(1).png" >  
 </p>
 
 
