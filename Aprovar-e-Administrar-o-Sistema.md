@@ -1,8 +1,6 @@
 | Autor: Matheus Morais Almeida de Modesti | TIA: 4199569-4 |
 |-----|-----|
 
-| Autora: Isabela da Costa Pinheiro Albineli | TIA: 4191118-0 |
-|-----|-----|
 
 ## Visão do Cliente  
 
@@ -76,7 +74,7 @@
 ## Diagrama  
 
 <p align="center">
-  <img src="https://github.com/isalbineli/IMBags/blob/main/diagrama%20cliente%20(1).png" >  
+  <img src="MEU FLUXO" >  
 </p>
 
 
