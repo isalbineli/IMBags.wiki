@@ -31,7 +31,7 @@
 | 11) Administrador armazena a confirmação para registro futuros |   |  
 |   | <p>12) Sistema armazena aguarda confirmação do fornecedor</p><p>13) Sistema notifica o Adminitrador da sua resposta e aprovação do envio da bolsa </p>|  
 | 14) Administrador acessa a resposta do fornecedor |   |  
-| <p>15) Administrador vincula na base e plataforma a permissão entre cliente x fornecedor e a compra emitida”</p><p>
+| <p>15) Administrador vincula na plataforma o relacionamento entre cliente e fornecedor com a compra emitida</p><p>
 |   | 16) Sistema exibe informações finais do processo, validade do login, perfil associado e histórico de transações</p><p>
 |   | 17) Sistema salva informações e envia notificações finais para cliente, fornecedor, entregador e administrador.
 
