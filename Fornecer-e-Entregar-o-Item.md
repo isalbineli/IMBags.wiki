@@ -1,5 +1,4 @@
 #| Autora: Bárbara Teixeira Duarte | TIA: 4161519-0 |
-|-----|-----|
 
 **#Visão do entregador**
 
@@ -57,7 +56,7 @@
 | 19)Usuário recebe o reebolso do produto |
 
 
-****3)Endereço invalido ou ausencia de uma entidade resposavel para/por receber o item solicitado ****
+**3)Endereço invalido ou ausencia de uma entidade resposavel para/por receber o item solicitado**
 | Ações  do ator | Ações do sitema  |
 |-----|-----|
 | 14) Entregador emite uma notificação de que o endereço esta incorreto ou de que não ha ninguem para receber o produto  |
