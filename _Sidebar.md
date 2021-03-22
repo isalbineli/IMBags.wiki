@@ -10,7 +10,7 @@
 
 * [Diagrama de Fluxo de Atividade](https://github.com/isalbineli/IMBags/wiki/Cen%C3%A1rio-de-Neg%C3%B3cio-da-Aplica%C3%A7%C3%A3o#diagrama-de-fluxo-de-atividade)
 * [Diagrama de Casos de Uso e Informações](https://github.com/isalbineli/IMBags/wiki/Diagrama-de-Casos-de-Uso-e-Informa%C3%A7%C3%B5es)
-* Cenário de Negócio da Aplicação
+* [Cenário de Negócio da Aplicação](https://github.com/isalbineli/IMBags/wiki/Cen%C3%A1rio-de-Neg%C3%B3cio-da-Aplica%C3%A7%C3%A3o)
 * [Atores](https://github.com/isalbineli/IMBags/wiki/Diagrama-de-Casos-de-Uso-e-Informa%C3%A7%C3%B5es#atores)
 * [Dicionário](https://github.com/isalbineli/IMBags/wiki/Diagrama-de-Casos-de-Uso-e-Informa%C3%A7%C3%B5es#dicion%C3%A1rio)
 
