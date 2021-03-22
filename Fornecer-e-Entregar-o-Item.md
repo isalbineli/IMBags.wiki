@@ -1,7 +1,7 @@
 #| Autora: Bárbara Teixeira Duarte | TIA: 4161519-0 |
 |-----|-----|
 
-**##Visão do entregador ** 
+****##Visão do entregador ** **
 
 |Identificador | UC003 |
 |-----|-----|
@@ -37,7 +37,7 @@
 | 12) Entregador confirma a enterga à residencia | 
 | | 13) Sistema passa as notificações ao vendedor |
 
-****##Fluxo Alternativo ****
+******##Fluxo Alternativo ******
 
 ****1) Cliente cancela o pedido****
 | Ações  do ator | Ações do sistema  |
