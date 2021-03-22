@@ -19,7 +19,7 @@
 [3.3 Dicionário](https://github.com/isalbineli/IMBags/wiki/Diagrama-de-Casos-de-Uso-e-Informa%C3%A7%C3%B5es#dicion%C3%A1rio)  
 [3.4 Diagrama de Casos de Uso](https://github.com/isalbineli/IMBags/wiki/Diagrama-de-Casos-de-Uso-e-Informa%C3%A7%C3%B5es#diagrama-de-caso-de-uso)  
 
-## 4. Cenários de Caso de uso
+## 4. Cenários de Caso de Uso
 
 [4.1 Programar Aluguel do item](Programar-Aluguel-do-Item)  
 [4.2 Aprovar e Administrar o Sistema](Aprovar-e-Administrar-o-Sistema)  
