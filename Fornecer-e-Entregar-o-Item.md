@@ -37,7 +37,7 @@
 | 12) Entregador confirma a enterga à residencia | 
 | | 13) Sistema passa as notificações ao vendedor |
 
-**#Fluxo Alternativo **
+**#Fluxo Alternativo**
 
 ****1) Cliente cancela o pedido****
 | Ações  do ator | Ações do sistema  |
@@ -57,7 +57,7 @@
 | 19)Usuário recebe o reebolso do produto |
 
 
-**_**3)Endereço invalido ou ausencia de uma entidade resposavel para/por receber o item solicitado **_**
+****3)Endereço invalido ou ausencia de uma entidade resposavel para/por receber o item solicitado ****
 | Ações  do ator | Ações do sitema  |
 |-----|-----|
 | 14) Entregador emite uma notificação de que o endereço esta incorreto ou de que não ha ninguem para receber o produto  |
