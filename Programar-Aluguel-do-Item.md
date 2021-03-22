@@ -40,7 +40,7 @@
 
 |  Ações do Ator | Ações do Sistema  |  
 |-----|-----|  
-|   | <p>1) Sistema informa que os dados informados estão incorretos</p><p>2) Sistema volta a operar no passo</p>|  
+|   | <p>1) Sistema informa que os dados informados estão incorretos</p><p>2) Sistema volta a operar no passo 1</p>|  
 
 
 ### _Passo 2: Cliente não é cadastrado_  
