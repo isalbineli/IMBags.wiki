@@ -40,7 +40,6 @@
 **#Fluxo Alternativo **
 
 **1) Cliente cancela o pedido**
-|-----|-----|
 | Ações  do ator | Ações do sistema  |
 |-----|-----|
 | 14) Usuário efetiva o cancelamento do produto dentro do prazo permitido | 
