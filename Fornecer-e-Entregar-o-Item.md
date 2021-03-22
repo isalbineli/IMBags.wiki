@@ -76,7 +76,7 @@
 ## Diagrama  
 
 <p align="center">
-  <img src="https://github.com/isalbineli/IMBags/blob/main/Diagrama 3.png" >  
+  <img src="https://github.com/isalbineli/IMBags/blob/main/diagrama 3.png" >  
 </p>
 
 
