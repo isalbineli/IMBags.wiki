@@ -38,7 +38,6 @@
 | | 13) Sistema passa as notificações ao vendedor |
 
 **#Fluxo Alternativo **
-|-----|-----|
 **#1) Cliente cancela o pedido**
 |-----|-----|
 | Ações  do ator | Ações do sistema  |
@@ -48,7 +47,6 @@
 | | 16)Sistema volta a operar normalmente e deixa as informações requerida pelo usuário salvas caso ele deseje realizar novamente a compra  |
 
 **#2)Cliente não recebe o pedido ou o pedido chega danificado ao mesmo **
-|-----|-----|
 | Ações do ator  | Ações do sistema |  
 |-----|-----|
 | 14) Usuário notifica que não recebeu ou a respeito da danificação do produto |
@@ -60,7 +58,6 @@
 
 
 **#3)Endereço invalido ou ausencia de uma entidade resposavel para/por receber o item solicitado **
-|-----|-----|
 | Ações  do ator | Ações do sitema  |
 |-----|-----|
 | 14) Entregador emite uma notificação de que o endereço esta incorreto ou de que não ha ninguem para receber o produto  |
