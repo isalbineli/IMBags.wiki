@@ -1,7 +1,8 @@
 Teste
 
-1. Home
-1. 1. Descrição
+##Home
+
+1. 2. Descrição
 1. 1. Equipe
 1. 1. Vídeo Explicativo
 1. 1. Aprovar e Administrar o Sistema
