@@ -3,8 +3,6 @@
 * [Home](https://github.com/isalbineli/IMBags/wiki)
 * [Equipe](https://github.com/isalbineli/IMBags/wiki/Equipe)
 * [Descrição](https://github.com/isalbineli/IMBags/wiki/Descri%C3%A7%C3%A3o)
-* [Vídeo Explicativo](https://github.com/isalbineli/IMBags/wiki/V%C3%ADdeo-Explicativo:-Modelo-de-Casos-de-Uso)
-
 
 ## Diagramas de Casos de uso e Informações
 
@@ -24,3 +22,7 @@
 * [Programar Aluguel do item](https://github.com/isalbineli/IMBags/wiki/Programar-Aluguel-do-Item)
 * [Aprovar e Administrar o Sistema](https://github.com/isalbineli/IMBags/wiki/Aprovar-e-Administrar-o-Sistema)
 * [Fornecer e Entregar o item](https://github.com/isalbineli/IMBags/wiki/Fornecer-e-Entregar-o-Item)
+
+## Vídeo Explicativo e Apresentação
+
+* [Vídeo Explicativo](https://github.com/isalbineli/IMBags/wiki/V%C3%ADdeo-Explicativo:-Modelo-de-Casos-de-Uso)
