@@ -24,15 +24,15 @@
 
 | Ações  do ator |
 |-----|-----|
-|Ações  do Sistema   
+|Ações  do Sistema |
 | 1) Usuário consulta informação a respeito das datas disponiveis para entrega |
-|                    | 2) Sistema exibe os agendamentos já existentes  |
-| 3) Usuário solicita agendamento  |
+|                    | 2) Sistema exibe os agendamentos já existentes |
+| 3) Usuário solicita agendamento |
 | |4) Sistema exibe as datas disponiveis | 
 | 5) Usuário informa o dia escolhido |
 | | 6) Sistema recebe, agenda e envia um e mail de notificaçãoa respeito da data da entrega  |
 | | 7) Sistema confirma a solicitação de pagamento |
-| | 8) Sistema envia um email com codigo de rastreamento do/s produto/s solicitado/s para que oo usuário possa acompanhar a entrega de seu pedido  |
+| | 8) Sistema envia um email com codigo de rastreamento do/s produto/s solicitado/s para que o usuário possa acompanhar a entrega de seu pedido  |
 | 9) O produto é retirado pelo entregador  |
 | | 10) Entregador encamminha o produto até a residencia informada |
 | 11)Usuário notifica o recebimento do produto  |
