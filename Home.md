@@ -43,9 +43,9 @@ Tema: Alguém faz cessão de uso de "algo" de outro alguém durante um período 
 [4.2 Aprovar e Administrar o Sistema](Aprovar-e-Administrar-o-Sistema)  
 [4.3 Fornecer e Entregar o item](Fornecer-e-Entregar-o-Item)  
 
-### 5. Vídeo Explicativo e Apresentação
+### 5. Vídeo Explicativo: Modelo de Casos de Uso
 
-[5.1 Vídeo Explicativo](https://github.com/isalbineli/IMBags/wiki/V%C3%ADdeo-Explicativo:-Modelo-de-Casos-de-Uso)
+[5.1 Vídeo Explicativo e Apresentação](https://github.com/isalbineli/IMBags/wiki/V%C3%ADdeo-Explicativo:-Modelo-de-Casos-de-Uso)
 
 
 Em construção...
