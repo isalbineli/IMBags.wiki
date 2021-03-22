@@ -33,7 +33,7 @@ Tema: Alguém faz cessão de uso de "algo" de outro alguém durante um período 
 [5.1. Programar Aluguel do item](https://github.com/isalbineli/IMBags/wiki/Programar-Aluguel-do-Item)  
 [5.2. Aprovar e Administrar o Sistema](https://github.com/isalbineli/IMBags/wiki/Aprovar-e-Administrar-o-Sistema)  
 [5.3. Fornecer e Entregar o item](https://github.com/isalbineli/IMBags/wiki/Fornecer-e-Entregar-o-Item)  
-[6. Vídeo Explicativo: Modelo de Casos de Uso]()  
+[6. Vídeo Explicativo: Modelo de Casos de Uso](https://github.com/isalbineli/IMBags/wiki/V%C3%ADdeo-Explicativo:-Modelo-de-Casos-de-Uso)  
 
 
 
