@@ -68,7 +68,7 @@
 | | 20) Sistema fica no aguardo das proximas etapas e se nada for concretizado(ou ao final da realização), ele volta a operar  normalmente  |
 
 
-**#Diagrama  **
+**#Diagrama**
 
 <p align="center">
   <img src="https://github.com/isalbineli/IMBags/blob/main/diagrama 3.png" >  
