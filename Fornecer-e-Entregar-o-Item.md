@@ -1,7 +1,7 @@
 #| Autora: Bárbara Teixeira Duarte | TIA: 4161519-0 |
 |-----|-----|
 
-**#Visão do entregador ** 
+**##Visão do entregador ** 
 
 |Identificador | UC003 |
 |-----|-----|
@@ -20,7 +20,7 @@
 | Ponto de extensão | N/A |
 
 
-****#Fluxo Principal****
+****##Fluxo Principal****
 | Ações  do ator |Ações  do Sistema |
 |-----|-----|
 | 1) Usuário consulta informação a respeito das datas disponiveis para entrega |
@@ -37,16 +37,16 @@
 | 12) Entregador confirma a enterga à residencia | 
 | | 13) Sistema passa as notificações ao vendedor |
 
-**#Fluxo Alternativo **
+****##Fluxo Alternativo ****
 
-**1) Cliente cancela o pedido**
+****1) Cliente cancela o pedido****
 | Ações  do ator | Ações do sistema  |
 |-----|-----|
 | 14) Usuário efetiva o cancelamento do produto dentro do prazo permitido | 
 | | 15)Sistema emite a notificação e cancela emissão/separação do/s produto/s |
 | | 16)Sistema volta a operar normalmente e deixa as informações requerida pelo usuário salvas caso ele deseje realizar novamente a compra  |
 
-****2)Cliente não recebe o pedido ou o pedido chega danificado ao mesmo ****
+******2)Cliente não recebe o pedido ou o pedido chega danificado ao mesmo ******
 | Ações do ator  | Ações do sistema |  
 |-----|-----|
 | 14) Usuário notifica que não recebeu ou a respeito da danificação do produto |
@@ -57,7 +57,7 @@
 | 19)Usuário recebe o reebolso do produto |
 
 
-_**3)Endereço invalido ou ausencia de uma entidade resposavel para/por receber o item solicitado **_
+**_**3)Endereço invalido ou ausencia de uma entidade resposavel para/por receber o item solicitado **_**
 | Ações  do ator | Ações do sitema  |
 |-----|-----|
 | 14) Entregador emite uma notificação de que o endereço esta incorreto ou de que não ha ninguem para receber o produto  |
