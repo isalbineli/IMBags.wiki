@@ -1,4 +1,4 @@
-# Autora: Bárbara Teixeira Duarte | TIA: 4161519-0 
+|# Autora: Bárbara Teixeira Duarte | TIA: 4161519-0 |
 
 **#Visão do entregador**
 
