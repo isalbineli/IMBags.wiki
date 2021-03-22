@@ -1,28 +1,30 @@
-## Case e Proposta
+## 1. Case e Proposta  
 
-* [Home](https://github.com/isalbineli/IMBags/wiki)
-* [Equipe](https://github.com/isalbineli/IMBags/wiki/Equipe)
-* [Descrição](https://github.com/isalbineli/IMBags/wiki/Descri%C3%A7%C3%A3o)
+[1.1 Home](https://github.com/isalbineli/IMBags/wiki)  
+[1.2 Equipe](https://github.com/isalbineli/IMBags/wiki/Equipe)  
+[1.3 Descrição](https://github.com/isalbineli/IMBags/wiki/Descri%C3%A7%C3%A3o)  
 
-## Diagramas de Casos de uso e Informações
+## 2. Cenário de Negócio da Aplicação  
 
-* [Diagrama de Fluxo de Atividade](https://github.com/isalbineli/IMBags/wiki/Cen%C3%A1rio-de-Neg%C3%B3cio-da-Aplica%C3%A7%C3%A3o#diagrama-de-fluxo-de-atividade)
-* [Diagrama de Casos de Uso e Informações](https://github.com/isalbineli/IMBags/wiki/Diagrama-de-Casos-de-Uso-e-Informa%C3%A7%C3%B5es)
-* [Cenário de Negócio da Aplicação](https://github.com/isalbineli/IMBags/wiki/Cen%C3%A1rio-de-Neg%C3%B3cio-da-Aplica%C3%A7%C3%A3o)
-* [Atores](https://github.com/isalbineli/IMBags/wiki/Diagrama-de-Casos-de-Uso-e-Informa%C3%A7%C3%B5es#atores)
-* [Dicionário](https://github.com/isalbineli/IMBags/wiki/Diagrama-de-Casos-de-Uso-e-Informa%C3%A7%C3%B5es#dicion%C3%A1rio)
+[2.1 Análise do Cenário Negócio de Negócio](https://github.com/isalbineli/IMBags/wiki/Cen%C3%A1rio-de-Neg%C3%B3cio-da-Aplica%C3%A7%C3%A3o#an%C3%A1lise-do-cen%C3%A1rio-de-neg%C3%B3cio)  
+[2.2 Fronteiras do Negócio](https://github.com/isalbineli/IMBags/wiki/Cen%C3%A1rio-de-Neg%C3%B3cio-da-Aplica%C3%A7%C3%A3o#fronteiras-do-neg%C3%B3cio)  
+[2.3 Atividades do Negócio](https://github.com/isalbineli/IMBags/wiki/Cen%C3%A1rio-de-Neg%C3%B3cio-da-Aplica%C3%A7%C3%A3o#atividades-do-neg%C3%B3cio)  
+[2.4 Entrada e Saída das Atividades](https://github.com/isalbineli/IMBags/wiki/Cen%C3%A1rio-de-Neg%C3%B3cio-da-Aplica%C3%A7%C3%A3o#entrada-e-sa%C3%ADda-das-atividades)  
+[2.4.1 Diagrama de Fluxo de Atividade](https://github.com/isalbineli/IMBags/wiki/Cen%C3%A1rio-de-Neg%C3%B3cio-da-Aplica%C3%A7%C3%A3o#diagrama-de-fluxo-de-atividade)  
 
-## Cenários de Caso de uso
+## 3. Diagrama de Casos de Uso e Informações
 
-* [Cenário de Caso de Uso](https://github.com/isalbineli/IMBags/wiki/Cen%C3%A1rio-de-Neg%C3%B3cio-da-Aplica%C3%A7%C3%A3o)
-* [Análise do cenário de negócio](https://github.com/isalbineli/IMBags/wiki/Cen%C3%A1rio-de-Neg%C3%B3cio-da-Aplica%C3%A7%C3%A3o#an%C3%A1lise-do-cen%C3%A1rio-de-neg%C3%B3cio)
-* [Fronteiras do Negócio](https://github.com/isalbineli/IMBags/wiki/Cen%C3%A1rio-de-Neg%C3%B3cio-da-Aplica%C3%A7%C3%A3o#fronteiras-do-neg%C3%B3cio)
-* [Atividades do Negócio](https://github.com/isalbineli/IMBags/wiki/Cen%C3%A1rio-de-Neg%C3%B3cio-da-Aplica%C3%A7%C3%A3o#atividades-do-neg%C3%B3cio)
-* [Entrada e Saída das Atividades](https://github.com/isalbineli/IMBags/wiki/Cen%C3%A1rio-de-Neg%C3%B3cio-da-Aplica%C3%A7%C3%A3o#entrada-e-sa%C3%ADda-das-atividades)
-* [Programar Aluguel do item](https://github.com/isalbineli/IMBags/wiki/Programar-Aluguel-do-Item)
-* [Aprovar e Administrar o Sistema](https://github.com/isalbineli/IMBags/wiki/Aprovar-e-Administrar-o-Sistema)
-* [Fornecer e Entregar o item](https://github.com/isalbineli/IMBags/wiki/Fornecer-e-Entregar-o-Item)
+[3.1 Atores](https://github.com/isalbineli/IMBags/wiki/Diagrama-de-Casos-de-Uso-e-Informa%C3%A7%C3%B5es#atores)  
+[3.2 Processos](https://github.com/isalbineli/IMBags/wiki/Diagrama-de-Casos-de-Uso-e-Informa%C3%A7%C3%B5es#processos)  
+[3.3 Dicionário](https://github.com/isalbineli/IMBags/wiki/Diagrama-de-Casos-de-Uso-e-Informa%C3%A7%C3%B5es#dicion%C3%A1rio)  
+[3.4 Diagrama de Casos de Uso](https://github.com/isalbineli/IMBags/wiki/Diagrama-de-Casos-de-Uso-e-Informa%C3%A7%C3%B5es#diagrama-de-caso-de-uso)  
 
-## Vídeo Explicativo e Apresentação
+## 4. Cenários de Caso de uso
 
-* [Vídeo Explicativo](https://github.com/isalbineli/IMBags/wiki/V%C3%ADdeo-Explicativo:-Modelo-de-Casos-de-Uso)
+[4.1 Programar Aluguel do item](Programar-Aluguel-do-Item)  
+[4.2 Aprovar e Administrar o Sistema](Aprovar-e-Administrar-o-Sistema)  
+[4.3 Fornecer e Entregar o item](Fornecer-e-Entregar-o-Item)  
+
+## 5. Vídeo Explicativo e Apresentação
+
+[5.1 Vídeo Explicativo](https://github.com/isalbineli/IMBags/wiki/V%C3%ADdeo-Explicativo:-Modelo-de-Casos-de-Uso)
