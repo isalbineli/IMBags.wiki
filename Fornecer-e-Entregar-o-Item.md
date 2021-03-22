@@ -22,11 +22,10 @@
 |-----|-----|
 #Fluxo Principal
 
-| Ações  do ator |
+| Ações  do ator |Ações  do Sistema |
 |-----|-----|
-|Ações  do Sistema |
 | 1) Usuário consulta informação a respeito das datas disponiveis para entrega |
-|                    | 2) Sistema exibe os agendamentos já existentes |
+| | 2) Sistema exibe os agendamentos já existentes |
 | 3) Usuário solicita agendamento |
 | |4) Sistema exibe as datas disponiveis | 
 | 5) Usuário informa o dia escolhido |
