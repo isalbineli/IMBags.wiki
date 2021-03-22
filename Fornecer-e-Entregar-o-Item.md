@@ -45,7 +45,7 @@
 | | 15)Sistema emite a notificação e cancela emissão/separação do/s produto/s |
 | | 16)Sistema volta a operar normalmente e deixa as informações requerida pelo usuário salvas caso ele deseje realizar novamente a compra  |
 
-**2)Cliente não recebe o pedido ou o pedido chega danificado ao mesmo **
+** 2)Cliente não recebe o pedido ou o pedido chega danificado ao mesmo **
 | Ações do ator  | Ações do sistema |  
 |-----|-----|
 | 14) Usuário notifica que não recebeu ou a respeito da danificação do produto |
