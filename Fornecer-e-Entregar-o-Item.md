@@ -19,9 +19,8 @@
 | Ponto de incusão | N/A |
 | Ponto de extensão | N/A |
 
-|-----|-----|
+
 **#Fluxo Principal**
-|-----|-----|
 | Ações  do ator |Ações  do Sistema |
 |-----|-----|
 | 1) Usuário consulta informação a respeito das datas disponiveis para entrega |
