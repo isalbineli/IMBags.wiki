@@ -39,7 +39,8 @@
 | | 13) Sistema passa as notificações ao vendedor |
 
 #Fluxo Alternativo 
-1) Cliente cancela o pedido
+|-----|-----|
+#1) Cliente cancela o pedido
 |-----|-----|
 | Ações  do ator | Ações do sistema  |
 |-----|-----|
