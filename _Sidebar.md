@@ -23,5 +23,4 @@
 * [Entrada e Saída das Atividades](https://github.com/isalbineli/IMBags/wiki/Cen%C3%A1rio-de-Neg%C3%B3cio-da-Aplica%C3%A7%C3%A3o#entrada-e-sa%C3%ADda-das-atividades)
 * [Programar Aluguel do item](https://github.com/isalbineli/IMBags/wiki/Programar-Aluguel-do-Item)
 * [Aprovar e Administrar o Sistema](https://github.com/isalbineli/IMBags/wiki/Aprovar-e-Administrar-o-Sistema)
-* Aprovar e Administrar o Sistema
 * [Fornecer e Entregar o item](https://github.com/isalbineli/IMBags/wiki/Fornecer-e-Entregar-o-Item)
