@@ -73,7 +73,7 @@
 ## Diagrama  
 
 <p align="center">
-  <img src="https://github.com/isalbineli/IMBags/blob/main/diagrama%20cliente%20(1).png" >  
+  <img src="https://github.com/isalbineli/IMBags/blob/main/diagrama%20cliente%20(2).png" >  
 </p>
 
 
