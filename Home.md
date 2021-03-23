@@ -2,7 +2,7 @@
 
 ### 
 <p align="center">
-  <img src="https://github.com/isalbineli/IMBags/blob/main/logo.PNG" width="150">   
+  <img src="https://github.com/isalbineli/IMBags/blob/main/Apresenta%C3%A7%C3%A3o%20de%20Slides%20do%20PowerPoint%20%20-%20%20Apresenta%C3%A7%C3%A3o1%2022_03_2021%2023_49_13%20(2).png" width="2000">   
 </p>
 
 ##
