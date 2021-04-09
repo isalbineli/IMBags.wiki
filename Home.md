@@ -47,5 +47,7 @@ Tema: Alguém faz cessão de uso de "algo" de outro alguém durante um período 
 
 [5.1 Vídeo Explicativo e Apresentação](https://github.com/isalbineli/IMBags/wiki/V%C3%ADdeo-Explicativo:-Modelo-de-Casos-de-Uso)
 
+### [6. Diagrama de Classe de Domínio]()  
 
+ 
 Em construção...
