@@ -28,3 +28,11 @@
 ## 5. Vídeo Explicativo: Modelo de Casos de Uso
 
 [5.1 Vídeo Explicativo e Apresentação](https://github.com/isalbineli/IMBags/wiki/V%C3%ADdeo-Explicativo:-Modelo-de-Casos-de-Uso)
+
+## 6. Classe de Domínio  
+
+[6.1 Substantivos](https://github.com/isalbineli/IMBags/wiki/Classe-de-Dom%C3%ADnio#substantivos)  
+
+[6.2 Diagrama de Classe de Domínio](https://github.com/isalbineli/IMBags/wiki/Classe-de-Dom%C3%ADnio#diagrama-de-classe-de-dom%C3%ADnio)   
+
+[6.3 Identidade Conceitual das Classes](https://github.com/isalbineli/IMBags/wiki/Classe-de-Dom%C3%ADnio#identidade-conceitual-das-classes) 
