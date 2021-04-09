@@ -3,14 +3,19 @@
 
 A rede IMBags é responsável por fornecer o aluguel de bolsas das melhores marcas e com a maior qualidade para os nossos consumidores. Nossa rede abrange o público voltado a vaidade e admiradores de moda, a fim de complementar a roupa dos nossos usuários ao optarem por nossos produtos. Baseado nas melhores marcas como Gucci, Armani, LW, Chanel, entre muitas outras, nossa rede disponibiliza um vasto leque de opções para todas as idades e gostos!  
 
-Para realizar o aluguel o usuário entra na plataforma, escolhe o modelo que mais lhe agrada, seleciona o período desejado, adiciona ao carrinho e assim, segue com o processo de aluguel. Ao prosseguir, ele é encaminhado para uma página que podemos chamar de resumo de compras, onde ele vê o produto escolhido, frete e valor final. Após a confirmação de que o cliente quer prosseguir com a compra, ele é direcionado para a aba de finalização de compra.  
-
-Ao ser direcionado, caso ele já seja um de nossos clientes e já esteja logado (caso ele não esteja logado, o site neste momento solicita que o usuário faça seu login) o site o encaminha para a aba de finalização. Caso ele ainda não seja nosso cliente, o usuário passa para a etapa de realizar o cadastro em nossa plataforma, assim, ele preenche um formulário com alguns dados pessoais como nome, e-mail, telefone e endereço e ao terminar o cadastro, ele, como agora, um de nossos usuários, é finalmente encaminhado para a página de finalização.  
-Nesta última etapa, o usuário informa o método de pagamento e preenche os dados solicitados, como, por exemplo, os dados de cartões crédito/débito; caso já conste essa informação em seu cadastro, o cliente passa para uma etapa de confirmação de dados de pagamento e do endereço para qual será encaminhado o produto. O cliente também tem a opção de direcionar o objeto para um endereço diferente do constatado em seu cadastro e confirma também o nome da pessoa que vai receber o produto, além das datas escolhidas. Ao confirmar estas informações, o cliente finaliza a compra e é só aguardar a confirmação via e-mail e pelo dia da chegada de seu produto. Nossos entregadores levam o produto até você em uma embalagem esterilizada para a sua proteção e para a garantia de qualidade de nossos produtos!  
-
 A motivação maior do nosso projeto é alugar itens de luxo por um valor mais acessível, evitando que os clientes gastem uma grande quantia de dinheiro e depois não utilizem mais esse item com tanta frequência a fim de fazer a compra valer a pena. Assim, os clientes podem ter a experiência de usar um produto que acham legal, bonito e chique em alguma ocasião especial sem ter problemas com alto custo e desperdício de dinheiro, além de colaborar com o ambiente desacelerando a confecção de mais itens desse tipo.  
 
-A IMBags atende em todo o estado de São Paulo de maneira remota.   
+Para realizar o aluguel, o usuário acessa a plataforma, escolhe o modelo que mais lhe agrada e seleciona o período de aluguel desejado. Em seguida, deve inserir seu CEP, e assim, segue com o processo de aluguel.   
+Ao prosseguir, ele é encaminhado para uma página que podemos chamar de resumo de compras, onde ele vê o produto escolhido, frete de entrega e retirada e o valor final. Então, o cliente deve prosseguir com a compra indo para a aba de finalização do pedido.  
+
+Caso o usuário já seja um de nossos clientes e já esteja logado na plataforma, é direcionado diretamente para a efetuação do pagamento, caso contrário, a plataforma solicita que o usuário faça seu login em sua conta ou crie a sua conta. Para criação da conta é necessário preencher um formulário com alguns dados pessoais como nome, e-mail, telefone e endereço.
+Ao terminar o cadastro, ele, como agora, um de nossos usuários, é finalmente encaminhado para a efetuação do pagamento.  
+ 
+Nesta última etapa, o usuário informa o método de pagamento e preenche os dados solicitados, como, por exemplo, os dados de cartões crédito/débito; caso já conste essa informação em seu cadastro, o cliente passa para uma etapa de confirmação de dados de pagamento e do endereço para qual será encaminhado o produto. O cliente também tem a opção de direcionar o objeto para um endereço diferente do constatado em seu cadastro e confirma também o nome da pessoa que vai receber o produto, além das datas escolhidas. Ao confirmar estas informações, o cliente finaliza a compra e é só aguardar a confirmação via e-mail e pelo dia da chegada de seu produto.  
+
+Nossos entregadores levam o produto até você em uma embalagem esterilizada para a sua proteção e para a garantia de qualidade de nossos produtos! Quando o período do aluguel terminar, um de nossos entregadores irão até seu endereço cadastrado e buscará o item.
+
+A IMBags atende em toda a cidade de São Paulo de maneira remota.   
  
 ## Fronteiras do Negócio
 
@@ -25,7 +30,6 @@ A IMBags atende em todo o estado de São Paulo de maneira remota.
 * Realizar o Login; 
 * Realizar o cadastro;
 * Solicitar o agendamento do aluguel;
-* Receber solicitação de pagamento;
 * Realizar o pagamento; 
 * Utilizar o item alugado;
 * Devolver ao entregador o item.
@@ -35,9 +39,10 @@ A IMBags atende em todo o estado de São Paulo de maneira remota.
 * Realizar integrações com APIS ou outros sistemas;
 * Realizar a gestão de acesso dos usuários, concedendo ou removendo acessos individuais ou baseados em grupos;
 * Verificar a disponibilidade do produto;
-* Emitir a solicitação de pagamento;
+* Solicitar o pagamento;
 * Receber o pagamento;
 * Enviar a solicitação do item ao fornecedor;
+* Informar a recepção do pedido, com disparos de e-mails ao cliente;
 * Informar a falta de pagamento ou a confirmação de pagamento, com disparos de e-mails ao cliente;
 * Receber a atualização do status do pedido (entregue, retirado, devolvido).
 ### Fornecedor
