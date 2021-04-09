@@ -23,11 +23,11 @@
 
 [4.1 Especificações dos Cenários de Caso de Uso](https://github.com/isalbineli/IMBags/wiki/Cen%C3%A1rios-de-Caso-de-Uso)  
 [4.1.1 Programar Aluguel do item](Programar-Aluguel-do-Item)  
-[4.1.2 Aprovar e Administrar o Sistema](Aprovar-e-Administrar-o-Sistema)  
-[4.1.3 Fornecer o item](Fornecer-o-Item) 
-[4.1.4 Entregar o item](Entregar-o-Item)  
+[4.1.2 Aprovar e Administrar o Sistema](Aprovar-e-Administrar-o-Sistema)   
+[4.1.3 Fornecer o item](Fornecer-o-Item)  
+[4.1.4 Entregar o item](Entregar-o-Item)   
 
-## 5. Vídeo Explicativo: Modelo de Casos de Uso
+## 5. Vídeo Explicativo: Modelo de Casos de Uso  
 
 [5.1 Vídeo Explicativo e Apresentação](https://github.com/isalbineli/IMBags/wiki/V%C3%ADdeo-Explicativo:-Modelo-de-Casos-de-Uso)
 
