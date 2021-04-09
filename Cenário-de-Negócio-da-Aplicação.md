@@ -32,7 +32,8 @@ A IMBags atende em toda a cidade de São Paulo de maneira remota.
 * Solicitar o agendamento do aluguel;
 * Realizar o pagamento; 
 * Utilizar o item alugado;
-* Devolver ao entregador o item.
+* Devolver ao entregador o item;
+* Avaliar sua experiência com o item.
 ### Administrador 
 * Realizar manutenções sistêmicas;
 * Realizar rotinas;
@@ -44,13 +45,14 @@ A IMBags atende em toda a cidade de São Paulo de maneira remota.
 * Enviar a solicitação do item ao fornecedor;
 * Informar a recepção do pedido, com disparos de e-mails ao cliente;
 * Informar a falta de pagamento ou a confirmação de pagamento, com disparos de e-mails ao cliente;
-* Receber a atualização do status do pedido (entregue, retirado, devolvido).
+* Receber a atualização do status do pedido (entregue, retirado, devolvido);
+* Receber avaliações do cliente e do fornecedor.
 ### Fornecedor
 * Receber solicitação de entrega do item;
 * Entregar ao serviço de entrega o item para o aluguel;
 * Informar a atualização do status do pedido (entregue, retirado, devolvido);
-* Receber a devolução do item que estava alugado.
- 
+* Receber a devolução do item que estava alugado;
+* Avaliar como está o item após o aluguel.
 ### Entregador  
 * Pegar o pedido com o fornecedor;
 * Entregar o pedido ao cliente na data marcada;
