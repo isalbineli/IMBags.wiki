@@ -18,10 +18,8 @@
 
 |  Ações do Ator | Ações do Sistema  |  
 |-----|-----|  
-
-
 | 1) Cliente acessa plataforma |   |  
-|  | 2) Sistema exibe na tela um leque de opções de bolsas disponíveis para aluguel | 
+|  | 2) Sistema exibe na tela um leque de opções de bolsas disponíveis para aluguel |  
 | 3) Cliente escolhe a bolsa desejada clicando nela |   |  
 |   |   4) Sistema apresenta uma tela com as informações sobre o item e um calendário com as datas disponíveis para o aluguel da bolsa |  
 | 5) Cliente seleciona o período no calendário que gostaria de realizar o aluguel |   |  
@@ -58,27 +56,29 @@
 
 ### _Passo 12: Cliente não está logado em sua conta na plataforma_
 
+
+|  Ações do Ator | Ações do Sistema  |   
+|-----|-----|   
 |   |  <p>12) Sistema verifica que o cliente não está logado em sua conta</p> <p>13) Sistema solicita que o cliente realize o login em sua conta ou crie uma conta nova</p> |  
 | 14) Cliente preenche dados ou para logar em sua conta já existente ou para criar uma conta nova |   |  
 |   | <p>15) Sistema valida os dados inseridos pelo cliente</p><p>16) Sistema cria a conta nova armazenando os dados informados ou loga direto na conta já existente</p><p>17) Sistema volta a operar no passo 13</p> |  
 
-* Nesse caso, no passo 14 o cliente pode errar os dados de sua conta e o procedimento seria o seguinte:  
+#### Nesse caso, no passo 14 o cliente pode errar os dados de sua conta e o fluxo, então, seria o seguinte:  
 
-##### _Passo 15: Dados da conta incorretos_  
+###### _Passo 15: Dados da conta incorretos_  
 
 
-|  Ações do Ator | Ações do Sistema  |  
-|-----|-----|  
+|  Ações do Ator | Ações do Sistema  |   
+|-----|-----|   
 |   | <p>15) Sistema invalida os dados fornecidos pelo cliente</p><p>16) Sistema volta a operar no passo 13</p>|  
-
 
 
 ### _Passo 17: Pagamento não é aprovado_  
 
+
 |  Ações do Ator | Ações do Sistema  |  
 |-----|-----|  
 |   | <p> 17) Sistema recebe a informação de que o pagamento não foi aprovado</p><p>18) Sistema informa ao cliente a pendência de pagamento devido a recusa do método de pagamento escolhido</p><p>19) Sistema volta a operar no passo 13</p>|  
-
 
 ## Diagrama  
 
