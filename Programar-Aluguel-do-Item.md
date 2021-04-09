@@ -131,7 +131,7 @@
 ## Diagrama  
 
 <p align="center">
-  <img src="https://github.com/isalbineli/IMBags/blob/main/DIAGRAMA%20ATOR%20(1).jpg" >  
+  <img src="https://github.com/isalbineli/IMBags/blob/main/DIAGRAMA%20ATOR%20(1).jpg" width="10000" >  
 </p>
 
 
