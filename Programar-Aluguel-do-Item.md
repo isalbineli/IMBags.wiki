@@ -29,9 +29,10 @@
 | 11) Cliente confirma para prosseguir com o agendamento do aluguel  |   |  
 |  | <p>12) Sistema verifica se o cliente já está logado em sua conta</p><p>13) Sistema solicita o pagamento através de um formulário e dando opções de métodos de pagamento</p> |  
 | 14) Cliente preenche o formulário com os dados solicitados para efetuar o pagamento pelo método escolhido |   |  
-|   | <p>15) Sistema armazena o pedido do aluguel no banco de dados</p><p>15) Sistema dispara um e-mail ao usuário confirmando que recebeu o pedido</p><p>16) Sistema aguarda aprovação do pagamento<p>17) Sistema recebe confirmação de pagamento</p><p>18) Sistema informa ao cliente via e-mail que o pagamento foi confirmado</p> |  
-| <p>19) Cliente recebe o item</p><p>20) Cliente devolve o item</p><p>20) Cliente avalia sua experiência</p> |   |  
-
+|   | <p>15) Sistema armazena o pedido do aluguel no banco de dados</p><p>16) Sistema dispara um e-mail ao usuário confirmando que recebeu o pedido</p><p>17) Sistema aguarda aprovação do pagamento<p>18) Sistema recebe confirmação de pagamento</p><p>19) Sistema informa ao cliente via e-mail que o pagamento foi confirmado</p> |  
+| <p>20) Cliente recebe o item</p><p>21) Cliente devolve o item</p><p>22) Cliente avalia sua experiência</p> |   |  
+|  | <p>23) Sistema recebe avaliação do cliente e do fornecedor</p><p>24) Sistema envia por e-mail feedback para o cliente</p> |  
+| 25) Cliente recebe avaliação positiva de bom uso do item  |   |  
 
 ## Fluxo Alternativo  
 
@@ -73,12 +74,59 @@
 |   | <p>15) Sistema invalida os dados fornecidos pelo cliente</p><p>16) Sistema volta a operar no passo 13</p>|  
 
 
-### _Passo 17: Pagamento não é aprovado_  
+### _Passo 18: Pagamento não é aprovado_  
 
 
 |  Ações do Ator | Ações do Sistema  |  
 |-----|-----|  
-|   | <p> 17) Sistema recebe a informação de que o pagamento não foi aprovado</p><p>18) Sistema informa ao cliente a pendência de pagamento devido a recusa do método de pagamento escolhido</p><p>19) Sistema volta a operar no passo 13</p>|  
+|   | <p> 18) Sistema recebe a informação de que o pagamento não foi aprovado</p><p>19) Sistema informa ao cliente a pendência de pagamento devido a recusa do método de pagamento escolhido</p><p>20) Sistema volta a operar no passo 13</p>|  
+
+
+### _Passo 21: Cliente não devolve o item_  
+
+
+|  Ações do Ator | Ações do Sistema  |  
+|-----|-----|  
+| 21) Cliente não devolve o item |   |  
+|   | 22) Sistema envia uma notificação ao cliente dizendo que o cliente tem um prazo para enviar o item por sua conta ao endereço indicado |  
+| 23) Cliente envia o item ao endereço indicado |   |  
+|   | <p>24) Sistema recebe confirmação da devolução</p><p>24) Sistema volta operar no passo 21</p> |  
+
+
+#### Nesse caso, no passo 23 o cliente pode não enviar o item e o fluxo, então, seria o seguinte:  
+
+###### _Passo 23: Cliente não envia o item_  
+
+
+|  Ações do Ator | Ações do Sistema  |   
+|-----|-----|   
+| 23) Cliente não envia o item ao endereço indicado |   |  
+|   | 24) Sistema solicita um pagamento do valor integral da bolsa |  
+| 25) Cliente realiza o pagamento do valor integral da bolsa |   |  
+|   | <p>26) Sistema aguarda aprovação do pagamento<p>27) Sistema recebe confirmação de pagamento</p><p>28) Sistema informa ao cliente via e-mail que o pagamento foi confirmado</p><p>29) Sistema bloqueia o CPF desse usuário para agendamento de aluguel em nossa plataforma</p> |  
+ 
+
+### _Passo 25: Cliente não recebe avaliação positiva por bom uso do item_  
+
+
+|  Ações do Ator | Ações do Sistema  |  
+|-----|-----|  
+| 25) Cliente não recebe feedback positivo por bom uso |   |  
+|   | <p>26) Sistema envia uma notificação por e-mail ao cliente dizendo que o cliente danificou o item e por isso será cobrada uma taxa</p><p>27) Sistema solicita o pagamento da taxa</p> |  
+| 28) Cliente realiza o pagamento da taxa |   |  
+|   | <p>29) Sistema aguarda aprovação do pagamento<p>30) Sistema recebe confirmação de pagamento</p><p>31) Sistema informa ao cliente via e-mail que o pagamento foi confirmado</p> |  
+
+
+#### Nesse caso, no passo 28 o cliente pode não fazer o pagamento da taxa e o fluxo, então, seria o seguinte:  
+
+###### _Passo 28: Cliente não realiza pagamento da taxa_  
+
+
+|  Ações do Ator | Ações do Sistema  |   
+|-----|-----|   
+| 28) Cliente não realiza o pagamento da taxa |   |  
+|   | 29) Sistema bloqueia o CPF desse usuário para agendamento de aluguel em nossa plataforma |  
+ 
 
 ## Diagrama  
 
