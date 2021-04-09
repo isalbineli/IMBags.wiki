@@ -41,9 +41,9 @@
 
 |  Ações do Ator | Ações do Sistema  |  
 |-----|-----|  
-|   | <p> 4) Sistema apresenta uma tela com as informações sobre o item e informa que não há datas disponíveis para alugar aquele item</p><p> 6) Sistema da opção de voltar para tela inicial</p> |  
-|  7) Cliente clica para voltar a tela de início |   |  
-|   |  8) Sistema volta a operar no passo 2 do fluxo principal |  
+|   | <p> 4) Sistema apresenta uma tela com as informações sobre o item e informa que não há datas disponíveis para alugar aquele item</p><p> 5) Sistema da opção de voltar para tela inicial</p> |  
+|  6) Cliente clica para voltar a tela de início |   |  
+|   |  7) Sistema volta a operar no passo 2 do fluxo principal |  
 
 
 ### _Passo 11: Cliente não deseja mais prosseguir com o agendamento do aluguel_
