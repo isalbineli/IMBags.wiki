@@ -12,11 +12,16 @@
 [Acesse aqui!](https://github.com/isalbineli/IMBags/wiki/Aprovar-e-Administrar-o-Sistema)  
 
 
-## Fornecer e Entregar o Item
+## Fornecer o Item
 | Autora: Bárbara Teixeira Duarte | TIA: 4161519-0 |
 |-----|-----|  
 
-[Acesse aqui!](https://github.com/isalbineli/IMBags/wiki/Fornecer-e-Entregar-o-Item)  
+[Acesse aqui!](https://github.com/isalbineli/IMBags/wiki/Fornecer-o-Item)  
 
 
+## Entregar o Item
+| Autora: Bárbara Teixeira Duarte | TIA: 4161519-0 |
+|-----|-----|  
+
+[Acesse aqui!](https://github.com/isalbineli/IMBags/wiki/Entregar-o-Item)  
 
