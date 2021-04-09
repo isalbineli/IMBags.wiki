@@ -43,7 +43,7 @@
 |-----|-----|  
 |   | <p> 4) Sistema apresenta uma tela com as informações sobre o item e informa que não há datas disponíveis para alugar aquele item</p><p> 6) Sistema da opção de voltar para tela inicial</p> |  
 |  7) Cliente clica para voltar a tela de início |   |  
-|   |  8) Sistema volta a operar no passo 2 |  
+|   |  8) Sistema volta a operar no passo 2 do fluxo principal |  
 
 
 ### _Passo 11: Cliente não deseja mais prosseguir com o agendamento do aluguel_
@@ -52,7 +52,7 @@
 |  Ações do Ator | Ações do Sistema  |  
 |-----|-----|
 | 11) Cliente não confirma para prosseguir com o agendamento do aluguel  |   |  
-|   |  12) Sistema volta a operar no passo 2 |  
+|   |  12) Sistema volta a operar no passo 2 do fluxo principal |  
 
 
 ### _Passo 12: Cliente não está logado em sua conta na plataforma_
@@ -62,7 +62,7 @@
 |-----|-----|   
 |   |  <p>12) Sistema verifica que o cliente não está logado em sua conta</p> <p>13) Sistema solicita que o cliente realize o login em sua conta ou crie uma conta nova</p> |  
 | 14) Cliente preenche dados ou para logar em sua conta já existente ou para criar uma conta nova |   |  
-|   | <p>15) Sistema valida os dados inseridos pelo cliente</p><p>16) Sistema cria a conta nova armazenando os dados informados ou loga direto na conta já existente</p><p>17) Sistema volta a operar no passo 13</p> |  
+|   | <p>15) Sistema valida os dados inseridos pelo cliente</p><p>16) Sistema cria a conta nova armazenando os dados informados ou loga direto na conta já existente</p><p>17) Sistema volta a operar no passo 13 do fluxo principal</p> |  
 
 #### Nesse caso, no passo 14 o cliente pode errar os dados de sua conta e o fluxo, então, seria o seguinte:  
 
@@ -71,7 +71,7 @@
 
 |  Ações do Ator | Ações do Sistema  |   
 |-----|-----|   
-|   | <p>15) Sistema invalida os dados fornecidos pelo cliente</p><p>16) Sistema volta a operar no passo 13</p>|  
+|   | <p>15) Sistema invalida os dados fornecidos pelo cliente</p><p>16) Sistema volta a operar no passo 13 do fluxo alternativo do passo 12 </p>|  
 
 
 ### _Passo 18: Pagamento não é aprovado_  
@@ -79,7 +79,7 @@
 
 |  Ações do Ator | Ações do Sistema  |  
 |-----|-----|  
-|   | <p> 18) Sistema recebe a informação de que o pagamento não foi aprovado</p><p>19) Sistema informa ao cliente a pendência de pagamento devido a recusa do método de pagamento escolhido</p><p>20) Sistema volta a operar no passo 13</p>|  
+|   | <p> 18) Sistema recebe a informação de que o pagamento não foi aprovado</p><p>19) Sistema informa ao cliente a pendência de pagamento devido a recusa do método de pagamento escolhido</p><p>20) Sistema volta a operar no passo 13 do fluxo principal</p>|  
 
 
 ### _Passo 21: Cliente não devolve o item_  
@@ -90,7 +90,7 @@
 | 21) Cliente não devolve o item |   |  
 |   | 22) Sistema envia uma notificação ao cliente dizendo que o cliente tem um prazo para enviar o item por sua conta ao endereço indicado |  
 | 23) Cliente envia o item ao endereço indicado |   |  
-|   | <p>24) Sistema recebe confirmação da devolução</p><p>24) Sistema volta operar no passo 21</p> |  
+|   | <p>24) Sistema recebe confirmação da devolução</p><p>25) Sistema volta operar no passo 22 do fluxo principal</p> |  
 
 
 #### Nesse caso, no passo 23 o cliente pode não enviar o item e o fluxo, então, seria o seguinte:  
