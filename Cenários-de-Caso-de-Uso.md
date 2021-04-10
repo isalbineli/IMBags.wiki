@@ -12,16 +12,16 @@
 [Acesse aqui!](https://github.com/isalbineli/IMBags/wiki/Aprovar-e-Administrar-o-Sistema)  
 
 
-## Fornecer o Item
+## Fornecer Item para Aluguel
 | Autora: Isabela da Costa Pinheiro Albineli | TIA: 4191118-0 |
 |-----|-----|  
 
-[Acesse aqui!](https://github.com/isalbineli/IMBags/wiki/Fornecer-o-Item)  
+[Acesse aqui!](https://github.com/isalbineli/IMBags/wiki/Fornecer-Item-para-Aluguel)  
 
 
-## Entregar o Item
+## Entregar e Retirar o Item
 | Autora: Bárbara Teixeira Duarte | TIA: 4161519-0 |
 |-----|-----|  
 
-[Acesse aqui!](https://github.com/isalbineli/IMBags/wiki/Entregar-o-Item)  
+[Acesse aqui!](https://github.com/isalbineli/IMBags/wiki/Entregar-e-Retirar-o-Item)  
 
