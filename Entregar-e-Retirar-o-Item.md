@@ -16,6 +16,9 @@
 
 ## Fluxo Principal  
 
+|  Ações do Entregador | Ações do Sistema  |  
+|-----|-----|  
+
 ## Fluxo Alternativo  
 
 ###
