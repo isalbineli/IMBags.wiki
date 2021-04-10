@@ -11,7 +11,7 @@
 | Complexidade  | Alto  |  
 | Pré-Condições  |  O cliente deve estar cadastrado e logado na plataforma |  
 |  Pós-Condições | Receber a bolsa; Receber informações de quando será a retirada do item em seu endereço; Entregar ao entregador a bolsa no dia da retirada nas mesmas condições em que lhes foram entregues; Avaliar sua experiência  |  
-|  Pontos e Inclusão  |  N/A |  
+|  Pontos de Inclusão  |  N/A |  
 |  Pontos de Extensão | N/A  |  
 
 ## Fluxo Principal  
