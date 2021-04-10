@@ -39,8 +39,20 @@
 |-----|-----|  
 | Modelo | Número do modelo da bolsa que será alugada |  
 | Dias | Quantidade de dias agendados para o aluguel pelo cliente |  
+| Valor | Valor referente a relação de quantidade de dias escolhidos para o aluguel vezes o valor da diária |  
 
 #### Multiplicidade da Classe Aluguel
 
-* Para cada agendamento de aluguel 
+* Para cada agendamento de aluguel o valor será diferente, pois depende da quantidade de dias escolhidos pelo cliente e do valor da bolsa escolhida pelo cliente.
+
+### Entrega
+
+*
+
+|Atributo | Definição |  
+|-----|-----| 
+|Modelo |  |  
+|Endereço |  |  
+|DataEntrega |  |  
+|DataRetirada |  |  
 
