@@ -13,7 +13,7 @@
 
 
 ## Fornecer o Item
-| Autora: Bárbara Teixeira Duarte | TIA: 4161519-0 |
+| Autora: Isabela da Costa Pinheiro Albineli | TIA: 4191118-0 |
 |-----|-----|  
 
 [Acesse aqui!](https://github.com/isalbineli/IMBags/wiki/Fornecer-o-Item)  
