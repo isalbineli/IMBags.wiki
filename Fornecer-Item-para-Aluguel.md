@@ -3,6 +3,19 @@
 
 ## Visão Fornecedor
 
-|Identificador | UC003 |
-|-----|-----|
-| Nome | Fornecer o item para o aluguel |
+|Identificador | UC003 |  
+|-----|-----|  
+| Nome | Fornecer o item para o aluguel |  
+| Atores |  |  
+| Sumário |  |  
+| Complexidade |  |  
+| Pré-Condições |  |  
+| Pós-Condições |  |  
+| Pontos de Inclusão |  |  
+| Pontos de Extensão |  |  
+
+## Fluxo Principal  
+
+## Fluxo Alternativo  
+
+###
