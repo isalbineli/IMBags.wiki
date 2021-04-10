@@ -1,4 +1,15 @@
+## Visão do Cliente  
 
+|  Identificador |  UC001 |  
+|-----|-----|  
+| Nome  | Retirada/Entrega de produto |  
+|  Atores | Sistema (requisição do cliente) |  
+| Sumário  |  Fornece a retirada e a entrega do produto |  
+| Complexidade  | Baixo  |  
+| Pré-Condições  |  O cliente deve estar cadastrado e logado na plataforma e deve ter concluido a compra/pagamento |  
+|  Pós-Condições | Confirmar o pedido, retirar e entrega, fornecer ao consumidor e por fim retirar e devolver a loja |  
+|  Pontos e Inclusão  |  N/A |  
+|  Pontos de Extensão | N/A  |  
 
 
 ## Fluxo Principal  
