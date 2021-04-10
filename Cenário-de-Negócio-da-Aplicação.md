@@ -66,4 +66,4 @@ A IMBags atende em toda a cidade de São Paulo de maneira remota.
 
 ### Diagrama de Fluxo de Atividade
 
-![](https://github.com/isalbineli/IMBags/blob/main/Diagrama%20de%20atividade%20(5).png)
+![](https://github.com/isalbineli/IMBags/blob/main/Diagrama%20de%20atividade%20(6).png)
