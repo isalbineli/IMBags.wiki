@@ -18,7 +18,7 @@
 
 |  Ações do Fornecedor | Ações do Sistema  |  
 |-----|-----|  
-| 1) Fornecedor informa ao sistema as disponibilidades das bolsas, identificadas por marca e modelo e seus respectivos valores |   |  
+| 1) Fornecedor informa ao sistema as disponibilidades das bolsas, identificadas por marca e modelo e seus respectivos valores e condições|   |  
 |  | 2) Sistema armazena informações recebidas das bolsas em seu banco de dados |  
 
 ## Fluxo Principal 02
@@ -28,10 +28,8 @@
 |  | <p>1) Sistema solicita a bolsa que o cliente escolher ao fornecedor </p>|    
 | <p>2) Fornecedor confirma que a bolsa está disponível e tudo certo para realizar o aluguel dela</p>  |   |   
 |  | <p>3) Sistema informa ao fornecedor o período em que a bolsa ficará com o cliente e a data de retirada dela com o fornecedor e de devolução </p> |       
-| <p>4) Fornecedor separa a bolsa solicitada pelo sistema em embalagem especial e etiquetada</p> |   |    
-| <p></p>
-<p></p>
-<p></p>
+| <p>4) Fornecedor separa a bolsa solicitada pelo sistema em embalagem especial e etiquetada para que o entregador faça a retirada</p><p>5) Fornecedor recebe a bolsa de volta</p><p>6) Fornecedor avalia quais são as condições da bolsa e se o cliente a cuidou direito e envia ao sistema</p> |   | 
+| | 7) Sistema recebe informações da avaliação do fornecedor sobre o uso da bolsa pelo cliente |
 
 ## Fluxo Alternativo  
 
