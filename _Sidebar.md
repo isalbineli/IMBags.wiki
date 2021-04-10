@@ -35,4 +35,4 @@
 
 [6.1 Substantivos](https://github.com/isalbineli/IMBags/wiki/Classe-de-Dom%C3%ADnio#substantivos)  
 [6.2 Diagrama de Classe de Domínio](https://github.com/isalbineli/IMBags/wiki/Classe-de-Dom%C3%ADnio#diagrama-de-classe-de-dom%C3%ADnio)   
-[6.3 Identidade Conceitual das Classes](https://github.com/isalbineli/IMBags/wiki/Classe-de-Dom%C3%ADnio#identidade-conceitual-das-classes) 
+[6.3 Dicionário](https://github.com/isalbineli/IMBags/wiki/Classe-de-Dom%C3%ADnio#dicion%C3%A1rio) 
