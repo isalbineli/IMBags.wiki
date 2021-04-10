@@ -1,16 +1,14 @@
-| Autora: Isabela da Costa Pinheiro Albineli | TIA: 4191118-0 |
-|-----|-----|
 
 ## Visão do Cliente  
 
 |  Identificador |  UC001 |  
 |-----|-----|  
-| Nome  | Solicitar afiliação  |  
-|  Atores |  Cliente (principal) |  
-| Sumário  |  Permite que o cliente agende o aluguel da bolsa que gostaria durante os dias em que exista disponibilidade dentro da plataforma |  
-| Complexidade  | Alto  |  
-| Pré-Condições  |  O cliente deve estar cadastrado e logado na plataforma |  
-|  Pós-Condições | Receber a bolsa; Receber informações de quando será a retirada do item em seu endereço; Entregar ao entregador a bolsa no dia da retirada nas mesmas condições em que lhes foram entregues; Avaliar sua experiência  |  
+| Nome  | Retirada/Entrega de produto |  
+|  Atores | Sistema (requisição do cliente) |  
+| Sumário  |  Fornece a retirada e a entrega do produto |  
+| Complexidade  | Baixo  |  
+| Pré-Condições  |  O cliente deve estar cadastrado e logado na plataforma e deve ter concluido a compra/pagamento |  
+|  Pós-Condições | Confirmar o pedido, retirar e entrega, fornecer ao consumidor e por fim retirar e devolver a loja |  
 |  Pontos e Inclusão  |  N/A |  
 |  Pontos de Extensão | N/A  |  
 
