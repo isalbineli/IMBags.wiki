@@ -10,6 +10,12 @@
 
 ## Diagrama de Classe de Domínio
 
+// link aqui do diagrama no repositório
+<p align="center">
+  <img src="" width="5000" >  
+</p>
+
+
 ## Dicionário
 
 ### Bolsa
@@ -37,7 +43,7 @@
 
 |Atributo | Definição |  
 |-----|-----|  
-| Cliente | Representa o nome do cliente que agendou o aluguel |
+| Cliente | Representa o nome do cliente que agendou o aluguel |  
 | Modelo | Número do modelo da bolsa que será alugada |  
 | Dias | Quantidade de dias agendados para o aluguel pelo cliente |  
 | Valor | Valor referente a relação de quantidade de dias escolhidos para o aluguel vezes o valor da diária |  
@@ -52,8 +58,9 @@
 
 |Atributo | Definição |  
 |-----|-----| 
-|Modelo | Número do modelo da bolsa que será alugada |  
-|Endereço | Será o endereço de entrega  |  
-|Data_Entrega | Representa a data em que a bolsa deve ser entregue ao cliente |  
-|Data_Retirada |  Representa a data em que a bolsa deve ser retirada no endereço do cliente |  
+| Modelo | Número do modelo da bolsa que será alugada |  
+| Cliente | Representa o nome do cliente que agendou o aluguel |  
+| Endereço | Será o endereço de entrega  |  
+| Data_Entrega | Representa a data em que a bolsa deve ser entregue ao cliente |  
+| Data_Retirada |  Representa a data em que a bolsa deve ser retirada no endereço do cliente |  
 
