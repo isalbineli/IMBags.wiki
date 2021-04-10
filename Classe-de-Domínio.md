@@ -34,6 +34,7 @@
 ### Aluguel
 
 * O aluguel é a classe que representa o agendamento feito pelo cliente de uma bolsa. Ela possuirá os atributos: Dias, Bolsa.
+
 |Atributo | Definição |  
 |-----|-----|  
 | Modelo | Número do modelo da bolsa que será alugada |  
