@@ -37,6 +37,7 @@
 
 |Atributo | Definição |  
 |-----|-----|  
+| Cliente | Representa o nome do cliente que agendou o aluguel |
 | Modelo | Número do modelo da bolsa que será alugada |  
 | Dias | Quantidade de dias agendados para o aluguel pelo cliente |  
 | Valor | Valor referente a relação de quantidade de dias escolhidos para o aluguel vezes o valor da diária |  
@@ -51,8 +52,8 @@
 
 |Atributo | Definição |  
 |-----|-----| 
-|Modelo |  |  
-|Endereço |  |  
-|DataEntrega |  |  
-|DataRetirada |  |  
+|Modelo | Número do modelo da bolsa que será alugada |  
+|Endereço | Será o endereço de entrega  |  
+|Data_Entrega | Representa a data em que a bolsa deve ser entregue ao cliente |  
+|Data_Retirada |  Representa a data em que a bolsa deve ser retirada no endereço do cliente |  
 
