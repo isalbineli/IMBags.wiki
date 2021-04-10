@@ -20,8 +20,26 @@
 
 |Atributo | Definição |  
 |-----|-----|  
-| Modelo | Nome do modelo da bolsa que será alugada |  
+| Modelo | Número do modelo da bolsa que será alugada |  
 | Marca | Nome da marca da bolsa que será alugada |  
 | Fornecedor | Lista com os nomes de nossos fornecedores, inclusive nosso nome, pois também somos nosso próprio fornecedor |  
 | Condições | Qualitativo. Descreve em que estado a bolsa está, se está em total perfeição para o uso ou se existe algum pequeno defeito |  
 | Diária | Valor da diária do aluguel da bolsa |  
+
+#### Multiplicidade da Classe Bolsa
+
+* Podem existir mais de um modelo iguais e também mais de uma bolsa da mesma marca
+* A bolsa pode ter o modelo igual o outro e ser da mesma marca que outras bolsas, mas sua condição é única.
+
+### Aluguel
+
+* O aluguel é a classe que representa o agendamento feito pelo cliente de uma bolsa. Ela possuirá os atributos: Dias, Bolsa.
+|Atributo | Definição |  
+|-----|-----|  
+| Modelo | Número do modelo da bolsa que será alugada |  
+| Dias | Quantidade de dias agendados para o aluguel pelo cliente |  
+
+#### Multiplicidade da Classe Aluguel
+
+
+
