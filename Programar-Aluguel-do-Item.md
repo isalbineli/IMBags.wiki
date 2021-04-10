@@ -131,7 +131,7 @@
 ## Diagrama  
 
 <p align="center">
-  <img src="https://github.com/isalbineli/IMBags/blob/teste-programar-aluguel/DIAGRAMA%20ATOR%20(2).jpg" width="1000000000" >  
+  <img src="https://github.com/isalbineli/IMBags/blob/main/DIAGRAMA%20ATOR%20(2).jpg" width="1000000000" >  
 </p>
 
 
