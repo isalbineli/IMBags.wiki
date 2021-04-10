@@ -6,13 +6,13 @@
 |Identificador | UC004 |
 |-----|-----|
 | Nome | Entregar e Retirar o Item |
-| Atores |  |  
-| Sumário |  |  
-| Complexidade |  |  
-| Pré-Condições |  |  
-| Pós-Condições |  |  
-| Pontos de Inclusão |  |  
-| Pontos de Extensão |  |  
+| Atores | Entregador que irá ficar responsável por entregar e retirar a bolsa no endereço do cliente |  
+| Sumário | Deve entregar e retirar a bolsa no endereço do cliente |  
+| Complexidade | Baixa |  
+| Pré-Condições | Estar cadastrado em nosso banco de entregadores e ter uma boa reputação com a empresa |  
+| Pós-Condições | Entregar e Retirar a bolsa com o cliente |  
+| Pontos de Inclusão | N/A |  
+| Pontos de Extensão | N/A |  
 
 ## Fluxo Principal  
 
@@ -21,4 +21,8 @@
 
 ## Fluxo Alternativo  
 
-###
+## Diagrama
+
+<p align="center">
+  <img src="" width="1000000000" >  
+</p>
