@@ -1,16 +1,18 @@
+| Autora: Isabela da Costa Pinheiro Albineli | TIA: 4191118-0 |
+|-----|-----|
+
 ## Visão do Cliente  
 
 |  Identificador |  UC001 |  
 |-----|-----|  
-| Nome  | Retirada/Entrega de produto |  
-|  Atores | Sistema (requisição do cliente) |  
-| Sumário  |  Fornece a retirada e a entrega do produto |  
-| Complexidade  | Baixo  |  
-| Pré-Condições  |  O cliente deve estar cadastrado e logado na plataforma e deve ter concluido a compra/pagamento |  
-|  Pós-Condições | Confirmar o pedido, retirar e entrega, fornecer ao consumidor e por fim retirar e devolver a loja |  
+| Nome  | Solicitar afiliação  |  
+|  Atores |  Cliente (principal) |  
+| Sumário  |  Permite que o cliente agende o aluguel da bolsa que gostaria durante os dias em que exista disponibilidade dentro da plataforma |  
+| Complexidade  | Alto  |  
+| Pré-Condições  |  O cliente deve estar cadastrado e logado na plataforma |  
+|  Pós-Condições | Receber a bolsa; Receber informações de quando será a retirada do item em seu endereço; Entregar ao entregador a bolsa no dia da retirada nas mesmas condições em que lhes foram entregues; Avaliar sua experiência  |  
 |  Pontos e Inclusão  |  N/A |  
 |  Pontos de Extensão | N/A  |  
-
 
 ## Fluxo Principal  
 
@@ -129,7 +131,7 @@
 ## Diagrama  
 
 <p align="center">
-  <img src="https://github.com/isalbineli/IMBags/blob/main/DIAGRAMA%20ATOR%20(2).jpg" width="1000000000" >  
+  <img src="https://github.com/isalbineli/IMBags/blob/teste-programar-aluguel/DIAGRAMA%20ATOR%20(2).jpg" width="1000000000" >  
 </p>
 
 
