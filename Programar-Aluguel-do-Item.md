@@ -81,7 +81,7 @@
 |-----|-----|  
 |   | <p> 18) Sistema recebe a informação de que o pagamento não foi aprovado</p><p>19) Sistema informa ao cliente a pendência de pagamento devido a recusa do método de pagamento escolhido</p><p>20) Sistema volta a operar no passo 13 do fluxo principal</p>|  
 
-#### Nesse caso, chegando no passo 14 do fluxo principal o cliente pode não inserir os dados de pagamento e o fluxo, então, seria o seguinte:  
+#### Nesse caso, chegando no passo 13 do fluxo principal o sistema solicita os dados de pagamento novamente e em seguida, no passo 14 o cliente pode não inserir os dados de pagamento e o fluxo, então, seria o seguinte:  
 
 ###### _Passo 14: Cliente não insere os dados de pagamento_  
 
@@ -90,7 +90,7 @@
 |-----|-----|  
 | | 13) Sistema solicita o pagamento através de um formulário e dando opções de métodos de pagamento</p> |  
 | 14) Cliente não preenche o formulário com os dados solicitados para efetuar o pagamento pelo método escolhido |   |  
-|   | 14) Sistema cancela o pedido |  
+|   | 15) Sistema cancela o pedido |  
 
 ### _Passo 21: Cliente não devolve o item_  
 
