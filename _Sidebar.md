@@ -22,14 +22,14 @@
 ## 4. Cenários de Caso de Uso  
 
 [4.1 Especificações dos Cenários de Caso de Uso](https://github.com/isalbineli/IMBags/wiki/Cen%C3%A1rios-de-Caso-de-Uso)  
-[4.1.1 Programar Aluguel do item](Programar-Aluguel-do-Item)  
-[4.1.2 Aprovar e Administrar o Sistema](Aprovar-e-Administrar-o-Sistema)   
-[4.1.3 Fornecer o item](Fornecer-o-Item)  
-[4.1.4 Entregar o item](Entregar-o-Item)   
+[4.1.1 Programar Aluguel do item](https://github.com/isalbineli/IMBags/wiki/Programar-Aluguel-do-Item)  
+[4.1.2 Aprovar e Administrar o Sistema](https://github.com/isalbineli/IMBags/wiki/Aprovar-e-Administrar-o-Sistema)   
+[4.1.3 Fornecer Item para Aluguel](https://github.com/isalbineli/IMBags/wiki/Fornecer-Item-para-Aluguel)  
+[4.1.4 Entregar e Retirar o Item](https://github.com/isalbineli/IMBags/wiki/Entregar-e-Retirar-o-Item)   
 
 ## 5. Vídeo Explicativo: Modelo de Casos de Uso  
 
-[5.1 Vídeo Explicativo e Apresentação](https://github.com/isalbineli/IMBags/wiki/V%C3%ADdeo-Explicativo:-Modelo-de-Casos-de-Uso)
+[5.1 Vídeo Explicativo e Apresentação](https://github.com/isalbineli/IMBags/wiki/V%C3%ADdeo-Explicativo:-Modelo-de-Casos-de-Uso)  
 
 ## 6. Classe de Domínio  
 
