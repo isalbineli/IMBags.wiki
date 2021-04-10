@@ -1,6 +1,7 @@
 ## Substantivos
 
 * cliente
+* CPF
 * bolsa
 * modelo
 * marca
@@ -46,11 +47,12 @@
 
 ### Aluguel
 
-* O aluguel é a classe que representa o agendamento feito pelo cliente de uma bolsa. Ela possuirá os atributos: Dias e Bolsa.
+* O aluguel é a classe que representa o agendamento feito pelo cliente de uma bolsa. Ela possuirá os atributos: Cliente, CPF, Modelo, Dias e Valor.
 
 |Atributo | Definição |  
 |-----|-----|  
 | Cliente | Representa o nome do cliente que agendou o aluguel |  
+| CPF | Representa o CPF do cliente |  
 | Modelo | Número do modelo da bolsa que será alugada |  
 | Dias | Quantidade de dias agendados para o aluguel pelo cliente |  
 | Valor | Valor referente a relação de quantidade de dias escolhidos para o aluguel vezes o valor da diária |  
