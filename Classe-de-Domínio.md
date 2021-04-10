@@ -1,12 +1,19 @@
 ## Substantivos
 
-* bolsa
-* aluguel
-* preço do aluguel
-* período do aluguel
 * cliente
+* bolsa
+* modelo
+* marca
+* condições
+* aluguel
+* valor da diária
+* quantidade de dias de aluguel
+* frete
 * fornecedor
+* endereço
 * entregador
+* data de entrega
+* data de retirada
 
 ## Diagrama de Classe de Domínio
 
@@ -61,6 +68,7 @@
 | Modelo | Número do modelo da bolsa que será alugada |  
 | Cliente | Representa o nome do cliente que agendou o aluguel |  
 | Endereço | Será o endereço de entrega  |  
+| Frete | Valor do frete de entrega e retirada da bolsa |  
 | Entregador | Será o entregador responsável por fazer a entrega e a retirada do item no endereço registrado |  
 | Data_Entrega | Representa a data em que a bolsa deve ser entregue ao cliente |  
 | Data_Retirada |  Representa a data em que a bolsa deve ser retirada no endereço do cliente |  
