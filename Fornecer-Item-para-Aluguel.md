@@ -33,4 +33,12 @@
 
 ## Fluxo Alternativo  
 
+### _Passo 2: Nenhuma data de aluguel disponível_  
+
+
+|  Ações do Fornecedor | Ações do Sistema  |  
+|-----|-----|  
+|  2) Fornecedor afirma a bolsa estar indisponível ou que existe algum problema que a o aluguel não pode ser realizado |   |  
+|   |  3) Sistema informa ao cliente e cancela o pedido |  
+
 ###
