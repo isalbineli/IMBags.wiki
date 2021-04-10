@@ -20,7 +20,7 @@
 
 ### Bolsa
 
-* A bolsa é a classe que representa a bolsa que será alugada pelo cliente. Ela possuirá os atributos: Modelo, Marca, Fornecedor, Condições, Diária  
+* A bolsa é a classe que representa a bolsa que será alugada pelo cliente. Ela possuirá os atributos: Modelo, Marca, Fornecedor, Condições e Diária  
 
 #### Descrição dos Atributos
 
@@ -39,7 +39,7 @@
 
 ### Aluguel
 
-* O aluguel é a classe que representa o agendamento feito pelo cliente de uma bolsa. Ela possuirá os atributos: Dias, Bolsa.
+* O aluguel é a classe que representa o agendamento feito pelo cliente de uma bolsa. Ela possuirá os atributos: Dias e Bolsa.
 
 |Atributo | Definição |  
 |-----|-----|  
@@ -54,13 +54,18 @@
 
 ### Entrega
 
-*
+* A entrega é a classe que representa a entrega e a retirada do item para o cliente. Ela possuirá os atributos: Modelo, Cliente, Endereço, Entregador, Data_Entrega, e Data_Retirada. 
 
 |Atributo | Definição |  
 |-----|-----| 
 | Modelo | Número do modelo da bolsa que será alugada |  
 | Cliente | Representa o nome do cliente que agendou o aluguel |  
 | Endereço | Será o endereço de entrega  |  
+| Entregador | Será o entregador responsável por fazer a entrega e a retirada do item no endereço registrado |  
 | Data_Entrega | Representa a data em que a bolsa deve ser entregue ao cliente |  
 | Data_Retirada |  Representa a data em que a bolsa deve ser retirada no endereço do cliente |  
 
+#### Multiplicidade da Classe Entrega
+
+* Um mesmo entregador pode fazer diferentes entregas
+* Um mesmo modelo de bolsa pode ser alugado por diferentes clientes e entregue por diferentes entregadores
