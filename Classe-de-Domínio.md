@@ -28,7 +28,7 @@
 
 #### Multiplicidade da Classe Bolsa
 
-* Podem existir mais de um modelo iguais e também mais de uma bolsa da mesma marca
+* Podem existir mais de um modelo iguais e também mais de uma bolsa da mesma marca.  
 * A bolsa pode ter o modelo igual o outro e ser da mesma marca que outras bolsas, mas sua condição é única.
 
 ### Aluguel
@@ -42,5 +42,5 @@
 
 #### Multiplicidade da Classe Aluguel
 
-
+* Para cada agendamento de aluguel 
 
