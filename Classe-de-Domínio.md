@@ -18,7 +18,7 @@
 
 ## Diagrama de Classe de Domínio
 
-// link aqui do diagrama no repositório
+![](https://github.com/isalbineli/IMBags/blob/main/IMBAGS%20modelagem%20de%20objetos%20de%20dom%C3%ADnio.png)
 <p align="center">
   <img src="" width="5000" >  
 </p>
