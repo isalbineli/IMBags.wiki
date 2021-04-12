@@ -4,7 +4,7 @@
 ## Visão Entregador
 
 |Identificador | UC004 |
-|-----|-----|
+|--------------|-------|
 | Nome | Entregar e Retirar o Item |
 | Atores | Entregador que irá ficar responsável por entregar e retirar a bolsa no endereço do cliente |  
 | Sumário | Deve entregar e retirar a bolsa no endereço do cliente |  
@@ -17,7 +17,7 @@
 ## Fluxo Principal  
 
 |  Ações do Entregador | Ações do Sistema  |  
-|-----|-----|  
+|----------------------|-------------------|  
 ||<p>1) Sistema solicita ao entregador designado que ele pegue a bolsa com o fornecedore e entregue-a ao cliente, informando todos os dados necessários (nomes, endereços, etc)</p>|  
 |<p>2) Entregador confirma a solicitação</p><p>3) Entregador se dirige ao primeiro destino (local do fornecedor)</p><p>4) Entregador chega ao local e pega a bolsa</p><p>5) Entregador informa ao sistema que já está com o pedido</p>||  
 ||<p>6) Sistema recebe informação e armazena em seu banco de dados</p>|  
