@@ -11,16 +11,16 @@
 * quantidade de dias de aluguel
 * frete
 * fornecedor
-* endereço
+* endereço cliente
+* endereço fornecedor
 * entregador
 * data de entrega
 * data de retirada
 
 ## Diagrama de Classe de Domínio
 
-![](https://github.com/isalbineli/IMBags/blob/main/IMBAGS%20modelagem%20de%20objetos%20de%20dom%C3%ADnio.png)
 <p align="center">
-  <img src="" width="5000" >  
+  <img src="https://github.com/isalbineli/IMBags/blob/main/IMBAGS%20modelagem%20de%20objetos%20de%20dom%C3%ADnio.png" width="5000" >  
 </p>
 
 
@@ -37,6 +37,7 @@
 | Modelo | Número do modelo da bolsa que será alugada |  
 | Marca | Nome da marca da bolsa que será alugada |  
 | Fornecedor | Lista com os nomes de nossos fornecedores, inclusive nosso nome, pois também somos nosso próprio fornecedor |  
+| Endereço Fornecedor | Lista com os endereços de nossos fornecedores |  
 | Condições | Qualitativo. Descreve em que estado a bolsa está, se está em total perfeição para o uso ou se existe algum pequeno defeito |  
 | Diária | Valor da diária do aluguel da bolsa |  
 
