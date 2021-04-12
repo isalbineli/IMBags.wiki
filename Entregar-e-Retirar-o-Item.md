@@ -23,8 +23,7 @@
 ||<p>6) Sistema recebe informação e armazena em seu banco de dados</p>|  
 |<p>7) Entregador se dirige ao segundo destino (local do cliente)</p><p>8) Entregador chega ao local e faz a entrega do pedido</p></p>9) Entregador informa ao sistema que realizou a entrega</p>||  
 ||<p>10) Sistema recebe a informação e armazena em seu banco de dados</p><p>11) Sistema manda um alerta no dia da retirada, reforçando as informações iniciais e qual deve ser a rota a ser trilhada</p>|  
-|<p>12) Entregador confirma a recepção do alerta</p><p>13) Entregador se dirige ao primeiro destino (local do cliente)<p>14) Entregador chega ao local e pega a bolsa</p>
-<p>15) Entregador informa ao sistema que já está com o pedido novamente</p>||  
+|<p>12) Entregador confirma a recepção do alerta</p><p>13) Entregador se dirige ao primeiro destino (local do cliente)<p>14) Entregador chega ao local e pega a bolsa</p><p>15) Entregador informa ao sistema que já está com o pedido novamente</p>||  
 ||<p>16) Sistema recebe informação e armazena em seu banco de dados</p>|  
 |<p>17) Entregador se dirige ao segundo destino (local do fornecedor)</p><p>18) Entregador chega ao local e faz a devolução do pedido</p><p>19) Entregador informa ao sistema que realizou a devolução</p>||  
 ||<p>20) Sistema recebe a informação e armazena em seu banco de dados</p>|  
