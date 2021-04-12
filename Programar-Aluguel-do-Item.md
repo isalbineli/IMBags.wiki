@@ -64,7 +64,7 @@
 | 14) Cliente preenche dados ou para logar em sua conta já existente ou para criar uma conta nova |   |  
 |   | <p>15) Sistema valida os dados inseridos pelo cliente</p><p>16) Sistema cria a conta nova armazenando os dados informados ou loga direto na conta já existente</p><p>17) Sistema volta a operar no passo 13 do fluxo principal</p> |  
 
-#### Nesse caso, no passo 17 o cliente pode errar os dados de sua conta e o fluxo, então, seria o seguinte:  
+* Nesse caso, no passo 17 o cliente pode errar os dados de sua conta e o fluxo, então, seria o seguinte:  
 
 ###### _Passo 15: Dados da conta incorretos_  
 
@@ -81,7 +81,7 @@
 |-----|-----|  
 |   | <p> 18) Sistema recebe a informação de que o pagamento não foi aprovado</p><p>19) Sistema informa ao cliente a pendência de pagamento devido a recusa do método de pagamento escolhido</p><p>20) Sistema volta a operar no passo 13 do fluxo principal</p>|  
 
-#### Nesse caso, chegando no passo 13 do fluxo principal o sistema solicita os dados de pagamento novamente e em seguida, no passo 14 o cliente pode não inserir os dados de pagamento e o fluxo, então, seria o seguinte:  
+* Nesse caso, chegando no passo 13 do fluxo principal o sistema solicita os dados de pagamento novamente e em seguida, no passo 14 o cliente pode não inserir os dados de pagamento e o fluxo, então, seria o seguinte:  
 
 ###### _Passo 14: Cliente não insere os dados de pagamento_  
 
@@ -102,7 +102,7 @@
 |   | <p>24) Sistema recebe confirmação da devolução</p><p>25) Sistema volta operar no passo 22 do fluxo principal</p> |  
 
 
-#### Nesse caso, no passo 23 o cliente pode não enviar o item e o fluxo, então, seria o seguinte:  
+* Nesse caso, no passo 23 o cliente pode não enviar o item e o fluxo, então, seria o seguinte:  
 
 ###### _Passo 23: Cliente não envia o item_  
 
@@ -126,7 +126,7 @@
 |   | <p>29) Sistema aguarda aprovação do pagamento<p>30) Sistema recebe confirmação de pagamento</p><p>31) Sistema informa ao cliente via e-mail que o pagamento foi confirmado</p> |  
 
 
-#### Nesse caso, no passo 28 o cliente pode não fazer o pagamento da taxa e o fluxo, então, seria o seguinte:  
+* Nesse caso, no passo 28 o cliente pode não fazer o pagamento da taxa e o fluxo, então, seria o seguinte:  
 
 ###### _Passo 28: Cliente não realiza pagamento da taxa_  
 
