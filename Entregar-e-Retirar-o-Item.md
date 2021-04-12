@@ -35,7 +35,10 @@
 * Nesse momento pode ser que o entregador não confirme que recebeu a solicitação
 
 |  Ações do Entregador | Ações do Sistema  |  
-|----------------------|-------------------|  
+|----------------------|-------------------| 
+| 2) Entregador não confirma que recebeu a solicitação |  |    
+|  | <p>3) Sistema solicita o pedido a outro entregador</p><p>4) Sistema volta a operar no passo 1 do fluxo principal</p> |   
+
 
 ### _Passo 8: Entregador tem problemas com a entrega_
 
@@ -43,6 +46,9 @@
 
 |  Ações do Entregador | Ações do Sistema  |  
 |----------------------|-------------------|  
+| <p>8) Entregador não consegue realizar a entrega</p><p>9) Entregador informa o acontecido ao sistema</p> |  |   
+|  | 9) Sistema recebe informação e solicita que o administrador entre em contato com o cliente para entender o ocorrido e seguir para os próximos passos |   
+
 
 ### _Passo 14: Entregador tem problemas com a devolução_
 
@@ -50,7 +56,9 @@
 
 |  Ações do Entregador | Ações do Sistema  |  
 |----------------------|-------------------|  
-
+| <p>14) Entregador tem problemas para pegar a bolsa de volta</p><p>15) Entregador avisa ao sistema o problema</p> |  |   
+|  | <p>16) Sistema recebe a informação e notifica o cliente</p> |   
+  
 
 
 ## Diagrama
