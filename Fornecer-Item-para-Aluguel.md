@@ -8,7 +8,7 @@
 | Nome | Fornecer o item para o aluguel |  
 | Atores | Fornecedor de bolsas internos e externos a empresa |  
 | Sumário | Deve separar as bolsas solicitadas pelos clientes para que o entregador faça a entrega e a retirada do item |  
-| Complexidade | Baixa |  
+| Complexidade | Média |  
 | Pré-Condições | Estar cadastrado como um de nossos fornecedores |  
 | Pós-Condições | Disponibiliza a bolsa e recebe a bolsa de volta no momento da devolução |  
 | Pontos de Inclusão | N/A |  
