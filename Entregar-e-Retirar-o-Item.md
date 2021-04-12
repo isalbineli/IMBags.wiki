@@ -30,6 +30,29 @@
 
 ## Fluxo Alternativo  
 
+### Passo 2 e Passo 12: Não confirmação do entregador
+
+* Nesse momento pode ser que o entregador não confirme que recebeu a solicitação
+
+|  Ações do Entregador | Ações do Sistema  |  
+|----------------------|-------------------|  
+
+### Passo 8: Entregador tem problemas com a entrega
+
+* Nesse momento pode ser que o entregador não encontre o cliente no local para realizar a entrega
+
+|  Ações do Entregador | Ações do Sistema  |  
+|----------------------|-------------------|  
+
+### Passo 14: Entregador tem problemas com a devolução
+
+* Nesse momento pode ser que o entregador vá até o local e o cliente não faça a devolução da bolsa ou até mesmo que não o encontre no local
+
+|  Ações do Entregador | Ações do Sistema  |  
+|----------------------|-------------------|  
+
+
+
 ## Diagrama
 
 <p align="center">
