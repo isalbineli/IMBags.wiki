@@ -26,10 +26,13 @@
 |  Ações do Fornecedor | Ações do Sistema  |  
 |-----|-----|  
 |  | <p>1) Sistema solicita a bolsa que o cliente escolher ao fornecedor, informando o período em que a bolsa ficará com o cliente e a data de retirada com o fornecedor e de devolução </p>|    
-| <p>2)  Fornecedor confirma que recebeu o pedido</p><p>3)  Fornecedor separa a bolsa solicitada pelo sistema em embalagem especial e etiquetada para que o entregador faça a retirada</p><p>4)  Fornecedor informa ao sistema que a bolsa já está pronta para ser retirada no dia solicitado</p>  |   |   
+| <p>2)  Fornecedor confirma que recebeu o pedido</p><p>3)  Fornecedor separa a bolsa solicitada pelo sistema em embalagem especial e etiquetada para que o entregador faça a retirada</p><p>4) Fornecedor informa ao sistema que a bolsa já está pronta para ser retirada no dia solicitado</p>  |   |   
 |  | 5) Sistema recebe informação e as passa ao entregador |  
 | <p>6) Fornecedor entrega a bolsa ao entregador no dia de retirada</p><p>7) Fornecedor recebe a bolsa de volta</p><p>8) Fornecedor avalia quais são as condições da bolsa e se o cliente a cuidou direito e envia ao sistema</p> |   |   
-| | <p>9) Sistema recebe informações da avaliação do fornecedor sobre o uso da bolsa pelo cliente</p><p>10) Sistema solicita que o pagamento para o fornecedor seja feito</p><p>11) Fornecedor recebe pagamento</p> |
+| | <p>9) Sistema recebe informações da avaliação do fornecedor sobre o uso da bolsa pelo cliente</p><p>10) Sistema solicita que o pagamento para o fornecedor seja feito</p> |
+| <p>11) Fornecedor recebe pagamento</p> |   |   
+
+
 
 ## Fluxo Alternativo  
 
@@ -44,5 +47,5 @@
 ## Diagrama  
 
 <p align="center">
-  <img src="" width="1000000000" >  
+  <img src="https://github.com/isalbineli/IMBags/blob/main/Diagrama%20Fornecedor.jpg" width="1000000000" >  
 </p>
