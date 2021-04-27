@@ -26,11 +26,14 @@
 |  Ações do Fornecedor | Ações do Sistema  |  
 |-----|-----|  
 |  | <p>1) Sistema solicita a bolsa que o cliente escolher ao fornecedor, informando o período em que a bolsa ficará com o cliente e a data de retirada com o fornecedor e de devolução </p>|    
-| <p>2)  Fornecedor confirma que recebeu o pedido</p><p>3)  Fornecedor separa a bolsa solicitada pelo sistema em embalagem especial e etiquetada para que o entregador faça a retirada</p><p>4) Fornecedor informa ao sistema que a bolsa já está pronta para ser retirada no dia solicitado</p>  |   |   
-|  | 5) Sistema recebe informação e as passa ao entregador |  
-| <p>6) Fornecedor entrega a bolsa ao entregador no dia de retirada</p><p>7) Fornecedor recebe a bolsa de volta</p><p>8) Fornecedor avalia quais são as condições da bolsa e se o cliente a cuidou direito e envia ao sistema</p> |   |   
-| | <p>9) Sistema recebe informações da avaliação do fornecedor sobre o uso da bolsa pelo cliente</p><p>10) Sistema solicita que o pagamento para o fornecedor seja feito</p> |
-| <p>11) Fornecedor recebe pagamento</p> |   |   
+| <p>2)  Fornecedor confirma ao sistema que recebeu o pedido</p><p>3) Fornecedor informa ao sistema que a bolsa já está pronta para ser retirada no dia solicitado</p>  |   |   
+|  | <p>4) Sistema recebe informação de que a bolsa está pronta para ser retirada </p> |  
+| <p>5)  Fornecedor informa ao sistema que a bolsa foi retirada </p>  |   |   
+|  | <p>6) Sistema recebe informação de que a bolsa foi retirada </p>|  
+| <p>7) Fornecedor informa ao sistema que recebeu a bolsa de volta</p>  |   |   
+|  | <p>8) Sistema recebe informação de que a bolsa foi devolvida ao fornecedor e da a opção do fornecedor fazer a avaliação</p>|  
+| <p>9) Fornecedor avalia quais são as condições da bolsa e se o cliente a cuidou direito e envia ao sistema</p> |   |   
+| | <p>10) Sistema recebe informações da avaliação do fornecedor sobre o uso da bolsa pelo cliente</p><p>11) Sistema solicita que o pagamento para o fornecedor seja feito</p> |
 
 
 
@@ -41,7 +44,7 @@
 
 |  Ações do Fornecedor | Ações do Sistema  |  
 |-----|-----|  
-|  2) Fornecedor informa que a bolsa esta indisponível, que existe algum problema ou apenas não responde a solicitação |   |  
+|  2) Fornecedor informa que a bolsa está indisponível, que existe algum problema ou apenas não responde a solicitação ao sistema |   |  
 |   |  3) Sistema informa o problema ao cliente e cancela o pedido |  
 
 ## Diagrama  
