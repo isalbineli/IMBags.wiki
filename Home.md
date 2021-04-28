@@ -55,6 +55,6 @@ Tema: Alguém faz cessão de uso de "algo" de outro alguém durante um período 
 [6.2 Diagrama de Classe de Domínio](https://github.com/isalbineli/IMBags/wiki/Classe-de-Dom%C3%ADnio#diagrama-de-classe-de-dom%C3%ADnio)   
 [6.3 Dicionário](https://github.com/isalbineli/IMBags/wiki/Classe-de-Dom%C3%ADnio#dicion%C3%A1rio) 
 
-## 7. Protótipo
+### 7. Protótipo
 
 [7.1 Protótipo do Negócio](https://github.com/isalbineli/IMBags/wiki/Prot%C3%B3tipo-do-Neg%C3%B3cio)    
