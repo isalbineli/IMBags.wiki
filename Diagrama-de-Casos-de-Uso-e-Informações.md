@@ -38,7 +38,12 @@
 
 ## Diagrama de Caso de Uso
 
-![](https://github.com/isalbineli/IMBags/blob/main/Diagrama%20de%20caso%20de%20uso%20(1).png)
+<p align="center">
+  <img src="https://github.com/isalbineli/IMBags/blob/main/Untitled%20Diagram.png" width="" >  
+</p>
+
+
+
 
 
 
