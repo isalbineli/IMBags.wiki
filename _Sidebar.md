@@ -40,3 +40,9 @@
 ## 7. Protótipo
 
 [7.1 Protótipo do Negócio](https://github.com/isalbineli/IMBags/wiki/Prot%C3%B3tipo-do-Neg%C3%B3cio)    
+
+## 8. Diagrama de Sequência
+
+[8.1 isa]()  
+[8.2 matheus]()  
+[8.3 barbara]()  
