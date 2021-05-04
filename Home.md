@@ -58,3 +58,5 @@ Tema: Alguém faz cessão de uso de "algo" de outro alguém durante um período 
 ### 7. Protótipo
 
 [7.1 Protótipo do Negócio](https://github.com/isalbineli/IMBags/wiki/Prot%C3%B3tipo-do-Neg%C3%B3cio)    
+
+### [8. Diagrama de Sequência](https://github.com/isalbineli/IMBags/wiki/Diagrama-de-Sequ%C3%AAncia)
