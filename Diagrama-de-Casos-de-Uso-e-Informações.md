@@ -11,7 +11,7 @@
   - Programar aluguel do item
 * Administrador:  
   - Aprovar e confirmar agendamento
-  - Solicitar itens aos fornecedores
+  - Solicitar o pagamento aos fornecedores
   - Restringir usuários (clientes e/ou fornecedores)
 * Fornecedor:  
   - Fornecer item para o aluguel
@@ -32,16 +32,18 @@
 **Usos**  
 | Uso          | Descrição                                                                                | 
 |---------------|------------------------------------------------------------------------------------------|
-| Programar aluguel do item       | O cliente irá escolher um produto ou mais para alugar, escolherá a data disponível para o aluguel e fará o pagamento, ao final uma solicitação será encaminhado para o administrador                            | 
-| Aprovar e confirmar agendamento | O administrador receberá uma solicitação do cliente e verificará o status do pagamento, uma vez que o pagamento seja comprovado deve solicitar o pedido ao fornecedor                                       |
-| Fornecer item para o aluguel    | O fornecedor receberá a solicitação da liberação do pedido pelo administrador e separará o pedido para o entregador para prosseguir com a entrega  |
-| Entregar o produto e retirá-lo para devolução    | Recebe o produto e entrega ao cliente e depois retira o produto com o cliente e devolve ao fornecedor       |
+| Programar aluguel do item       | O cliente irá escolher um produto ou mais para alugar, escolherá a data disponível para o aluguel e fará o pagamento, ao final uma solicitação será encaminhado para o administrador.                            | 
+| Aprovar e confirmar agendamento | O administrador receberá uma solicitação do cliente e verificará o status do pagamento, uma vez que o pagamento seja comprovado deve solicitar o pedido ao fornecedor.                                       |   
+|Solicitar o pagamento aos fornecedores| O administrador, ao final do processo e baseado nas avaliações, deve solicitar o pagamento do fornecedor. |    
+|Restringir usuários (clientes e/ou fornecedores)| O administrador, ao final do processo e baseado nas avaliações, pode restringir tanto o cliente quanto o fornecedor se não cumprirem com suas partes do processo corretamente. | 
+| Fornecer item para o aluguel    | O fornecedor receberá a solicitação da liberação do pedido pelo administrador e separará o pedido para o entregador para prosseguir com a entrega.  |
+| Entregar o produto e retirá-lo para devolução    | Recebe o produto e entrega ao cliente e depois retira o produto com o cliente e devolve ao fornecedor.       |
 
 
 ## Diagrama de Caso de Uso
 
 <p align="center">
-  <img src="https://github.com/isalbineli/IMBags/blob/main/Untitled%20Diagram.png" width="" >  
+  <img src="https://github.com/isalbineli/IMBags/blob/main/Casos%20de%20Uso.png" width="" >  
 </p>
 
 
