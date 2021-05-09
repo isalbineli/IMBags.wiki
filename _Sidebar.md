@@ -39,9 +39,9 @@
 
 ## 7. Protótipo
 
-[7.1 Protótipo do Negócio](https://github.com/isalbineli/IMBags/wiki/Prot%C3%B3tipo-do-Neg%C3%B3cio)    
+[7.1 Protótipo do Software do Negócio](https://github.com/isalbineli/IMBags/wiki/Prot%C3%B3tipo-do-Software-do-Neg%C3%B3cio)      
 
-## 8. Diagrama de Sequência
+## 8. Diagramas de Sequência
 
 [8.1 isa]()  
 [8.2 matheus]()  
