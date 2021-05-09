@@ -19,10 +19,10 @@ A IMBags atende em toda a cidade de São Paulo de maneira remota.
  
 ## Fronteiras do Negócio
 
-* Clientes: pessoas que farão o uso das bolsas via aluguel;
-* Administrador: pessoas que administram o negócio, validando cadastro e passando as informações sobre o aluguel para o fornecedor (Funcionário de TI);
-* Fornecedor: quem fornece a vasta gama de bolsas para o aluguel;
-* Entregador: pessoa que fará a entrega ao cliente e também buscará o item no dia da devolução.
+* **Clientes** → pessoas que farão o uso das bolsas via aluguel;
+* **Administrador** → pessoas que administram o negócio, validando cadastro e passando as informações sobre o aluguel para o fornecedor (Funcionário de TI);
+* **Fornecedor** → quem fornece a vasta gama de bolsas para o aluguel;
+* **Entregador** → pessoa que fará a entrega ao cliente e também buscará o item no dia da devolução.
  
 ## Atividades do Negócio
 
