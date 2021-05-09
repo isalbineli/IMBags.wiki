@@ -8,13 +8,15 @@
 ## Processos
 
 * Cliente:   
-  - Agendar data de aluguel
+  - Programar aluguel do item
 * Administrador:  
   - Aprovar e confirmar agendamento
+  - Solicitar itens aos fornecedores
+  - Restringir usuários (clientes e/ou fornecedores)
 * Fornecedor:  
-  - Fornecer produto para o aluguel
+  - Fornecer item para o aluguel
 * Entregador:  
-  - Entregar o produto e retirá-lo para devolução
+  - Entregar o item e retirá-lo para devolução
 
 ## Dicionário
 
@@ -30,9 +32,9 @@
 **Usos**  
 | Uso          | Descrição                                                                                | 
 |---------------|------------------------------------------------------------------------------------------|
-| Agendar data de aluguel       | O cliente irá escolher um produto ou mais para alugar, escolherá a data disponível para o aluguel e fará o pagamento, ao final uma solicitação será encaminhado para o administrador                            | 
+| Programar aluguel do item       | O cliente irá escolher um produto ou mais para alugar, escolherá a data disponível para o aluguel e fará o pagamento, ao final uma solicitação será encaminhado para o administrador                            | 
 | Aprovar e confirmar agendamento | O administrador receberá uma solicitação do cliente e verificará o status do pagamento, uma vez que o pagamento seja comprovado deve solicitar o pedido ao fornecedor                                       |
-| Fornecer produto para o aluguel    | O fornecedor receberá a solicitação da liberação do pedido pelo administrador e separará o pedido para o entregador para prosseguir com a entrega  |
+| Fornecer item para o aluguel    | O fornecedor receberá a solicitação da liberação do pedido pelo administrador e separará o pedido para o entregador para prosseguir com a entrega  |
 | Entregar o produto e retirá-lo para devolução    | Recebe o produto e entrega ao cliente e depois retira o produto com o cliente e devolve ao fornecedor       |
 
 
