@@ -28,20 +28,24 @@ A IMBags atende em toda a cidade de São Paulo de maneira remota.
 
 ### Clientes
 * Solicitar o agendamento do aluguel;
+* Receber informações do status do pedido;
 * Realizar o pagamento; 
+* Receber o item;
 * Utilizar o item alugado;
 * Devolver ao entregador o item;
 * Avaliar sua experiência com o item.
+
 ### Administrador 
 * Verificar a disponibilidade do produto;
 * Solicitar o pagamento;
 * Receber o pagamento;
 * Enviar a solicitação do item ao fornecedor;
-* Informar a recepção do pedido;
 * Informar a falta de pagamento ou a confirmação de pagamento;
 * Receber a atualização do status do pedido (entregue, retirado, devolvido);
+* Informar a atualização do status do pedido (entregue, retirado, devolvido);
 * Receber avaliações do cliente e do fornecedor;
 * Restringir o cliente;
+* Restringir o fornecedor;
 * Solicitar o pagamento aos fornecedores.
 ### Fornecedor
 * Receber solicitação de entrega do item;
@@ -52,14 +56,12 @@ A IMBags atende em toda a cidade de São Paulo de maneira remota.
 ### Entregador  
 * Pegar o pedido com o fornecedor;
 * Entregar o pedido ao cliente na data marcada;
-* Confirmar a entrega do pedido;
 * Retirar o pedido com o cliente para devolução;
-* Confirmar retirada do pedido com o cliente;
 * Devolver o pedido ao fornecedor;
-* Confirmar a devolução do pedido para o fornecedor.
+* Informar a atualização do status do pedido (entregue, retirado, devolvido);
 
 ## Entrada e Saída das Atividades
 
 ### Diagrama de Fluxo de Atividade
 
-![](https://github.com/isalbineli/IMBags/blob/main/Diagrama%20de%20atividade%20(11).png)
+![](https://github.com/isalbineli/IMBags/blob/main/DiagramaAtividades.png)
