@@ -58,7 +58,7 @@ A IMBags atende em toda a cidade de São Paulo de maneira remota.
 * Entregar o pedido ao cliente na data marcada;
 * Retirar o pedido com o cliente para devolução;
 * Devolver o pedido ao fornecedor;
-* Informar a atualização do status do pedido (entregue, retirado, devolvido);
+* Informar a atualização do status do pedido (entregue, retirado, devolvido).
 
 ## Entrada e Saída das Atividades
 
