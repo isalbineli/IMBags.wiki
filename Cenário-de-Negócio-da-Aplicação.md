@@ -27,8 +27,6 @@ A IMBags atende em toda a cidade de São Paulo de maneira remota.
 ## Atividades do Negócio
 
 ### Clientes
-* Realizar o Login; 
-* Realizar o cadastro;
 * Solicitar o agendamento do aluguel;
 * Realizar o pagamento; 
 * Utilizar o item alugado;
@@ -49,7 +47,7 @@ A IMBags atende em toda a cidade de São Paulo de maneira remota.
 * Receber avaliações do cliente e do fornecedor.
 ### Fornecedor
 * Receber solicitação de entrega do item;
-* Entregar ao serviço de entrega o item para o aluguel;
+* Entregar o item de entrega o item para o aluguel;
 * Informar a atualização do status do pedido (entregue, retirado, devolvido);
 * Receber a devolução do item que estava alugado;
 * Avaliar como está o item após o aluguel.
