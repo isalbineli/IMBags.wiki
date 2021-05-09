@@ -33,18 +33,16 @@ A IMBags atende em toda a cidade de São Paulo de maneira remota.
 * Devolver ao entregador o item;
 * Avaliar sua experiência com o item.
 ### Administrador 
-* Realizar manutenções sistêmicas;
-* Realizar rotinas;
-* Realizar integrações com APIS ou outros sistemas;
-* Realizar a gestão de acesso dos usuários, concedendo ou removendo acessos individuais ou baseados em grupos;
 * Verificar a disponibilidade do produto;
 * Solicitar o pagamento;
 * Receber o pagamento;
 * Enviar a solicitação do item ao fornecedor;
-* Informar a recepção do pedido, com disparos de e-mails ao cliente;
-* Informar a falta de pagamento ou a confirmação de pagamento, com disparos de e-mails ao cliente;
+* Informar a recepção do pedido;
+* Informar a falta de pagamento ou a confirmação de pagamento;
 * Receber a atualização do status do pedido (entregue, retirado, devolvido);
-* Receber avaliações do cliente e do fornecedor.
+* Receber avaliações do cliente e do fornecedor;
+* Restringir o cliente;
+* Solicitar o pagamento aos fornecedores.
 ### Fornecedor
 * Receber solicitação de entrega do item;
 * Entregar o item de entrega o item para o aluguel;
