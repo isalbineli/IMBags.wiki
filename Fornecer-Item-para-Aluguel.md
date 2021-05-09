@@ -47,8 +47,3 @@
 |  2) Fornecedor informa que a bolsa está indisponível, que existe algum problema ou apenas não responde a solicitação ao sistema |   |  
 |   |  3) Sistema informa o problema ao cliente e cancela o pedido |  
 
-## Diagrama  
-
-<p align="center">
-  <img src="https://github.com/isalbineli/IMBags/blob/main/Diagrama%20Fornecedor%20(2).jpg" width="1000000000" >  
-</p>
