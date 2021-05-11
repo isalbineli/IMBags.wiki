@@ -4,7 +4,7 @@
 
 ## Cliente IMBAGS
 
-|  Identificador |  UC002 |  
+|  Identificador |  UC002 |  001
 |-----|-----|  
 | Nome  | Aprovar e confirmar agendamento  |  
 |  Atores |  Administrador do Sistema (principal) |  
@@ -35,7 +35,9 @@
 |   | 16) Sistema exibe informações finais do processo, validade do login, perfil associado e histórico de transações</p><p>
 |   | 17) Sistema salva informações e envia notificações finais para cliente, fornecedor, entregador e administrador.
 
-|  Identificador |  UC002 |  
+###
+
+|  Identificador |  UC002 |  002
 |-----|-----|  
 | Nome  | Solicitar o pagamento aos fornecedores  |  
 |  Atores |  Administrador do Sistema (principal) |  
@@ -46,7 +48,7 @@
 |  Pontos e Inclusão  |  N/A |  
 |  Pontos de Extensão | *Necessário ajuste de permissões em um 2º momento do negócio. Muitos usuários como Administrador, não é uma boa prática |  
 
-## Fluxo Principal  
+## Fluxo Principal 2
 
 |  Ações do Ator | Ações do Sistema  |  
 |-----|-----|  
@@ -54,17 +56,37 @@
 | <p>2) Administrador entra na plataforma para analisar os dados informados e solicitação</p><p>3) Admin verifica com o fornecedor a disponibilidade</p> |  
 |   | 4) Sistema envia a confirmação do pedido para o fornecedor  |   |  
 |   | 5) Sistema confirma a solicitação e notifica o Administrador |  
-| 6) Administrador confirma informações recebidas da base de dados </p>|  
-|   | 7) Sistema salva informações e envia notificações finais para cliente, fornecedor, entregador e administrador.
+|   | 6) Sistema salva informações e envia notificações finais para cliente, fornecedor, entregador e administrador | 
 
+###
 
+|  Identificador |  UC002 |  003
+|-----|-----|  
+| Nome  | Restringir usuários (clientes e/ou fornecedores)  |  
+|  Atores |  Administrador do Sistema (principal) |  
+| Sumário  |  Permite que o administrador bloqueio o perfil/usuário de um cliente ou fornecedor |  
+| Complexidade  | Médio  |  
+| Pré-Condições  |  Administrador com login ativo na plataforma |  
+|  Pós-Condições | Armazenamento da chave (senha) em cofre de senhas, uso de rotinas liberadas  |  
+|  Pontos e Inclusão  |  N/A |  
+|  Pontos de Extensão | *Necessário ajuste de permissões em um 2º momento do negócio. Muitos usuários como Administrador, não é uma boa prática |  
 
-## Fluxo Alternativo 
+## Fluxo Principal 3
+
+|  Ações do Ator | Ações do Sistema  |  
+|-----|-----|  
+|   | 1) Sistema envia notificação com nome, email, data de aniversário, CPF e forma de pagamento ou recebimento na plataforma online para criar login.  
+|   | 2) Sistema verifica se o login ou dados relacionados estão em uma blacklist |   |  
+|   | 3) Sistema encaminha a solicitação com informações e notifica o Administrador sobre possível fraude |  
+| 4) Administrador verifica informações manualmente e confirma a ação do sistema ou ignora ou bloqueia </p>|  
+|   | 5) Sistema salva informações.
+
+## Fluxos Alternativos
 
 ### _Passo 2: Dados e informações da conta cliente ou fornecedor duplicadas e inválidos_  
 
 
-|  Ações do Ator | Ações do Sistema  |  
+|  Ações do Ator | Ações do Sistema  |  Fluxo 01
 |-----|-----|  
 |   | <p>1) Sistema informa que os dados informados estão duplicados</p>2) Sistema volta a operar no passo 8 para alterações do Administrador manuais </p>|  
 
@@ -72,7 +94,7 @@
 ### _Passo 4: Reset de senha_
 
 
-|  Ações do Ator | Ações do Sistema  |  
+|  Ações do Ator | Ações do Sistema  |  Fluxo 01
 |-----|-----|  
 |   |  3) Sistema recebe a solicitação, envia uma confirmação de reset para o email cadastrado|  
 | 4) Cliente preenche uma nova senha e confirma  | 
@@ -80,4 +102,23 @@
 | 6) Cliente pode realizar o login novamente </p>|  
 
 
+### _Passo 4: Reset de senha_
+
+
+|  Ações do Ator | Ações do Sistema  |  Fluxo 01
+|-----|-----|  
+|   |  3) Sistema recebe a solicitação, envia uma confirmação de reset para o email cadastrado|  
+| 4) Cliente preenche uma nova senha e confirma  | 
+|   | <p> 5) Sistema valida recebe a credencial e armazena em seu banco de dados </p>|
+| 6) Cliente pode realizar o login novamente </p>| 
+
+### _Passo 3: Bloqueio de Fornecedor
+
+
+|  Ações do Ator | Ações do Sistema  |  Fluxo 03
+|-----|-----|  
+|   |  3) Sistema não encaminha a solicitação com informações e notifica o Administrador sobre possível fraude |
+| 4) Administrador entra manualmente a qualquer momento para alterar uma situação cadastral | 
+|   | <p> 5) Sistema vgrava as alterações e armazena em seu banco de dados </p>|
+| 6) Cliente ou fornecedor não podem realizar o login novamente </p>| 
 
