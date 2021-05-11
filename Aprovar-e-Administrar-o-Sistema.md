@@ -13,7 +13,7 @@
 | Pré-Condições  |  Deve possuir e-mail, dados pessoais, login e senha forte de 8 caracteres, com letras maiúsculas, minúsculas, símbolos e números e | | | login ativo na plataforma |  
 |  Pós-Condições | Armazenamento da chave (senha) em cofre de senhas, uso de rotinas liberadas  |  
 |  Pontos e Inclusão  |  N/A |  
-|  Pontos de Extensão | *Necessário ajuste de permissões em um 2º momento do negócio. Muitos usuários como Administrador, não é uma boa prática | |  
+|  Pontos de Extensão | *Necessário ajuste de permissões em um 2º momento do negócio. Muitos usuários como Administrador, não é uma boa prática |
 
 ## Fluxo Principal  
 
@@ -33,7 +33,7 @@
 | <p>14) Administrador acessa a resposta do fornecedor |   |  
 | <p>15) Administrador vincula na plataforma o relacionamento entre cliente e fornecedor com a compra emitida</p><p>
 |   | 16) Sistema exibe informações finais do processo, validade do login, perfil associado e histórico de transações</p><p>
-|   | 17) Sistema salva informações e envia notificações finais para cliente, fornecedor, entregador e administrador.
+|   | 17) Sistema salva informações e envia notificações finais para cliente, fornecedor, entregador e administrador. |
 
 ### Segundo
 
@@ -88,7 +88,7 @@
 
 |  Ações do Ator | Ações do Sistema  |  Fluxo 01
 |-----|-----|  
-|   | <p>1) Sistema informa que os dados informados estão duplicados</p>2) Sistema volta a operar no passo 8 para alterações do Administrador manuais </p>|  
+|   | <p>1) Sistema informa que os dados informados estão duplicados</p>2) Sistema volta a operar no passo 8 para alterações do Administrador manuais </p> |
 
 
 ### _Passo 4: Reset de senha_
@@ -99,7 +99,7 @@
 |   | <p> 3) Sistema recebe a solicitação, envia uma confirmação de reset para o email cadastrado|  
 | 4) Cliente preenche uma nova senha e confirma  | 
 |   | <p> 5) Sistema valida recebe a credencial e armazena em seu banco de dados </p>|
-| 6) Cliente pode realizar o login novamente </p>|  
+| 6) Cliente pode realizar o login novamente </p> |  
 
 
 ### _Passo 4: Reset de senha_
@@ -110,7 +110,7 @@
 |   | <p> 3) Sistema recebe a solicitação, envia uma confirmação de reset para o email cadastrado|  
 | 4) Cliente preenche uma nova senha e confirma  | 
 |   | <p> 5) Sistema valida recebe a credencial e armazena em seu banco de dados </p>|
-| 6) Cliente pode realizar o login novamente </p>| 
+| 6) Cliente pode realizar o login novamente </p> | 
 
 ### _Passo 3: Bloqueio de Fornecedor
 
@@ -120,5 +120,5 @@
 |   | <p> 3) Sistema não encaminha a solicitação com informações e notifica o Administrador sobre possível fraude |
 | 4) Administrador entra manualmente a qualquer momento para alterar uma situação cadastral | 
 |   | <p> 5) Sistema vgrava as alterações e armazena em seu banco de dados </p>|
-| 6) Cliente ou fornecedor não podem realizar o login novamente </p>| 
+| 6) Cliente ou fornecedor não podem realizar o login novamente </p> | 
 
