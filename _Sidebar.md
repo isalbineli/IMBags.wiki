@@ -23,7 +23,7 @@
 
 [4.1 Especificações dos Cenários de Caso de Uso](https://github.com/isalbineli/IMBags/wiki/Cen%C3%A1rios-de-Caso-de-Uso)  
 [4.1.1 Programar Aluguel do item](https://github.com/isalbineli/IMBags/wiki/Programar-Aluguel-do-Item)  
-[4.1.2 Aprovar e Administrar o Sistema](https://github.com/isalbineli/IMBags/wiki/Aprovar-e-Administrar-o-Sistema)   
+[4.1.2 Aprovar e Confirmar o Agendamento](https://github.com/isalbineli/IMBags/wiki/Aprovar-e-Confirmar-Agendamento)   
 [4.1.3 Fornecer Item para Aluguel](https://github.com/isalbineli/IMBags/wiki/Fornecer-Item-para-Aluguel)  
 [4.1.4 Entregar e Retirar o Item](https://github.com/isalbineli/IMBags/wiki/Entregar-e-Retirar-o-Item)   
 
