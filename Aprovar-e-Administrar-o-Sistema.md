@@ -6,8 +6,8 @@
 
 |  Identificador |  UC002 |  001 | 
 |-----|-----|  
-| Nome  | Aprovar e confirmar agendamento  |  
-|  Atores |  Administrador do Sistema (principal) |  
+| <p>Nome  | Aprovar e confirmar agendamento  |  
+|  <p>Atores |  Administrador do Sistema (principal) |  
 | Sumário  |  Permite que o cliente realize seu cadastro após análise prévia do e-mail, dados pessoais e compliance e receba seus produtos |  
 | Complexidade  | Alto  |  
 | Pré-Condições  |  Deve possuir e-mail, dados pessoais, login e senha forte de 8 caracteres, com letras maiúsculas, minúsculas, símbolos e números e | | | login ativo na plataforma |  
