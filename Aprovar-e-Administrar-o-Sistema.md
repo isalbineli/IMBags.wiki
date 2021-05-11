@@ -35,6 +35,30 @@
 |   | 16) Sistema exibe informações finais do processo, validade do login, perfil associado e histórico de transações</p><p>
 |   | 17) Sistema salva informações e envia notificações finais para cliente, fornecedor, entregador e administrador.
 
+|  Identificador |  UC002 |  
+|-----|-----|  
+| Nome  | Solicitar o pagamento aos fornecedores  |  
+|  Atores |  Administrador do Sistema (principal) |  
+| Sumário  |  Permite que o cliente receba seus produtos após a confirmação do Administrador |  
+| Complexidade  | Médio  |  
+| Pré-Condições  |  Administrador com login ativo na plataforma |  
+|  Pós-Condições | Armazenamento da chave (senha) em cofre de senhas, uso de rotinas liberadas  |  
+|  Pontos e Inclusão  |  N/A |  
+|  Pontos de Extensão | *Necessário ajuste de permissões em um 2º momento do negócio. Muitos usuários como Administrador, não é uma boa prática |  
+
+## Fluxo Principal  
+
+|  Ações do Ator | Ações do Sistema  |  
+|-----|-----|  
+|   |1) Sistema envia notificação com nome, quantidade, coloração e detalhes do pedido recebido  |   |  
+| <p>2) Administrador entra na plataforma para analisar os dados informados e solicitação</p><p>3) Admin verifica com o fornecedor a disponibilidade</p> |  
+|   | 4) Sistema envia a confirmação do pedido para o fornecedor  |   |  
+|   | 5) Sistema confirma a solicitação e notifica o Administrador |  
+| 6) Administrador confirma informações recebidas da base de dados </p>|  
+|   | 7) Sistema salva informações e envia notificações finais para cliente, fornecedor, entregador e administrador.
+
+
+
 ## Fluxo Alternativo 
 
 ### _Passo 2: Dados e informações da conta cliente ou fornecedor duplicadas e inválidos_  
