@@ -22,10 +22,10 @@
 ## 4. Cenários de Caso de Uso  
 
 [4.1 Especificações dos Cenários de Caso de Uso](https://github.com/isalbineli/IMBags/wiki/Cen%C3%A1rios-de-Caso-de-Uso)  
-[4.1.1 Programar Aluguel do item](https://github.com/isalbineli/IMBags/wiki/Programar-Aluguel-do-Item)  
-[4.1.2 Aprovar e Confirmar o Agendamento](https://github.com/isalbineli/IMBags/wiki/Aprovar-e-Confirmar-Agendamento)   
-[4.1.3 Fornecer Item para Aluguel](https://github.com/isalbineli/IMBags/wiki/Fornecer-Item-para-Aluguel)  
-[4.1.4 Entregar e Retirar o Item](https://github.com/isalbineli/IMBags/wiki/Entregar-e-Retirar-o-Item)   
+[4.1.1 Programar Aluguel do item](https://github.com/isalbineli/IMBags/wiki/4.1.1-Programar-Aluguel-do-Item)  
+[4.1.2 Aprovar e Confirmar o Agendamento](https://github.com/isalbineli/IMBags/wiki/4.1.2-Aprovar-e-Confirmar-Agendamento)   
+[4.1.3 Fornecer Item para Aluguel](https://github.com/isalbineli/IMBags/wiki/4.1.3-Fornecer-Item-para-Aluguel)  
+[4.1.4 Entregar e Retirar o Item](https://github.com/isalbineli/IMBags/wiki/4.1.4-Entregar-e-Retirar-o-Item)   
 
 ## 5. Vídeo Explicativo: Modelo de Casos de Uso  
 
@@ -43,9 +43,9 @@
 
 ## 8. Diagramas de Sequência Inicial de cada caso de uso
 
-[8.1 Programar Aluguel do item](https://github.com/isalbineli/IMBags/wiki/Programar-Aluguel-do-Item)  
-[8.2 Aprovar e Confirmar o Agendamento](https://github.com/isalbineli/IMBags/wiki/Aprovar-e-Confirmar-Agendamento)   
-[8.3 Entregar e Retirar o Item](https://github.com/isalbineli/IMBags/wiki/Entregar-e-Retirar-o-Item)   
+[8.1 Programar Aluguel do item](https://github.com/isalbineli/IMBags/wiki/8.1-Programar-Aluguel-do-item)  
+[8.2 Aprovar e Confirmar o Agendamento](https://github.com/isalbineli/IMBags/wiki/8.2-Aprovar-e-Confirmar-Agendamento)   
+[8.3 Entregar e Retirar o Item](https://github.com/isalbineli/IMBags/wiki/8.3-Entregar-e-Retirar-o-Item)   
 
 ## 9. Diagrama de Classe de Projeto
 
