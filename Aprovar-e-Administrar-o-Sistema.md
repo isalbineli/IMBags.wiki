@@ -30,7 +30,7 @@
 |   | 10) Sistema envia notificação por email para o Administrador e Cliente |  
 | <p>11) Administrador armazena a confirmação para registro futuros |   |  
 |   | <p>12) Sistema armazena aguarda confirmação do fornecedor</p><p>13) Sistema notifica o Adminitrador da sua resposta e aprovação do envio da bolsa </p>|  
-| 14) Administrador acessa a resposta do fornecedor |   |  
+| <p>14) Administrador acessa a resposta do fornecedor |   |  
 | <p>15) Administrador vincula na plataforma o relacionamento entre cliente e fornecedor com a compra emitida</p><p>
 |   | 16) Sistema exibe informações finais do processo, validade do login, perfil associado e histórico de transações</p><p>
 |   | 17) Sistema salva informações e envia notificações finais para cliente, fornecedor, entregador e administrador.
@@ -78,7 +78,7 @@
 |   | 1) Sistema envia notificação com nome, email, data de aniversário, CPF e forma de pagamento ou recebimento na plataforma online para criar login.  
 |   | 2) Sistema verifica se o login ou dados relacionados estão em uma blacklist |   |  
 |   | 3) Sistema encaminha a solicitação com informações e notifica o Administrador sobre possível fraude |  
-| 4) Administrador verifica informações manualmente e confirma a ação do sistema ou ignora ou bloqueia </p>|  
+| <p>4) Administrador verifica informações manualmente e confirma a ação do sistema ou ignora ou bloqueia </p>|  
 |   | 5) Sistema salva informações.
 
 ## Fluxos Alternativos
@@ -96,7 +96,7 @@
 
 |  Ações do Ator | Ações do Sistema  |  Fluxo 01
 |-----|-----|  
-|   |  3) Sistema recebe a solicitação, envia uma confirmação de reset para o email cadastrado|  
+|   | <p> 3) Sistema recebe a solicitação, envia uma confirmação de reset para o email cadastrado|  
 | 4) Cliente preenche uma nova senha e confirma  | 
 |   | <p> 5) Sistema valida recebe a credencial e armazena em seu banco de dados </p>|
 | 6) Cliente pode realizar o login novamente </p>|  
@@ -107,7 +107,7 @@
 
 |  Ações do Ator | Ações do Sistema  |  Fluxo 01
 |-----|-----|  
-|   |  3) Sistema recebe a solicitação, envia uma confirmação de reset para o email cadastrado|  
+|   | <p> 3) Sistema recebe a solicitação, envia uma confirmação de reset para o email cadastrado|  
 | 4) Cliente preenche uma nova senha e confirma  | 
 |   | <p> 5) Sistema valida recebe a credencial e armazena em seu banco de dados </p>|
 | 6) Cliente pode realizar o login novamente </p>| 
@@ -117,7 +117,7 @@
 
 |  Ações do Ator | Ações do Sistema  |  Fluxo 03
 |-----|-----|  
-|   |  3) Sistema não encaminha a solicitação com informações e notifica o Administrador sobre possível fraude |
+|   | <p> 3) Sistema não encaminha a solicitação com informações e notifica o Administrador sobre possível fraude |
 | 4) Administrador entra manualmente a qualquer momento para alterar uma situação cadastral | 
 |   | <p> 5) Sistema vgrava as alterações e armazena em seu banco de dados </p>|
 | 6) Cliente ou fornecedor não podem realizar o login novamente </p>| 
