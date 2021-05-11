@@ -41,7 +41,7 @@ Tema: Alguém faz cessão de uso de "algo" de outro alguém durante um período 
 
 [4.1 Especificações dos Cenários de Caso de Uso](https://github.com/isalbineli/IMBags/wiki/Cen%C3%A1rios-de-Caso-de-Uso)  
 [4.1.1 Programar Aluguel do item](Programar-Aluguel-do-Item)  
-[4.1.2 Aprovar e Administrar o Sistema](Aprovar-e-Administrar-o-Sistema)   
+[4.1.2 Aprovar e Confirmar o Agendamento](https://github.com/isalbineli/IMBags/wiki/Aprovar-e-Confirmar-Agendamento)    
 [4.1.3 Fornecer o item](Fornecer-o-Item)  
 [4.1.4 Entregar o item](Entregar-o-Item)   
 
