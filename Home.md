@@ -61,7 +61,7 @@ Tema: Alguém faz cessão de uso de "algo" de outro alguém durante um período 
 
 ### [8. Diagrama de Sequência](https://github.com/isalbineli/IMBags/wiki/Diagrama-de-Sequ%C3%AAncia)  
 
-[8.1 Programar Aluguel do item](Programar-Aluguel-do-Item) 
+[8.1 Programar Aluguel do item](Programar-Aluguel-do-Item)  
 [8.2 Aprovar e Confirmar o Agendamento](https://github.com/isalbineli/IMBags/wiki/Aprovar-e-Confirmar-Agendamento)   
 [8.3 Entregar e Retirar o Item](https://github.com/isalbineli/IMBags/wiki/Entregar-e-Retirar-o-Item)   
 
