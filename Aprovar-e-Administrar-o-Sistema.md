@@ -102,17 +102,7 @@
 | 6) Cliente pode realizar o login novamente </p> |  
 
 
-### _Passo 4: Reset de senha_
-
-
-|  Ações do Ator | Ações do Sistema  |
-|-----|-----|  
-|   | <p> 3) Sistema recebe a solicitação, envia uma confirmação de reset para o email cadastrado|  
-| 4) Cliente preenche uma nova senha e confirma  | 
-|   | <p> 5) Sistema valida recebe a credencial e armazena em seu banco de dados </p>|
-| 6) Cliente pode realizar o login novamente </p> | 
-
-### _Passo 3 : Bloqueio de Fornecedor
+### _Passo 3: Bloqueio de Fornecedor_
 
 
 |  Ações do Ator | Ações do Sistema - Fluxo 3 |
