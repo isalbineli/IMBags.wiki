@@ -13,7 +13,7 @@
 | Pré-Condições  |  Deve possuir e-mail, dados pessoais, login e senha forte de 8 caracteres, com letras maiúsculas, minúsculas, símbolos e números e login ativo na plataforma |  
 |  Pós-Condições | Armazenamento da chave (senha) em cofre de senhas, uso de rotinas liberadas  |  
 |  Pontos e Inclusão  |  N/A |  
-|  Pontos de Extensão | *Necessário ajuste de permissões em um 2º momento do negócio. Muitos usuários como Administrador, não é uma boa prática |  
+|  Pontos de Extensão | *Necessário ajuste de permissões em um 2º momento do negócio. Muitos usuários como Administrador, não é uma boa prática | |  
 
 ## Fluxo Principal  
 
