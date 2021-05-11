@@ -60,7 +60,7 @@
 
 ### Terceiro
 
-|  Identificador |  UC002 |  003
+|  Identificador |  UC002 |
 |-----|-----|  
 | Nome  | Restringir usuários (clientes e/ou fornecedores)  |  
 |  Atores |  Administrador do Sistema (principal) |  
@@ -86,7 +86,7 @@
 ### _Passo 2: Dados e informações da conta cliente ou fornecedor duplicadas e inválidos_  
 
 
-|  Ações do Ator | Ações do Sistema  |  Fluxo 01
+|  Ações do Ator | Ações do Sistema  |
 |-----|-----|  
 |   | <p>1) Sistema informa que os dados informados estão duplicados</p>2) Sistema volta a operar no passo 8 para alterações do Administrador manuais </p> |
 
@@ -94,7 +94,7 @@
 ### _Passo 4: Reset de senha_
 
 
-|  Ações do Ator | Ações do Sistema  |  Fluxo 01 |
+|  Ações do Ator | Ações do Sistema  |
 |-----|-----|  
 |   | <p> 3) Sistema recebe a solicitação, envia uma confirmação de reset para o email cadastrado|  
 | 4) Cliente preenche uma nova senha e confirma  | 
@@ -105,17 +105,17 @@
 ### _Passo 4: Reset de senha_
 
 
-|  Ações do Ator | Ações do Sistema  |  Fluxo 01 |
+|  Ações do Ator | Ações do Sistema  |
 |-----|-----|  
 |   | <p> 3) Sistema recebe a solicitação, envia uma confirmação de reset para o email cadastrado|  
 | 4) Cliente preenche uma nova senha e confirma  | 
 |   | <p> 5) Sistema valida recebe a credencial e armazena em seu banco de dados </p>|
 | 6) Cliente pode realizar o login novamente </p> | 
 
-### _Passo 3: Bloqueio de Fornecedor
+### _Passo 3 : Bloqueio de Fornecedor
 
 
-|  Ações do Ator | Ações do Sistema  |  Fluxo 03 |
+|  Ações do Ator | Ações do Sistema - Fluxo 3 |
 |-----|-----|  
 |   | <p> 3) Sistema não encaminha a solicitação com informações e notifica o Administrador sobre possível fraude |
 | 4) Administrador entra manualmente a qualquer momento para alterar uma situação cadastral | 
