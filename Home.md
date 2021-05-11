@@ -60,3 +60,11 @@ Tema: Alguém faz cessão de uso de "algo" de outro alguém durante um período 
 [7.1 Protótipo do Software do Negócio](https://github.com/isalbineli/IMBags/wiki/Prot%C3%B3tipo-do-Software-do-Neg%C3%B3cio)    
 
 ### [8. Diagrama de Sequência](https://github.com/isalbineli/IMBags/wiki/Diagrama-de-Sequ%C3%AAncia)
+
+[8.1 Programar Aluguel do item](Programar-Aluguel-do-Item) 
+[8.2 Aprovar e Confirmar o Agendamento](https://github.com/isalbineli/IMBags/wiki/Aprovar-e-Confirmar-Agendamento)   
+[8.3 Entregar e Retirar o Item](https://github.com/isalbineli/IMBags/wiki/Entregar-e-Retirar-o-Item)
+
+### 9. Diagrama de Classe de Projeto
+
+[9.1 Diagrama de Classe de Projeto](https://github.com/isalbineli/IMBags/wiki/Diagrama-de-Classe-de-Projeto)  
