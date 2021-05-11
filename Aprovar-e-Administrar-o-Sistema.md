@@ -6,8 +6,8 @@
 
 |  Identificador |  UC002 |  001 | 
 |-----|-----|  
-| <p>Nome  | Aprovar e confirmar agendamento  |  
-|  <p>Atores |  Administrador do Sistema (principal) |  
+| Nome  | Aprovar e confirmar agendamento  |  
+| Atores |  Administrador do Sistema (principal) |  
 | Sumário  |  Permite que o cliente realize seu cadastro após análise prévia do e-mail, dados pessoais e compliance e receba seus produtos |  
 | Complexidade  | Alto  |  
 | Pré-Condições  |  Deve possuir e-mail, dados pessoais, login e senha forte de 8 caracteres, com letras maiúsculas, minúsculas, símbolos e números e | | | login ativo na plataforma |  
@@ -79,7 +79,7 @@
 |   | 2) Sistema verifica se o login ou dados relacionados estão em uma blacklist |   |  
 |   | 3) Sistema encaminha a solicitação com informações e notifica o Administrador sobre possível fraude |  
 | <p>4) Administrador verifica informações manualmente e confirma a ação do sistema ou ignora ou bloqueia </p>|  
-|   | 5) Sistema salva informações.
+|   | 5) Sistema salva informações. |
 
 ## Fluxos Alternativos
 
