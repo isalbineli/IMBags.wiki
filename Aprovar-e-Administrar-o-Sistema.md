@@ -35,7 +35,7 @@
 |   | 16) Sistema exibe informações finais do processo, validade do login, perfil associado e histórico de transações</p><p>
 |   | 17) Sistema salva informações e envia notificações finais para cliente, fornecedor, entregador e administrador. |
 
-### Segundo
+### Segundo Fluxo Principal
 
 |  Identificador |  UC002 |
 |-----|-----|  
@@ -58,7 +58,7 @@
 |   | 5) Sistema confirma a solicitação e notifica o Administrador |  
 |   | 6) Sistema salva informações e envia notificações finais para cliente, fornecedor, entregador e administrador | 
 
-### Terceiro
+### Terceiro Fluxo Principal
 
 |  Identificador |  UC002 |
 |-----|-----|  
@@ -105,10 +105,9 @@
 ### _Passo 3: Bloqueio de Fornecedor_
 
 
-|  Ações do Ator | Ações do Sistema - Fluxo 3 |
+|  Ações do Ator - Fluxo 3 | Ações do Sistema - Fluxo 3 |
 |-----|-----|  
 |   | <p> 3) Sistema não encaminha a solicitação com informações e notifica o Administrador sobre possível fraude |
 | 4) Administrador entra manualmente a qualquer momento para alterar uma situação cadastral | 
-|   | <p> 5) Sistema vgrava as alterações e armazena em seu banco de dados </p>|
+|   | <p> 5) Sistema grava as alterações e armazena em seu banco de dados </p>|
 | 6) Cliente ou fornecedor não podem realizar o login novamente </p> | 
-
