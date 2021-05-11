@@ -5,7 +5,7 @@
 [Acesse aqui!](https://github.com/isalbineli/IMBags/wiki/Programar-Aluguel-do-Item)  
 
 
-## Aprovar e Administrar o Sistema
+## Aprovar e Confirmar o Agendamento
 | Autor: Matheus Morais Almeida de Modesti | TIA: 4199569-4 |
 |-----|-----|  
 
