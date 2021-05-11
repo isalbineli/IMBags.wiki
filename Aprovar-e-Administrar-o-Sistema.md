@@ -6,11 +6,11 @@
 
 |  Identificador |  UC002 |  
 |-----|-----|  
-| Nome  | Aprovar Solicitação  |  
+| Nome  | Aprovar e confirmar agendamento  |  
 |  Atores |  Administrador do Sistema (principal) |  
 | Sumário  |  Permite que o cliente realize seu cadastro após análise prévia do e-mail, dados pessoais e compliance |  
 | Complexidade  | Alto  |  
-| Pré-Condições  |  Deve possuir e-mail, login e senha forte de 8 caracteres, com letras maiúsculas, minúsculas, símbolos e números e login ativo na plataforma |  
+| Pré-Condições  |  Deve possuir e-mail, dados pessoais, login e senha forte de 8 caracteres, com letras maiúsculas, minúsculas, símbolos e números e login ativo na plataforma |  
 |  Pós-Condições | Armazenamento da chave (senha) em cofre de senhas, uso de rotinas liberadas  |  
 |  Pontos e Inclusão  |  N/A |  
 |  Pontos de Extensão | *Necessário ajuste de permissões em um 2º momento do negócio. Muitos usuários como Administrador, não é uma boa prática |  
@@ -23,7 +23,7 @@
 | <p>2) Administrador entra na plataforma para analisar os dados informados e criação de usuário</p><p>3) Admin associa permissões básicas e de consulta para o novo usuário</p> |  
 |   | 4) Sistema envia a senha aleatória gerada para o email do usuário cadastrado  |   |  
 |   | 5) Sistema confirma o envio do email e notifica o Administrador |  
-| 6) Administrador seleciona o tipo de cliente (Vendedor ou Comprador) e associa os produtos desejados |   |  
+| 6) Administrador seleciona o tipo de cliente (Vendedor ou Comprador) e verifica a disponibilidade dos produtos desejados |   |  
 |   |  <p>7) Sistema exibe uma tela apresentando para confirmação: tempo de uso da bolsa, nome e CPF do cliente que solicita o jogo e numero de identificação do contrato com o fornecedor/vendedor e método de pagamento solicitado. </p><p>
 | 8) Administrador confirma informações recebidas da base de dados </p>|  
 |   | 9) Sistema envia para o fornecedor escolhido uma solicitação contendo os dados submetidos pelo cliente |   |  
