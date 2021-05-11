@@ -23,12 +23,12 @@
 | <p>2) Administrador entra na plataforma para analisar os dados informados e criação de usuário</p><p>3) Admin associa permissões básicas e de consulta para o novo usuário</p> |  
 |   | 4) Sistema envia a senha aleatória gerada para o email do usuário cadastrado  |   |  
 |   | 5) Sistema confirma o envio do email e notifica o Administrador |  
-| 6) Administrador seleciona o tipo de cliente (Vendedor ou Comprador) e verifica a disponibilidade dos produtos desejados |   |  
+| <p>6) Administrador seleciona o tipo de cliente (Vendedor ou Comprador) e verifica a disponibilidade dos produtos desejados |   |  
 |   |  <p>7) Sistema exibe uma tela apresentando para confirmação: tempo de uso da bolsa, nome e CPF do cliente que solicita o jogo e numero de identificação do contrato com o fornecedor/vendedor e método de pagamento solicitado. </p><p>
-| 8) Administrador confirma informações recebidas da base de dados </p>|  
+| <p>8) Administrador confirma informações recebidas da base de dados </p>|  
 |   | 9) Sistema envia para o fornecedor escolhido uma solicitação contendo os dados submetidos pelo cliente |   |  
 |   | 10) Sistema envia notificação por email para o Administrador e Cliente |  
-| 11) Administrador armazena a confirmação para registro futuros |   |  
+| <p>11) Administrador armazena a confirmação para registro futuros |   |  
 |   | <p>12) Sistema armazena aguarda confirmação do fornecedor</p><p>13) Sistema notifica o Adminitrador da sua resposta e aprovação do envio da bolsa </p>|  
 | 14) Administrador acessa a resposta do fornecedor |   |  
 | <p>15) Administrador vincula na plataforma o relacionamento entre cliente e fornecedor com a compra emitida</p><p>
