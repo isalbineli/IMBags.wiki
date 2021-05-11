@@ -14,3 +14,6 @@
 Tema: Alguém faz cessão de uso de "algo" de outro alguém durante um período de tempo mediante a pagamento e esse algo fica reservado para o alguém.
 </p>
 
+<p align="center">
+Navegue pela nossa wiki facilmente utilizando a Sidebar a direita.
+</p>
