@@ -4,7 +4,7 @@
 
 ## Cliente IMBAGS
 
-|  Identificador |  UC002 |  001 | 
+|  Identificador |  UC002 |  001 | |
 |-----|-----|  
 | Nome  | Aprovar e confirmar agendamento  |  
 | Atores |  Administrador do Sistema (principal) |  
@@ -94,7 +94,7 @@
 ### _Passo 4: Reset de senha_
 
 
-|  Ações do Ator | Ações do Sistema  |  Fluxo 01
+|  Ações do Ator | Ações do Sistema  |  Fluxo 01 |
 |-----|-----|  
 |   | <p> 3) Sistema recebe a solicitação, envia uma confirmação de reset para o email cadastrado|  
 | 4) Cliente preenche uma nova senha e confirma  | 
@@ -105,7 +105,7 @@
 ### _Passo 4: Reset de senha_
 
 
-|  Ações do Ator | Ações do Sistema  |  Fluxo 01
+|  Ações do Ator | Ações do Sistema  |  Fluxo 01 |
 |-----|-----|  
 |   | <p> 3) Sistema recebe a solicitação, envia uma confirmação de reset para o email cadastrado|  
 | 4) Cliente preenche uma nova senha e confirma  | 
@@ -115,7 +115,7 @@
 ### _Passo 3: Bloqueio de Fornecedor
 
 
-|  Ações do Ator | Ações do Sistema  |  Fluxo 03
+|  Ações do Ator | Ações do Sistema  |  Fluxo 03 |
 |-----|-----|  
 |   | <p> 3) Sistema não encaminha a solicitação com informações e notifica o Administrador sobre possível fraude |
 | 4) Administrador entra manualmente a qualquer momento para alterar uma situação cadastral | 
