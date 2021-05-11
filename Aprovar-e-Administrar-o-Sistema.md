@@ -110,4 +110,4 @@
 |   | <p> 3) Sistema não encaminha a solicitação com informações e notifica o Administrador sobre possível fraude |
 | 4) Administrador entra manualmente a qualquer momento para alterar uma situação cadastral | 
 |   | <p> 5) Sistema grava as alterações e armazena em seu banco de dados </p>|
-| 6) Cliente ou fornecedor não podem realizar o login novamente </p> | 
+|   | <p> 6) Sistema não permite que o cliente ou fornecedor possam realizar ações no sistema </p>|
