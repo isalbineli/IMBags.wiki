@@ -4,7 +4,7 @@
 
 ## Cliente IMBAGS
 
-|  Identificador |  UC002 |  001
+|  Identificador |  UC002 |  001 | 
 |-----|-----|  
 | Nome  | Aprovar e confirmar agendamento  |  
 |  Atores |  Administrador do Sistema (principal) |  
