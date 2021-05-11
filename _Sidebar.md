@@ -43,9 +43,9 @@
 
 ## 8. Diagramas de Sequência Inicial de cada caso de uso
 
-[8.1 Programar Aluguel do item](Programar-Aluguel-do-Item) 
+[8.1 Programar Aluguel do item](Programar-Aluguel-do-Item)  
 [8.2 Aprovar e Confirmar o Agendamento](https://github.com/isalbineli/IMBags/wiki/Aprovar-e-Confirmar-Agendamento)   
-[8.3 Entregar e Retirar o Item](https://github.com/isalbineli/IMBags/wiki/Entregar-e-Retirar-o-Item)
+[8.3 Entregar e Retirar o Item](https://github.com/isalbineli/IMBags/wiki/Entregar-e-Retirar-o-Item)   
 
 ## 9. Diagrama de Classe de Projeto
 
