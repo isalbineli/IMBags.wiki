@@ -20,7 +20,7 @@
 ## Diagrama de Classe de Domínio
 
 <p align="center">
-  <img src="https://github.com/isalbineli/IMBags/blob/main/IMBAGS%20modelagem%20de%20objetos%20de%20dom%C3%ADnio.png" width="5000" >  
+  <img src="https://github.com/isalbineli/IMBags/blob/main/Slide1.PNG" width="" >  
 </p>
 
 
