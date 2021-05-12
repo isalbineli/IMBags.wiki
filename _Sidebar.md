@@ -37,9 +37,11 @@
 [6.2 Diagrama de Classe de Domínio](https://github.com/isalbineli/IMBags/wiki/Classe-de-Dom%C3%ADnio#diagrama-de-classe-de-dom%C3%ADnio)   
 [6.3 Dicionário](https://github.com/isalbineli/IMBags/wiki/Classe-de-Dom%C3%ADnio#dicion%C3%A1rio)  
 
-## 7. Protótipo
+## 7. Protótipo do Software do Negócio
 
-[7.1 Protótipo do Software do Negócio](https://github.com/isalbineli/IMBags/wiki/Prot%C3%B3tipo-do-Software-do-Neg%C3%B3cio)      
+[7.1 Programar Aluguel do item](https://github.com/isalbineli/IMBags/wiki/7.1-Programar-Aluguel-do-item)  
+[7.2 Aprovar e Confirmar o Agendamento](https://github.com/isalbineli/IMBags/wiki/7.2-Aprovar-e-Confirmar-Agendamento)   
+[7.3 Entregar e Retirar o Item](https://github.com/isalbineli/IMBags/wiki/7.3-Entregar-e-Retirar-o-Item)      
 
 ## 8. Diagramas de Sequência Inicial de cada caso de uso
 
