@@ -41,57 +41,101 @@
 
 ## Dicionário
 
-### Bolsa
+### Inventário
 
-* A bolsa é a classe que representa a bolsa que será alugada pelo cliente. Ela possuirá os atributos: Modelo, Marca, Fornecedor, Condições e Diária  
+* 
 
 #### Descrição dos Atributos
 
 |Atributo | Definição |  
 |-----|-----|  
-| Modelo | Número do modelo da bolsa que será alugada |  
-| Marca | Nome da marca da bolsa que será alugada |  
-| Fornecedor | Lista com os nomes de nossos fornecedores, inclusive nosso nome, pois também somos nosso próprio fornecedor |  
-| Endereço Fornecedor | Lista com os endereços de nossos fornecedores |  
-| Condições | Qualitativo. Descreve em que estado a bolsa está, se está em total perfeição para o uso ou se existe algum pequeno defeito |  
-| Diária | Valor da diária do aluguel da bolsa |  
+|Código da Bolsa|Código de identificação da bolsa|  
+|Modelo da Bolsa|Número/Nome do modelo da bolsa que será alugada|  
+|Marca da Bolsa|Nome da marca da bolsa que será alugada|  
+|Condições da Bolsa|Qualitativo. Descreve em que estado a bolsa está, se está em total perfeição para o uso ou se existe algum pequeno defeito|  
+|Valor da Diária|Valor da diária do aluguel da bolsa|  
+|Código do Fornecedor|Código de identificação dos fornecedores|  
 
-#### Multiplicidade da Classe Bolsa
+#### Multiplicidade da Classe 
 
-* Podem existir mais de um modelo iguais e também mais de uma bolsa da mesma marca.  
-* A bolsa pode ter o modelo igual o outro e ser da mesma marca que outras bolsas, mas sua condição é única.
+*
 
-### Aluguel
+### Cliente
 
-* O aluguel é a classe que representa o agendamento feito pelo cliente de uma bolsa. Ela possuirá os atributos: Cliente, CPF, Modelo, Dias e Valor.
+*
+
+#### Descrição dos Atributos
 
 |Atributo | Definição |  
 |-----|-----|  
-| Cliente | Representa o nome do cliente que agendou o aluguel |  
-| CPF | Representa o CPF do cliente |  
-| Modelo | Número do modelo da bolsa que será alugada |  
-| Dias | Quantidade de dias agendados para o aluguel pelo cliente |  
-| Valor | Valor referente a relação de quantidade de dias escolhidos para o aluguel vezes o valor da diária |  
+|Nome do Cliente|Representa o nome do cliente que agendou o aluguel|  
+|CPF do Cliente|Representa o CPF do cliente|  
+|Endereço do Cliente|Será o endereço de entrega para o cliente|  
+|E-mail do Cliente|Representa o e-mail do cliente|  
+|Valor do Frete de Entrega e Retirada|Valor do frete de entrega e retirada da bolsa|  
 
-#### Multiplicidade da Classe Aluguel
+#### Multiplicidade da Classe 
 
-* Para cada agendamento de aluguel o valor será diferente, pois depende da quantidade de dias escolhidos pelo cliente e do valor da bolsa escolhida pelo cliente.
+*
 
-### Entrega
 
-* A entrega é a classe que representa a entrega e a retirada do item para o cliente. Ela possuirá os atributos: Modelo, Cliente, Endereço, Entregador, Data_Entrega, e Data_Retirada. 
+### Pedido
+
+*
+
+#### Descrição dos Atributos
 
 |Atributo | Definição |  
-|-----|-----| 
-| Modelo | Número do modelo da bolsa que será alugada |  
-| Cliente | Representa o nome do cliente que agendou o aluguel |  
-| Endereço | Será o endereço de entrega  |  
-| Frete | Valor do frete de entrega e retirada da bolsa |  
-| Entregador | Será o entregador responsável por fazer a entrega e a retirada do item no endereço registrado |  
-| Data_Entrega | Representa a data em que a bolsa deve ser entregue ao cliente |  
-| Data_Retirada |  Representa a data em que a bolsa deve ser retirada no endereço do cliente |  
+|-----|-----|  
+|Código do Pedido|Código de identificação dos pedidos|  
+|Código da Bolsa|Código de identificação da bolsa|  
+|Código do Entregador|Código de identificação dos entregadores|  
+|CPF do Cliente|Representa o CPF do cliente|  
+|Quantidade de Bolsas|Representa a quantidade de bolsas que o cliente deseja dos modelos escolhidos|  
+|Quantidade de Dias de Aluguel|Quantidade de dias agendados para o aluguel pelo cliente|  
+|Data de Entrega|Representa a data em que a bolsa deve ser entregue ao cliente|  
+|Data de Retirada|Representa a data em que a bolsa deve ser retirada no endereço do cliente|  
+|Valor do Pedido|Valor total do pedido, incluindo todas as bolsas agendadas|  
+|Valor Total|Valor do Pedido somado ao valor do frete|  
 
-#### Multiplicidade da Classe Entrega
+#### Multiplicidade da Classe 
 
-* Um mesmo entregador pode fazer diferentes entregas
-* Um mesmo modelo de bolsa pode ser alugado por diferentes clientes e entregue por diferentes entregadores
+*
+
+
+### Fornecedor
+
+*
+
+#### Descrição dos Atributos
+
+|Atributo | Definição |  
+|-----|-----|  
+|Código do Fornecedor|Código de identificação dos fornecedores|  
+|Nome do Fornecedor|Lista com os nomes de nossos fornecedores|  
+|Endereço do Fornecedor|Lista com os endereços de nossos fornecedores|  
+|E-mail do Fornecedor|Representa o e-mail dos fornecedores|  
+|CPF do Fornecedor|Representa o CPF dos fornecedores|  
+
+#### Multiplicidade da Classe 
+
+*
+
+
+### Entregador
+
+*
+
+#### Descrição dos Atributos
+
+|Atributo | Definição |  
+|-----|-----|  
+|Código do Entregador|Código de identificação dos entregadores|  
+|Nome do Entregador|Lista com os nomes de nossos entregadores|  
+|CPF do Entregador|Representa o CPF dos entregadores|  
+|E-mail do Entregador|Representa o e-mail dos entregadores|  
+
+
+#### Multiplicidade da Classe 
+
+*
