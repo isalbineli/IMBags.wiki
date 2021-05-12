@@ -19,6 +19,7 @@
 * e-mail do cliente
 * valor do frete de entrega e retirada
 * pedido
+* código do pedido
 * quantidade de dias de aluguel
 * quantidade de bolsas
 * data de entrega
