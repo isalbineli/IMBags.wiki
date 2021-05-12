@@ -1,7 +1,5 @@
 ## Substantivos
 
-## Substantivos
-
 * inventário
 * código da bolsa
 * modelo da bolsa
