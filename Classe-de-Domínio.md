@@ -1,21 +1,37 @@
 ## Substantivos
 
-* cliente
-* CPF
-* bolsa
-* modelo
-* marca
-* condições
-* aluguel
+## Substantivos
+
+* inventário
+* código da bolsa
+* modelo da bolsa
+* marca da bolsa
+* condições da bolsa
 * valor da diária
-* quantidade de dias de aluguel
-* frete
 * fornecedor
-* endereço cliente
-* endereço fornecedor
-* entregador
+* código do fornecedor
+* nome do fornecedor
+* endereço do fornecedor
+* e-mail do fornecedor
+* CPF do fornecedor
+* cliente 
+* nome do cliente
+* CPF do cliente
+* endereço do cliente
+* e-mail do cliente
+* valor do frete de entrega e retirada
+* pedido
+* quantidade de dias de aluguel
+* quantidade de bolsas
 * data de entrega
 * data de retirada
+* valor do pedido
+* valor total
+* entregador
+* código do entregador
+* nome do entregador
+* CPF do entregador
+* e-mail do entregador
 
 ## Diagrama de Classe de Domínio
 
