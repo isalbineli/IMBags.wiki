@@ -43,7 +43,7 @@
 
 ### Inventário
 
-* 
+* O inventário é a classe que armazena todas as bolsas disponíveis e suas informações.
 
 #### Descrição dos Atributos
 
@@ -62,7 +62,7 @@
 
 ### Cliente
 
-*
+* A classe cliente representa as informações dos clientes que se cadastraram na plataforma.
 
 #### Descrição dos Atributos
 
@@ -79,9 +79,10 @@
 *
 
 
+
 ### Pedido
 
-*
+* A classe pedido é a classe que armazena as informações do pedido.
 
 #### Descrição dos Atributos
 
@@ -103,9 +104,10 @@
 *
 
 
+
 ### Fornecedor
 
-*
+* A classe fornecedor é a classe que representa as informações dos fornecedores cadastrados na plataforma.
 
 #### Descrição dos Atributos
 
@@ -122,9 +124,11 @@
 *
 
 
+
+
 ### Entregador
 
-*
+* A classe entregador é a classe que representa as informações dos entregadores cadastrados na plataforma.
 
 #### Descrição dos Atributos
 
@@ -134,7 +138,6 @@
 |Nome do Entregador|Lista com os nomes de nossos entregadores|  
 |CPF do Entregador|Representa o CPF dos entregadores|  
 |E-mail do Entregador|Representa o e-mail dos entregadores|  
-
 
 #### Multiplicidade da Classe 
 
