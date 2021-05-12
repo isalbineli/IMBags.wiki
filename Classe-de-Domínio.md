@@ -34,7 +34,7 @@
 ## Diagrama de Classe de Domínio
 
 <p align="center">
-  <img src="https://github.com/isalbineli/IMBags/blob/main/Slide1.PNG" width="" >  
+  <img src="https://github.com/isalbineli/IMBags/blob/main/Diagrama%20de%20classe.png" width="" >  
 </p>
 
 
