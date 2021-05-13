@@ -58,7 +58,9 @@
 
 #### Multiplicidade da Classe 
 
-*
+* Pode existir mais de uma bolsa do mesmo modelo
+* Pode existir mais de uma bolsa da mesma marca
+* Cada bolsa possui uma condição única
 
 ### Cliente
 
@@ -76,7 +78,7 @@
 
 #### Multiplicidade da Classe 
 
-*
+* Um mesmo cliente só pode ter um valor de frete, mas o valor do frete pode ser igual para vários clientes.
 
 
 
@@ -101,8 +103,8 @@
 
 #### Multiplicidade da Classe 
 
-*
-
+* Um mesmo pedido pode conter diversas bolsas
+* Para pedido o valor será diferente, pois depende da quantidade de bolsas e dias escolhidos pelo cliente e do valor da diária da bolsa escolhida pelo cliente.
 
 
 ### Fornecedor
@@ -121,8 +123,8 @@
 
 #### Multiplicidade da Classe 
 
-*
-
+* Um fornecedor pode fornecer diversas bolsas e cada bolsa (item) é fornecida por apenas um fornecedor
+* Um mesmo modelo de bolsa pode ser fornecido por diversos fornecedores
 
 
 
@@ -141,4 +143,5 @@
 
 #### Multiplicidade da Classe 
 
-*
+* Um entregador pode ficar responsável por diversos pedidos, mas cada pedido só pode ter um entregador responsável
+Um mesmo modelo de bolsa pode ser alugado por diferentes clientes e entregue por diferentes entregadores
