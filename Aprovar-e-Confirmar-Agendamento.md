@@ -20,11 +20,11 @@
 |  Ações do Ator | Ações do Sistema  |  
 |-----|-----|  
 |   |1) Sistema envia notificação com nome, email, data de aniversário, CPF e forma de pagamento ou recebimento na plataforma online para criar login.  |   |  
-| <p>2) Administrador entra na plataforma para analisar os dados informados e criação de usuário</p><p>3) Admin associa permissões básicas e de consulta para o novo usuário</p> |  
+| <p>2) Administrador entra na plataforma para analisar os dados informados e criação de usuário</p><p>3) Admin associa permissões básicas de consulta para o novo usuário</p> |  
 |   | 4) Sistema envia a senha aleatória gerada para o email do usuário cadastrado  |   |  
 |   | 5) Sistema confirma o envio do email e notifica o Administrador |  
 | <p>6) Administrador seleciona o tipo de cliente (Vendedor ou Comprador) e verifica a disponibilidade dos produtos desejados |   |  
-|   |  <p>7) Sistema exibe uma tela apresentando para confirmação: tempo de uso da bolsa, nome e CPF do cliente que solicita o jogo e numero de identificação do contrato com o fornecedor/vendedor e método de pagamento solicitado. </p><p>
+|   |  <p>7) Sistema exibe uma tela apresentando para confirmação: tempo de uso da bolsa, nome e CPF do cliente que solicita a bolsa e numero de identificação do contrato com o fornecedor/vendedor e método de pagamento solicitado. </p><p>
 | <p>8) Administrador confirma informações recebidas da base de dados </p>|  
 |   | 9) Sistema envia para o fornecedor escolhido uma solicitação contendo os dados submetidos pelo cliente |   |  
 |   | 10) Sistema envia notificação por email para o Administrador e Cliente |  
