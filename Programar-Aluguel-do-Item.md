@@ -5,7 +5,7 @@
 
 |  Identificador |  UC001 |  
 |-----|-----|  
-| Nome  | Solicitar afiliação  |  
+| Nome  | Programar Aluguel do Item  |  
 |  Atores |  Cliente (principal) |  
 | Sumário  |  Permite que o cliente agende o aluguel da bolsa que gostaria durante os dias em que exista disponibilidade dentro da plataforma |  
 | Complexidade  | Alto  |  
