@@ -48,18 +48,7 @@
 |  9) Cliente clica para voltar a tela de início |   |  
 |   |  10) Sistema volta a operar no passo 2 do fluxo principal |  
 
-
-### _Passo 14: Cliente não deseja mais prosseguir com o agendamento do aluguel_
-
-
-|  Ações do Ator | Ações do Sistema  |  
-|-----|-----|
-| 14) Cliente não confirma para prosseguir com o agendamento do aluguel e clica no botão para voltar para tela inicial  |   |  
-|   |  15) Sistema volta a operar no passo 2 do fluxo principal |  
-
-
 ### _Passo 22: Pagamento não é aprovado_  
-
 
 |  Ações do Ator | Ações do Sistema  |  
 |-----|-----|  
