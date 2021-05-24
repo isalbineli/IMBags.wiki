@@ -12,11 +12,13 @@
 * endereço do fornecedor
 * e-mail do fornecedor
 * CPF do fornecedor
+* senha do fornecedor
 * cliente 
 * nome do cliente
 * CPF do cliente
 * endereço do cliente
 * e-mail do cliente
+* senha do cliente
 * valor do frete de entrega e retirada
 * pedido
 * código do pedido
@@ -31,11 +33,11 @@
 * nome do entregador
 * CPF do entregador
 * e-mail do entregador
-
+* senha do entregador
 ## Diagrama de Classe de Domínio
 
 <p align="center">
-  <img src="https://github.com/isalbineli/IMBags/blob/main/Diagrama%20de%20classe.png" width="" >  
+  <img src="https://github.com/isalbineli/IMBags/blob/main/Slide1.PNG" width="" >  
 </p>
 
 
@@ -75,6 +77,7 @@
 |Endereço do Cliente|Será o endereço de entrega para o cliente|  
 |E-mail do Cliente|Representa o e-mail do cliente|  
 |Valor do Frete de Entrega e Retirada|Valor do frete de entrega e retirada da bolsa|  
+|Senha do Cliente|Representa a senha do cliente para logar e fazer/gerenciar seus pedidos|  
 
 #### Multiplicidade da Classe 
 
@@ -120,6 +123,7 @@
 |Endereço do Fornecedor|Lista com os endereços de nossos fornecedores|  
 |E-mail do Fornecedor|Representa o e-mail dos fornecedores|  
 |CPF do Fornecedor|Representa o CPF dos fornecedores|  
+|Senha do Fornecedor|Senhas de acesso de nossos fornecedores|  
 
 #### Multiplicidade da Classe 
 
@@ -140,6 +144,7 @@
 |Nome do Entregador|Lista com os nomes de nossos entregadores|  
 |CPF do Entregador|Representa o CPF dos entregadores|  
 |E-mail do Entregador|Representa o e-mail dos entregadores|  
+|Senha do Entregador|Senhas de acesso de nossos entregadores|  
 
 #### Multiplicidade da Classe 
 
