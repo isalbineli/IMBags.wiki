@@ -150,3 +150,18 @@
 
 * Um entregador pode ficar responsável por diversos pedidos, mas cada pedido só pode ter um entregador responsável
 Um mesmo modelo de bolsa pode ser alugado por diferentes clientes e entregue por diferentes entregadores
+
+
+
+
+
+### Administrador
+
+* A classe administrador é a classe que representa as informações dos administradores da plataforma.
+
+#### Descrição dos Atributos
+
+|Atributo | Definição |  
+|-----|-----|  
+|Código do Administrador|Código de identificação dos administradores|  
+|Senha do Administrar|Senhas de acesso de nossos administradores|  
