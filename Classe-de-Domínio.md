@@ -164,4 +164,4 @@ Um mesmo modelo de bolsa pode ser alugado por diferentes clientes e entregue por
 |Atributo | Definição |  
 |-----|-----|  
 |Código do Administrador|Código de identificação dos administradores|  
-|Senha do Administrar|Senhas de acesso de nossos administradores|  
+|Senha do Administrador|Senhas de acesso de nossos administradores|  
