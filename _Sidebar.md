@@ -51,4 +51,6 @@
 
 ## 9. Diagrama de Classe de Projeto
 
-[9.1 Diagrama de Classe de Projeto](https://github.com/isalbineli/IMBags/wiki/Diagrama-de-Classe-de-Projeto)  
+[9.1 Programar Aluguel do item](https://github.com/isalbineli/IMBags/wiki/9.1-Programar-Aluguel-do-item)  
+[9.2 Aprovar e Confirmar o Agendamento](https://github.com/isalbineli/IMBags/wiki/9.2-Aprovar-e-Confirmar-Agendamento)   
+[9.3 Entregar e Retirar o Item](https://github.com/isalbineli/IMBags/wiki/9.3-Entregar-e-Retirar-o-Item)   
