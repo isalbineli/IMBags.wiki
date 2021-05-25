@@ -9,7 +9,7 @@
 |  Atores |  Cliente (principal) |  
 | Sumário  |  Permite que o cliente agende o aluguel da bolsa que gostaria durante os dias em que exista disponibilidade dentro da plataforma |  
 | Complexidade  | Alto  |  
-| Pré-Condições  |  O cliente deve estar cadastrado e logado na plataforma |  
+| Pré-Condições  |  O cliente deve estar cadastrado e autentificado na plataforma |  
 |  Pós-Condições | Receber a bolsa; Entregar ao entregador a bolsa no dia da retirada nas mesmas condições em que lhes foram entregues; Avaliar sua experiência  |  
 |  Pontos de Inclusão  |  N/A |  
 |  Pontos de Extensão | N/A  |  
