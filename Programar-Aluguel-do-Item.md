@@ -22,15 +22,15 @@
 |  | 2) Sistema exibe na tela um leque de opções de bolsas disponíveis para aluguel |  
 | 3) Cliente escolhe a bolsa desejada |   |  
 |   |   4) Sistema apresenta uma tela com as informações sobre o item e deve informar a quantidade de bolsas desejada |  
-| 5) Cliente informa a quantidade desejada |   |  
+| 5) Cliente informa a quantidade desejada da bolsa escolhida |   |  
 |   |   6) Sistema apresenta calendário com as datas disponíveis para o aluguel da bolsa |  
 | 7) Cliente seleciona o período no calendário que gostaria de realizar o aluguel e solicita o cálculo do valor do aluguel para essas datas |   |  
 |   |   <p>8) Sistema apresenta o valor para o período escolhido.</p><p>9) Sistema solicita o CEP da entrega e retirada para calcular o valor do frete</p> |  
 | 10) Cliente insere o CEP |   |  
 |   |   11) Sistema apresenta o valor do frete e da a opção do cliente prosseguir com o aluguel |  
-| 12) Cliente confirma para prosseguir com o agendamento do aluguel |   |  
-|  | <p>13) Sistema apresenta o resumo dos pedidos solicitados pelo cliente com as informações de quantidade, valor para os dias escolhidos e frete e a opção de prosseguir com a compra efetuando pagamento </p> |  
-| 14) Cliente confirma para prosseguir com o agendamento do aluguel |   |  
+| 12) Cliente confirma para prosseguir com o agendamento do aluguel daquele item e adicioná-lo ao carrinho |   |  
+|  | <p>13) Sistema apresenta no carrinho o resumo dos pedidos solicitados pelo cliente com as informações de quantidade, valor para os dias escolhidos e frete e a opção de prosseguir com a compra efetuando pagamento </p> |  
+| 14) Cliente confirma para prosseguir com o agendamento do aluguel dos pedidos que estão no carrinho |   |  
 |  | <p>15) Sistema apresenta os métodos de pagamento aceitos pela IMBags</p> |  
 
 
