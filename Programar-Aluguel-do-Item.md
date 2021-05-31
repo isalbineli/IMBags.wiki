@@ -29,8 +29,7 @@
 |   |   10) Sistema apresenta o valor do frete e da a opção do cliente prosseguir com o aluguel |  
 | 11) Cliente confirma para prosseguir com o agendamento do aluguel daquele item e adicioná-lo ao carrinho |   |  
 |  | <p>12) Sistema apresenta no carrinho o resumo dos pedidos solicitados pelo cliente com as informações de quantidade, valor para os dias escolhidos e frete e a opção de prosseguir com a compra efetuando pagamento </p> |  
-| 13) Cliente confirma para prosseguir com o agendamento do aluguel dos pedidos que estão no carrinho |   |  
-|  | <p>14) Sistema apresenta os métodos de pagamento aceitos pela IMBags</p> |  
+
 
 
 ## Fluxo Alternativo  
