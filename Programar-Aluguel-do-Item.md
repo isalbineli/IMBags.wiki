@@ -50,8 +50,9 @@
 
 |  Ações do Ator | Ações do Sistema  |  
 |-----|-----|  
-|   | <p> 10) Sistema informa que o CEP informado não é válido</p><p> 11) Sistema da opção de inserí-lo novamente</p><p>12) Sistema volta a operar no passo 9 do fluxo principal </p>  |  
-
+|   | <p> 10) Sistema informa que o CEP informado não é válido</p><p> 11) Sistema da opção de inserí-lo novamente</p>  |  
+|12) Cliente insere o CEP novamente||  
+||<p>13) Sistema volta a operar no passo 10 do fluxo principal </p>|  
 
 
 
