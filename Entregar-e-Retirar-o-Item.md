@@ -20,7 +20,7 @@
 |----------------------|-------------------|  
 ||<p>1) Sistema disponibiliza entrega em "Pedidos Agendados"</p><p>2)  ||
 |<p>2) Entregador confirma a solicitação da entrega mais recente</p><p>3) ||
-|<p>3) Sistema notifica cliente que o pedido esta em andamento</p> ||
+||<p>3) Sistema notifica cliente que o pedido esta em andamento</p> ||
 |<p>4) Entregador confirma a retirada de pedido de fornecedor</p>||  
 ||<p>5) Sistema envia ao cliente que o pedido já esta a caminho</p>|  
 |<p>6) Entregador informa ao sistema que realizou a entrega à cliente</p>||  
