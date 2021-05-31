@@ -9,6 +9,10 @@
 
 * Cliente:   
   - Programar aluguel do item
+  - Efetuar pagamento do aluguel
+  - Consultar pedidos
+  - Receber avaliações
+  - Avaliar sua experiência
 * Administrador:  
   - Aprovar e confirmar agendamento
   - Solicitar o pagamento aos fornecedores
@@ -33,8 +37,10 @@
 | Uso          | Descrição                                                                                | 
 |---------------|------------------------------------------------------------------------------------------|
 | Programar aluguel do item       | O cliente irá escolher um produto ou mais para alugar, escolherá a data disponível para o aluguel e fará o pagamento, ao final uma solicitação será encaminhado para o administrador.                            |  
-| Avalia sua Experiência       | O cliente irá avaliar a sua experiência com o produto, entrega e plataforma.                            | 
-| Consulta seus pedidos       | O cliente irá poder consultar seus pedidos, tanto seus status, quanto suas avaliações e outros detalhes.            |  
+|   Efetuar pagamento do aluguel     |   O cliente irá efetuar o pagamento via método escolhida                          |  
+| Consultar seus pedidos       | O cliente irá poder consultar seus pedidos, tanto seus status, quanto suas avaliações e outros detalhes.            |  
+| Avaliar sua Experiência       | O cliente irá avaliar a sua experiência com o produto, entrega e plataforma.                            | 
+|    Receber avaliações    |    O cliente irá receber a avaliação do seu uso realizada pelo fornecedor.                         |  
 | Aprovar e confirmar agendamento | O administrador receberá uma solicitação do cliente e verificará o status do pagamento, uma vez que o pagamento seja comprovado deve solicitar o pedido ao fornecedor.                                       |   
 |Solicitar o pagamento aos fornecedores| O administrador, ao final do processo e baseado nas avaliações, deve solicitar o pagamento do fornecedor. |    
 |Restringir usuários (clientes e/ou fornecedores)| O administrador, ao final do processo e baseado nas avaliações, pode restringir tanto o cliente quanto o fornecedor se não cumprirem com suas partes do processo corretamente. | 
@@ -45,7 +51,7 @@
 ## Diagrama de Caso de Uso
 
 <p align="center">
-  <img src="https://github.com/isalbineli/IMBags/blob/main/Casos%20de%20Uso%20(2).png" width="" >  
+  <img src="https://github.com/isalbineli/IMBags/blob/main/Casos%20de%20Uso%20Oficial.png" width="" >  
 </p>
 
 
