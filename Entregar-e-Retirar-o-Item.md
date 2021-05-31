@@ -18,13 +18,13 @@
 
 |  Ações do Entregador | Ações do Sistema  |  
 |----------------------|-------------------|  
-||<p>1) Sistema disponibiliza entrega em "Pedidos Agendados"</p><p>2)  ||
-|<p>2) Entregador confirma a solicitação da entrega mais recente</p><p>3) ||
+||<p>1) Sistema disponibiliza entrega em "Pedidos Agendados"</p> ||
+|<p>2) Entregador confirma a solicitação da entrega mais recente</p>||
 ||<p>3) Sistema notifica cliente que o pedido esta em andamento</p> ||
 |<p>4) Entregador confirma a retirada de pedido de fornecedor</p>||  
-||<p>5) Sistema envia ao cliente que o pedido já esta a caminho</p>|  
-|<p>6) Entregador informa ao sistema que realizou a entrega à cliente</p>||  
-||<p>7) Sistema notifica cliente que o pedido chegou</p><p>11) Sistema muda para tela de devolucao onde cliente acompanha o tempo restante com o item</p>|  
+||<p>5) Sistema notifica cliente que o pedido já esta a caminho</p>|  
+|<p>6) Entregador confirma entrega à cliente</p>||  
+||<p>7) Sistema notifica cliente que o pedido chegou</p><p>8) Sistema muda para tela de devolucao onde cliente acompanha o tempo restante com o item</p>|  
 
 |<p>8) Entregador confirma a recepção do alerta</p><p>13) Entregador se dirige ao primeiro destino (local do cliente)<p>14) Entregador chega ao local e pega a bolsa</p><p>15) Entregador informa ao sistema que já está com o pedido novamente</p>||  
 ||<p>16) Sistema recebe informação e armazena em seu banco de dados</p>|  
