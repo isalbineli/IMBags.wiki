@@ -45,7 +45,7 @@
 ## Diagrama de Caso de Uso
 
 <p align="center">
-  <img src="https://github.com/isalbineli/IMBags/blob/main/Casos%20de%20Uso%20(1).png" width="" >  
+  <img src="https://github.com/isalbineli/IMBags/blob/main/Casos%20de%20Uso%20(2).png" width="" >  
 </p>
 
 
