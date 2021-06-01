@@ -42,7 +42,7 @@
 [7.2 Aprovar e Confirmar o Agendamento](https://github.com/isalbineli/IMBags/wiki/7.2-Aprovar-e-Confirmar-Agendamento)   
 [7.3 Entregar e Retirar o Item](https://github.com/isalbineli/IMBags/wiki/7.3-Entregar-e-Retirar-o-Item)      
 
-## 8. Diagramas de Sequência Inicial de cada caso de uso
+## 8. Diagramas de Sequência Inicial e Final de cada caso de uso
 
 [8.1 Programar Aluguel do item](https://github.com/isalbineli/IMBags/wiki/8.1-Programar-Aluguel-do-item)  
 [8.2 Aprovar e Confirmar o Agendamento](https://github.com/isalbineli/IMBags/wiki/8.2-Aprovar-e-Confirmar-Agendamento)   
