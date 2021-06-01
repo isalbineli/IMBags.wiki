@@ -24,7 +24,7 @@
 |<p>4) Entregador confirma a retirada de pedido de fornecedor</p>||  
 ||<p>5) Sistema notifica cliente que o pedido já esta a caminho</p>|  
 |<p>6) Entregador confirma entrega à cliente</p>||  
-||<p>7) Sistema notifica cliente que o pedido chegou</p><p>8) Sistema muda para tela de "Acompanhar devolução" onde cliente acompanha o tempo restante com o item</p></p9)Sistema avisa o dia da devolução |  
+||<p>7) Sistema notifica cliente que o pedido chegou</p><p>8) Sistema muda para tela de "Acompanhar devolução" onde cliente acompanha o tempo restante com o item</p></p9) Sistema avisa o dia da devolução |  
 ||<p>10) Sistema encaminha pedido para "Pedidos em andamento"</p><p>11)Sistema alerta pedido em andamento que deve ser devolvido ||
 |<p>12) Entregador confirma solicitacao de devolucao mais recente</p>|
 ||<p>15) Sistema notifica cliente que o motoboy esta a caminho</p>||  
