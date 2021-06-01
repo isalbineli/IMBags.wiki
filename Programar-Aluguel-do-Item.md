@@ -63,5 +63,9 @@
 ||<p>8) Sistema volta a operar no passo 4 do fluxo principal </p>|  
 
 
+### _Passo 11: Dados incorretos ou inválidos_  
+
+||<p>11) Sistema informa que os dados estão incorretos</p><p>12) Sistema volta para passo 9</p> |  
+
 
 
