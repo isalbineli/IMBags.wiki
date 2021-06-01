@@ -34,7 +34,7 @@
 
 ## Fluxo Alternativo  
 
-### _Passo 2 e Passo 12: Não confirmação do entregador_
+### _Passo 2: Não confirmação do entregador_
 
 * Nesse momento pode ser que o entregador não confirme que recebeu a solicitação
 
@@ -44,24 +44,24 @@
 |  | <p>3) Sistema solicita o pedido a outro entregador</p> |  
 
 
-### _Passo 8: Entregador tem problemas com a entrega_
+### _Passo 4 e 6: Entregador tem problemas com a entrega_
 
 * Entregador não encontra cliente/fornecedor no local para retirar item de fornecedor ou entregar a cliente
  
 |  Ações do Entregador | Ações do Sistema  |  
 |----------------------|-------------------|  
-| <p>8) Entregador reporta erro  |   
-|  | <p>9) Sistema recebe informação e solicita que o administrador entre em contato com o cliente ou empresa para remarcar a entrega/retirada|   
+| <p>4) Entregador não confirma retirada com fornecedor  |   
+|  | <p>5) Sistema recebe informação e solicita que o administrador entre em contato fornecedor para remarcar a retirada|   
+| <p>6) Entregador não confirma entrega e cleinte |
+|  | <p>7) Sistema recebe informação e solicita que o administrador entre em contato cliente para remarcar a entrega | 
 
-
-### _Passo 14: Entregador tem problemas com a devolução_
+### _Passo 16 e 17: Entregador tem problemas com a devolução_
 
 * Entregador não encontra cliente/fornecedor no local para retirar item com cliente e devolver à fornecedor 
 
 |  Ações do Entregador | Ações do Sistema  |  
 |----------------------|-------------------|  
-| <p>8) Entregador reporta erro  |   
-|  | <p>9) Sistema recebe informação e solicita que o administrador entre em contato com o cliente ou empresa para remarcar a devolucao|  
-  
-
-
+| <p>16) Entregador não confirma retirada com cliente  |   
+|  | <p>5) Sistema recebe informação e solicita que o administrador entre em contato cliente para remarcar a devolucao |   
+| <p>6) Entregador não confirma devolucao à fornecedor|
+|  | <p>7) Sistema recebe informação e solicita que o administrador entre em contato fornecedor para remarcar a devolucao  | 
