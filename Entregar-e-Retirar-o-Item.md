@@ -34,15 +34,23 @@
 
 ## Fluxo Alternativo  
 
-### _Passo 2: Não confirmação do entregador_
+### _Passo 2: Entregador não confirma "Pedidos Agendados"
 
-* Nesse momento pode ser que o entregador não confirme que recebeu a solicitação
+* Entregador nao confirma a asolicitacao de entrega_
 
 |  Ações do Entregador | Ações do Sistema  |  
 |----------------------|-------------------| 
 | 2) Entregador não confirma solicitação em "pedidos agendados" |  |    
 |  | <p>3) Sistema solicita o pedido a outro entregador</p> |  
 
+
+### _Passo 12: Entregador não confirma "pedido em andamento"
+* Entregador nao confirma pedido de devolucao do item_
+
+|  Ações do Entregador | Ações do Sistema  |  
+|----------------------|-------------------| 
+| 2) Entregador não confirma solicitação em "pedidos em andamento" |  |    
+|  | <p>3) Sistema solicita o pedido a outro entregador</p> |  
 
 ### _Passo 4 e 6: Entregador tem problemas com a entrega_
 
