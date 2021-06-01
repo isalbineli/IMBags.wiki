@@ -6,11 +6,11 @@
 |Identificador | UC004 |
 |--------------|-------|
 | Nome | Entregar e Retirar o Item |
-| Atores | Entregador que irá ficar responsável por entregar e retirar a bolsa no endereço do cliente |  
-| Sumário | Deve entregar e retirar a bolsa no endereço do cliente |  
+| Atores | Entregador |  
+| Sumário | Deve entregar e retirar a bolsa no endereço de fornecedor e cliente |  
 | Complexidade | Baixa |  
 | Pré-Condições | Estar cadastrado em nosso banco de entregadores e ter uma boa reputação com a empresa |  
-| Pós-Condições | Entregar e Retirar a bolsa com o cliente |  
+| Pós-Condições | Entregar e Retirar a bolsa com o fornecedor e cliente |  
 | Pontos de Inclusão | N/A |  
 | Pontos de Extensão | N/A |  
 
@@ -40,28 +40,28 @@
 
 |  Ações do Entregador | Ações do Sistema  |  
 |----------------------|-------------------| 
-| 2) Entregador não confirma que recebeu a solicitação |  |    
-|  | <p>3) Sistema solicita o pedido a outro entregador</p><p>4) Sistema volta a operar no passo 1 do fluxo principal</p> |   
+| 2) Entregador não confirma solicitação em "pedidos agendados" |  |    
+|  | <p>3) Sistema solicita o pedido a outro entregador</p> |  
 
 
 ### _Passo 8: Entregador tem problemas com a entrega_
 
-* Nesse momento pode ser que o entregador não encontre o cliente no local para realizar a entrega
-
+* Entregador não encontra cliente/fornecedor no local para retirar item de fornecedor ou entregar a cliente
+ 
 |  Ações do Entregador | Ações do Sistema  |  
 |----------------------|-------------------|  
-| <p>8) Entregador não consegue realizar a entrega</p><p>9) Entregador informa o acontecido ao sistema</p> |  |   
-|  | 9) Sistema recebe informação e solicita que o administrador entre em contato com o cliente para entender o ocorrido e seguir para os próximos passos |   
+| <p>8) Entregador reporta erro  |   
+|  | <p>9) Sistema recebe informação e solicita que o administrador entre em contato com o cliente ou empresa para remarcar a entrega/retirada|   
 
 
 ### _Passo 14: Entregador tem problemas com a devolução_
 
-* Nesse momento pode ser que o entregador vá até o local e o cliente não faça a devolução da bolsa ou até mesmo que não o encontre no local
+* Entregador não encontra cliente/fornecedor no local para retirar item com cliente e devolver à fornecedor 
 
 |  Ações do Entregador | Ações do Sistema  |  
 |----------------------|-------------------|  
-| <p>14) Entregador tem problemas para pegar a bolsa de volta</p><p>15) Entregador avisa ao sistema o problema</p> |  |   
-|  | <p>16) Sistema recebe a informação e notifica o cliente</p> |   
+| <p>8) Entregador reporta erro  |   
+|  | <p>9) Sistema recebe informação e solicita que o administrador entre em contato com o cliente ou empresa para remarcar a devolucao|  
   
 
 
