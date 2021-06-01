@@ -65,7 +65,9 @@
 
 ### _Passo 11: Dados incorretos ou inválidos_  
 
-||<p>11) Sistema informa que os dados estão incorretos</p><p>12) Sistema volta para passo 9</p> |  
+|  Ações do Ator | Ações do Sistema  |  
+|-----|-----|  
+| | <p>11) Sistema informa que os dados estão incorretos</p><p>12) Sistema volta para passo 9</p> |  
 
 
 
