@@ -42,14 +42,21 @@
 [7.2 Aprovar e Confirmar o Agendamento](https://github.com/isalbineli/IMBags/wiki/7.2-Aprovar-e-Confirmar-Agendamento)   
 [7.3 Entregar e Retirar o Item](https://github.com/isalbineli/IMBags/wiki/7.3-Entregar-e-Retirar-o-Item)      
 
-## 8. Diagramas de Sequência Inicial e Completo de cada caso de uso
+## 8. Diagramas de Sequência Inicial de cada caso de uso
 
 [8.1 Programar Aluguel do item](https://github.com/isalbineli/IMBags/wiki/8.1-Programar-Aluguel-do-item)  
 [8.2 Aprovar e Confirmar o Agendamento](https://github.com/isalbineli/IMBags/wiki/8.2-Aprovar-e-Confirmar-Agendamento)   
 [8.3 Entregar e Retirar o Item](https://github.com/isalbineli/IMBags/wiki/8.3-Entregar-e-Retirar-o-Item)   
 
-## 9. Diagrama de Classe de Projeto
+## 9. Diagramas de Sequência Completo de cada caso de uso
 
 [9.1 Programar Aluguel do item](https://github.com/isalbineli/IMBags/wiki/9.1-Programar-Aluguel-do-item)  
 [9.2 Aprovar e Confirmar o Agendamento](https://github.com/isalbineli/IMBags/wiki/9.2-Aprovar-e-Confirmar-Agendamento)   
 [9.3 Entregar e Retirar o Item](https://github.com/isalbineli/IMBags/wiki/9.3-Entregar-e-Retirar-o-Item)   
+
+
+## 10. Diagrama de Classe de Projeto
+
+[10.1 Programar Aluguel do item](https://github.com/isalbineli/IMBags/wiki/10.1-Programar-Aluguel-do-item)  
+[10.2 Aprovar e Confirmar o Agendamento](https://github.com/isalbineli/IMBags/wiki/10.2-Aprovar-e-Confirmar-Agendamento)   
+[10.3 Entregar e Retirar o Item](https://github.com/isalbineli/IMBags/wiki/10.3-Entregar-e-Retirar-o-Item)   
