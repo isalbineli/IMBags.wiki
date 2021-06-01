@@ -41,16 +41,7 @@
 |  Ações do Entregador | Ações do Sistema  |  
 |----------------------|-------------------| 
 | 2) Entregador não confirma solicitação em "pedidos agendados" |  |    
-|  | <p>3) Sistema solicita o pedido a outro entregador</p> |  
-
-
-### _Passo 12: Entregador não confirma "pedido em andamento"
-* Entregador nao confirma pedido de devolucao do item_
-
-|  Ações do Entregador | Ações do Sistema  |  
-|----------------------|-------------------| 
-| 2) Entregador não confirma solicitação em "pedidos em andamento" |  |    
-|  | <p>3) Sistema solicita o pedido a outro entregador</p> |  
+|  | <p>3) Sistema solicita o pedido a outro entregador</p> |    
 
 ### _Passo 4 e 6: Entregador tem problemas com a entrega_
 
@@ -62,6 +53,14 @@
 |  | <p>5) Sistema recebe informação e solicita que o administrador entre em contato fornecedor para remarcar a retirada|   
 | <p>6) Entregador não confirma entrega e cleinte |
 |  | <p>7) Sistema recebe informação e solicita que o administrador entre em contato cliente para remarcar a entrega | 
+
+### _Passo 12: Entregador não confirma "pedido em andamento"
+* Entregador nao confirma pedido de devolucao do item_
+
+|  Ações do Entregador | Ações do Sistema  |  
+|----------------------|-------------------| 
+| 2) Entregador não confirma solicitação em "pedidos em andamento" |  |    
+|  | <p>3) Sistema solicita o pedido a outro entregador</p> |
 
 ### _Passo 16 e 17: Entregador tem problemas com a devolução_
 
