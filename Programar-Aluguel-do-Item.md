@@ -10,7 +10,7 @@
 | Sumário  |  Permite que o cliente agende o aluguel da bolsa que gostaria durante os dias em que exista disponibilidade dentro da plataforma |  
 | Complexidade  | Alto  |  
 | Pré-Condições  |  O cliente deve estar cadastrado e autentificado na plataforma |  
-|  Pós-Condições | Solicitação de pedido para aluguel gerada; Cliente deve efetuar pagamento  |  
+|  Pós-Condições | Solicitação de pedido para aluguel gerada |  
 |  Pontos de Inclusão  |  N/A |  
 |  Pontos de Extensão | N/A  |  
 
@@ -20,38 +20,47 @@
 |-----|-----|  
 |  | 1) Sistema exibe na tela um leque de opções de bolsas disponíveis para aluguel |  
 | 2) Cliente escolhe a bolsa desejada |   |  
-|   |   3) Sistema apresenta uma tela com as informações sobre o item e deve informar a quantidade de bolsas desejada |  
-| 4) Cliente informa a quantidade desejada da bolsa escolhida |   |  
-|   |   5) Sistema apresenta calendário com as datas disponíveis para o aluguel da bolsa |  
-| 6) Cliente seleciona o período no calendário que gostaria de realizar o aluguel e solicita o cálculo do valor do aluguel para essas datas |   |  
-|   |   <p>7) Sistema apresenta o valor para o período escolhido.</p><p>8) Sistema solicita o CEP da entrega e retirada para calcular o valor do frete</p> |  
-| 9) Cliente insere o CEP |   |  
-|   |   10) Sistema apresenta o valor do frete e da a opção do cliente prosseguir com o aluguel |  
-| 11) Cliente confirma para prosseguir com o agendamento do aluguel daquele item e adicioná-lo ao carrinho |   |  
-|  | <p>12) Sistema apresenta no carrinho o resumo dos pedidos solicitados pelo cliente com as informações de quantidade, valor para os dias escolhidos e frete e a opção de prosseguir com a compra efetuando pagamento </p> |  
-
+|   |   3) Sistema apresenta uma tela com as informações sobre o item, solicitando a quantidade de bolsas desejada, a data inicial e final em que o cliente deseja realizar o aluguel e o CEP da entrega e retirada |  
+| 4) Cliente informa a quantidade desejada da bolsa escolhida, a data inicial e final em que gostaria de realizar o aluguel e o CEP |   |  
+|   |   5) Sistema apresenta o valor para o período escolhido de acordo com a quantidade de bolsas selecionadas e o valor do frete para o CEP selecionado; e da a opção do cliente prosseguir com o aluguel adicionando este item ao carrinho (previamente vazio ou já com algum outro item) | 
+| 6) Cliente confirma para prosseguir com o agendamento do aluguel daquele item, o adicionando ao carrinho |   |  
+|  | <p>7) Sistema apresenta no carrinho o resumo dos itens solicitados pelo cliente com as informações de quantidade, valor para os dias escolhidos, frete, cálculo do valor total; e a opção de finalizar o agendamento do aluguel, efetuando pagamento </p> |  
+| 8) Cliente confirma para prosseguir com a finalização do agendamento do aluguel |   |  
+|  | <p>9) Sistema solicita o pagamento apresentando os métodos de pagamento aceitos pela IMBags</p> |  
+| 10) Cliente seleciona o método de pagamento escolhido e realiza o pagamento através do método escolhido (preenche o formulário com os dados do cartão de crédito ou realiza o pagamento via o código PIX ou boleto gerado). |   |  
+|   | <p>11) Sistema valida os dados</p><p>12) Sistema envia solicitação para o administrador</p> |  
 
 
 ## Fluxo Alternativo  
 
-### _Passo 6: Nenhuma data de aluguel disponível_  
+### _Passo 4: Quantidade Indisponível_  
 
 
 |  Ações do Ator | Ações do Sistema  |  
 |-----|-----|  
-|   | <p> 7) Sistema informa que não há datas disponíveis</p><p> 8) Sistema da opção de voltar para tela inicial</p> |  
-|  9) Cliente seleciona para voltar a tela de início |   |  
-|   |  10) Sistema volta a operar no passo 2 do fluxo principal |  
+|   | <p> 5) Sistema informa que a quantidade inserida está indisponível</p><p> 6) Sistema da opção de inserir novamente uma nova quantidade ou voltar para a página inicial</p>  |  
+|7) Cliente insere quantidade disponível||  
+||<p>8) Sistema volta a operar no passo 4 do fluxo principal </p>|  
 
 
-### _Passo 9: CEP inserido incorretamente_  
+### _Passo 4: Nenhuma data de aluguel disponível_  
 
 
 |  Ações do Ator | Ações do Sistema  |  
 |-----|-----|  
-|   | <p> 10) Sistema informa que o CEP informado não é válido</p><p> 11) Sistema da opção de inserí-lo novamente</p>  |  
-|12) Cliente insere o CEP novamente||  
-||<p>13) Sistema volta a operar no passo 10 do fluxo principal </p>|  
+|   | <p> 5) Sistema informa que não há datas disponíveis</p><p> 6) Sistema da opção de voltar para tela inicial</p> |  
+|  7) Cliente seleciona para voltar a tela de início |   |  
+|   |  8) Sistema volta a operar no passo 1 do fluxo principal |  
+
+
+### _Passo 4: CEP inserido incorretamente_  
+
+
+|  Ações do Ator | Ações do Sistema  |  
+|-----|-----|  
+|   | <p> 5) Sistema informa que o CEP informado não é válido</p><p> 6) Sistema da opção de inserí-lo novamente</p>  |  
+|7) Cliente insere o CEP novamente||  
+||<p>8) Sistema volta a operar no passo 4 do fluxo principal </p>|  
 
 
 
