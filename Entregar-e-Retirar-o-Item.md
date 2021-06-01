@@ -29,8 +29,9 @@
 |<p>12) Entregador confirma solicitacao de devolucao mais recente</p>|
 ||<p>15) Sistema notifica cliente que o motoboy esta a caminho</p>||  
 |<p>16) Entregador confirma retirada com cliente</p>|  
-|<p>17) Entregador confirma devolução à fornecedor |  
-||<p>20) Sistema finaliza pedido</p>|  
+||<p>17) Sistema notifica cliente que o pedido foi entregue </p>|  
+|<p>18) Entregador confirma devolução à fornecedor |  
+||<p>19) Sistema finaliza pedido</p>|  
 
 ## Fluxo Alternativo  
 
@@ -62,13 +63,13 @@
 | 12) Entregador não confirma solicitação em "pedidos em andamento" |  |    
 |  | <p>13) Sistema solicita o pedido a outro entregador</p> |
 
-### _Passo 16 e 17: Entregador tem problemas com a devolução_
+### _Passo 16 e 18: Entregador tem problemas com a devolução_
 
 * Entregador não encontra cliente/fornecedor no local para retirar item com cliente e devolver à fornecedor 
 
 |  Ações do Entregador | Ações do Sistema  |  
 |----------------------|-------------------|  
 | <p>16) Entregador não confirma retirada com cliente  |   
-|  | <p>5) Sistema recebe informação e solicita que o administrador entre em contato cliente para remarcar a devolucao |   
-| <p>6) Entregador não confirma devolucao à fornecedor|
-|  | <p>7) Sistema recebe informação e solicita que o administrador entre em contato fornecedor para remarcar a devolucao  | 
+|  | <p>17) Sistema recebe informação e solicita que o administrador entre em contato cliente para remarcar a devolucao |   
+| <p>18) Entregador não confirma devolucao à fornecedor|
+|  | <p>19) Sistema recebe informação e solicita que o administrador entre em contato fornecedor para remarcar a devolucao  | 
