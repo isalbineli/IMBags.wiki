@@ -59,8 +59,8 @@
 
 |  Ações do Entregador | Ações do Sistema  |  
 |----------------------|-------------------| 
-| 2) Entregador não confirma solicitação em "pedidos em andamento" |  |    
-|  | <p>3) Sistema solicita o pedido a outro entregador</p> |
+| 12) Entregador não confirma solicitação em "pedidos em andamento" |  |    
+|  | <p>13) Sistema solicita o pedido a outro entregador</p> |
 
 ### _Passo 16 e 17: Entregador tem problemas com a devolução_
 
