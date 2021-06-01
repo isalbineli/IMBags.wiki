@@ -18,8 +18,8 @@
 
 |  Ações do Ator | Ações do Sistema  |  
 |-----|-----|  
-|  | 1) Sistema exibe na tela um leque de opções de bolsas disponíveis para aluguel |  
-| 2) Cliente escolhe a bolsa desejada |   |  
+|  | 1) Sistema exibe na tela um leque de opções de bolsas disponíveis para aluguel, disponibilizando a ferramenta de busca para o cliente otimizar seu tempo |  
+| 2) Cliente busca e escolhe a bolsa desejada |   |  
 |   |   3) Sistema apresenta uma tela com as informações sobre o item, solicitando a quantidade de bolsas desejada, a data inicial e final em que o cliente deseja realizar o aluguel e o CEP da entrega e retirada |  
 | 4) Cliente informa a quantidade desejada da bolsa escolhida, a data inicial e final em que gostaria de realizar o aluguel e o CEP |   |  
 |   |   5) Sistema apresenta o valor para o período escolhido de acordo com a quantidade de bolsas selecionadas e o valor do frete para o CEP selecionado; e da a opção do cliente prosseguir com o aluguel adicionando este item ao carrinho (previamente vazio ou já com algum outro item) | 
